@@ -335,16 +335,6 @@ Sources:
 - Mixed-ecosystem repos count in both ecosystems for RQ1, and once per project for
   RQ2 and RQ3.
 
-## Using AI tools
-
-I built this pilot with **Freebuff** (the Buffy coding agent). I ran the commands,
-read the raw outputs and tables, and decided what the results mean. Every number in
-this README and in `reports/` is computed by a script from files saved in
-`data/raw/`. The agent did not invent, estimate or hard-code results, did not
-read or commit secrets, and did not treat missing tool output as a low score.
-Before submitting an LFX application, I will check the AI-usage policy of the
-project I apply to and be ready to explain every decision.
-
 ## Repository layout
 
 ```
