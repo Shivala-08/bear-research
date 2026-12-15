@@ -1,0 +1,12 @@
+repo,package_rows,direct,indirect,unknown,resolved_share,root_rule,root_ref,status,note
+Shivala-08/deploy-forge,197,30,128,39,0.802,R2a_zero_indegree_name,pkg:npm/deployforge@1.0.0,resolved,
+Shivala-08/cinevault,468,14,412,42,0.910,R0_override,pkg:npm/temp-next@0.1.0,resolved,
+Shivala-08/context-shifter,1,0,0,1,0.000,graph_missing,,unresolved,no dependencies graph in the saved SBOM
+Shivala-08/codebase-chunker,43,3,39,1,0.977,R3_single_zero_indegree,pkg:npm/codegraph-frontend@0.1.0,resolved,
+Shivala-08/viswarupam-slm,162,8,16,138,0.148,R0_override,pkg:pypi/visvarupa@0.1.0,resolved,
+axios/axios,215,3,23,189,0.121,R2a_zero_indegree_name,pkg:npm/axios@1.22.0,resolved,
+pallets/flask,100,8,1,91,0.090,R2a_zero_indegree_name,pkg:pypi/flask@3.2.0.dev0,resolved,
+vuejs/core,627,0,0,627,0.000,R4_ambiguous,,unresolved,more than one candidate root; relations recorded as UNKNOWN
+sveltejs/svelte,450,0,0,450,0.000,R4_ambiguous,,unresolved,more than one candidate root; relations recorded as UNKNOWN
+fastapi/fastapi,167,21,45,101,0.395,R2a_zero_indegree_name,pkg:pypi/fastapi,resolved,
+pydantic/pydantic,201,6,3,192,0.045,R2b_named_node,pkg:pypi/pydantic,resolved,

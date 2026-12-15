@@ -358,8 +358,13 @@ bear-mini-research/
       vulns.csv
       dep_repo_map.csv
       coverage.csv
+      dep_edges.csv                package relation + depth from the SBOM graph
+      dep_graph_diagnostics.csv    per-repo root decision
+      guac_*.csv                   GUAC exports and crosschecks
   src/
     collect.py               runs tools, saves raw output + run manifest
+    dep_graph.py             CycloneDX graph -> DIRECT/INDIRECT/UNKNOWN + depth
+    guac.py                  GUAC stage/ingest/deps.dev/export/crosscheck
     normalize.py             raw -> processed CSVs
     map_deps.py              package -> source repo mapping, Scorecard lookup, coverage
     analyze.py               RQ1, RQ2, RQ3 tables from processed CSVs

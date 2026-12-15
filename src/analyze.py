@@ -5,6 +5,10 @@ Outputs in reports/:
   rq1_checks.csv       per-check pass/fail/not_evaluated counts by ecosystem
   rq2_thresholds.csv   well-scored projects vs low-scoring/vulnerable dependencies
   rq3_packages.csv     ranked packages by distinct sampled projects, with findings
+  rq2_by_dep_type.csv  RQ2 counts split by DIRECT / INDIRECT / UNKNOWN dependency
+                       (only written when data/processed/dep_edges.csv exists)
+  rq3_by_dep_type.csv  RQ3 packages with per-relation project counts
+  dep_graph_coverage.csv  per-repo relation coverage from dep_edges.csv
 
 Rules:
   * RQ1 keeps not_evaluated separate from fail.
@@ -30,6 +34,9 @@ PROCESSED = ROOT / "data" / "processed"
 RAW = ROOT / "data" / "raw"
 REPORTS = ROOT / "reports"
 SAMPLE = ROOT / "sample.csv"
+EDGES = PROCESSED / "dep_edges.csv"
+DIAGNOSTICS = PROCESSED / "dep_graph_diagnostics.csv"
+RELATIONS = ("DIRECT", "INDIRECT", "UNKNOWN")
 
 THRESHOLDS = (7, 8, 9)
 
@@ -248,6 +255,154 @@ def build_rq3(packages: list[dict], dep_map: list[dict], vulns: list[dict],
     return rows
 
 
+def load_edges() -> dict[tuple[str, str], str]:
+    """(repo, purl) -> DIRECT | INDIRECT | UNKNOWN from dep_edges.csv."""
+    if not EDGES.exists():
+        return {}
+    return {(row["repo"], row["purl"]): row["relation"] for row in read_csv(EDGES)}
+
+
+def relation_of(edges: dict[tuple[str, str], str], repo: str, purl: str) -> str:
+    return edges.get((repo, purl), "UNKNOWN")
+
+
+def build_rq2_by_dep_type(projects: list[dict], packages: list[dict],
+                          dep_map: list[dict], vulns: list[dict],
+                          sample_rows: list[dict],
+                          edges: dict[tuple[str, str], str]) -> list[dict]:
+    """Split the RQ2 dependency counts by direct / transitive / unknown relation."""
+    repos_order: list[str] = []
+    for row in sample_rows:
+        if row["repo"] not in repos_order:
+            repos_order.append(row["repo"])
+
+    project_score: dict[str, float | None] = {}
+    for row in projects:
+        score = to_float(row.get("scorecard_overall"))
+        if row["repo"] not in project_score or score is not None:
+            project_score[row["repo"]] = score
+
+    map_by_purl = {row["purl"]: row for row in dep_map}
+    vuln_purls = {row["purl"] for row in vulns if row.get("purl")}
+    pkgs_by_repo: dict[str, dict[str, dict]] = defaultdict(dict)
+    for pkg in packages:
+        purl = pkg.get("purl") or ""
+        if purl:
+            pkgs_by_repo[pkg["repo"]][purl] = pkg
+
+    rows = []
+    for threshold in THRESHOLDS:
+        well_scored = [
+            repo for repo in repos_order
+            if (project_score.get(repo) is not None
+                and project_score[repo] >= threshold)
+        ]
+        for relation in RELATIONS:
+            deps_total = with_scorecard = with_osv = 0
+            low = vuln = 0
+            projects_low = set()
+            projects_vuln = set()
+            for repo in well_scored:
+                osv_purls = osv_purls_for_repo(repo)
+                for purl in pkgs_by_repo.get(repo, {}):
+                    if relation_of(edges, repo, purl) != relation:
+                        continue
+                    deps_total += 1
+                    dep_score = to_float(map_by_purl.get(purl, {}).get("scorecard_overall"))
+                    if dep_score is not None:
+                        with_scorecard += 1
+                        if dep_score < threshold:
+                            low += 1
+                            projects_low.add(repo)
+                    if purl in osv_purls:
+                        with_osv += 1
+                    if purl in vuln_purls:
+                        vuln += 1
+                        projects_vuln.add(repo)
+
+            def share(n: int) -> str:
+                return f"{(n / deps_total):.3f}" if deps_total else ""
+
+            rows.append({
+                "threshold": threshold,
+                "dependency_type": relation,
+                "well_scored_projects": len(well_scored),
+                "deps_total": deps_total,
+                "deps_with_scorecard": with_scorecard,
+                "deps_with_osv_result": with_osv,
+                "deps_low_scoring": low,
+                "deps_vulnerable": vuln,
+                "share_low_scoring": share(low),
+                "share_vulnerable": share(vuln),
+                "projects_with_low_scoring_dep": len(projects_low),
+                "projects_with_vulnerable_dep": len(projects_vuln),
+            })
+    return rows
+
+
+def build_rq3_by_dep_type(packages: list[dict], dep_map: list[dict],
+                          vulns: list[dict], sample_rows: list[dict],
+                          edges: dict[tuple[str, str], str]) -> list[dict]:
+    """RQ3 packages with the number of projects where the package is direct."""
+    base = build_rq3(packages, dep_map, vulns, sample_rows)
+    per_purl: dict[str, dict[str, set[str]]] = defaultdict(lambda: defaultdict(set))
+    for pkg in packages:
+        purl = pkg.get("purl") or ""
+        if purl:
+            per_purl[purl][relation_of(edges, pkg["repo"], purl)].add(pkg["repo"])
+    rows = []
+    for row in base:
+        counts = per_purl.get(row["purl"], {})
+        rows.append({
+            "rank": row["rank"],
+            "purl": row["purl"],
+            "ecosystem": row["ecosystem"],
+            "projects_count": row["projects_count"],
+            "projects_direct": len(counts.get("DIRECT", set())),
+            "projects_indirect": len(counts.get("INDIRECT", set())),
+            "projects_unknown": len(counts.get("UNKNOWN", set())),
+            "vuln_count": row["vuln_count"],
+            "scorecard_overall": row["scorecard_overall"],
+            "map_status": row["map_status"],
+        })
+    return rows
+
+
+def build_dep_graph_coverage(sample_rows: list[dict], packages: list[dict],
+                             edges: dict[tuple[str, str], str]) -> list[dict]:
+    """Per-repo relation coverage, so every RQ2/RQ3 relation share has a denominator."""
+    diag = {}
+    if DIAGNOSTICS.exists():
+        diag = {row["repo"]: row for row in read_csv(DIAGNOSTICS)}
+    repos_order: list[str] = []
+    for row in sample_rows:
+        if row["repo"] not in repos_order:
+            repos_order.append(row["repo"])
+    counts: dict[str, dict[str, int]] = defaultdict(lambda: {r: 0 for r in RELATIONS})
+    for pkg in packages:
+        purl = pkg.get("purl") or ""
+        if purl:
+            counts[pkg["repo"]][relation_of(edges, pkg["repo"], purl)] += 1
+    rows = []
+    for repo in repos_order:
+        c = counts.get(repo, {r: 0 for r in RELATIONS})
+        total = sum(c.values())
+        d = diag.get(repo, {})
+        rows.append({
+            "repo": repo,
+            "package_rows": total,
+            "direct": c["DIRECT"],
+            "indirect": c["INDIRECT"],
+            "unknown": c["UNKNOWN"],
+            "resolved_share": f"{((c['DIRECT'] + c['INDIRECT']) / total):.3f}" if total else "",
+            "root_rule": d.get("root_rule", ""),
+            "root_ref": d.get("root_ref", ""),
+            "status": d.get("status", ""),
+            "note": d.get("note", ""),
+        })
+    return rows
+
+
 def main() -> int:
     projects = read_csv(PROCESSED / "projects.csv")
     checks = read_csv(PROCESSED / "scorecard_checks.csv")
@@ -277,6 +432,36 @@ def main() -> int:
         "projects_with_osv_result", "vuln_count", "vuln_ids",
         "scorecard_overall", "scorecard_status", "map_status",
     ], rq3)
+
+    edges = load_edges()
+    if edges:
+        rq2_type = build_rq2_by_dep_type(projects, packages, dep_map, vulns,
+                                         sample_rows, edges)
+        write_csv(REPORTS / "rq2_by_dep_type.csv", [
+            "threshold", "dependency_type", "well_scored_projects", "deps_total",
+            "deps_with_scorecard", "deps_with_osv_result", "deps_low_scoring",
+            "deps_vulnerable", "share_low_scoring", "share_vulnerable",
+            "projects_with_low_scoring_dep", "projects_with_vulnerable_dep",
+        ], rq2_type)
+
+        rq3_type = build_rq3_by_dep_type(packages, dep_map, vulns, sample_rows, edges)
+        write_csv(REPORTS / "rq3_by_dep_type.csv", [
+            "rank", "purl", "ecosystem", "projects_count", "projects_direct",
+            "projects_indirect", "projects_unknown", "vuln_count",
+            "scorecard_overall", "map_status",
+        ], rq3_type)
+
+        coverage = build_dep_graph_coverage(sample_rows, packages, edges)
+        write_csv(REPORTS / "dep_graph_coverage.csv", [
+            "repo", "package_rows", "direct", "indirect", "unknown",
+            "resolved_share", "root_rule", "root_ref", "status", "note",
+        ], coverage)
+        resolved = sum(1 for row in coverage if row["status"] == "resolved")
+        print(f"[analyze] relation tables written; {resolved}/{len(coverage)} "
+              f"repositories have an identified dependency root")
+    else:
+        print("[analyze] data/processed/dep_edges.csv missing; "
+              "relation tables skipped (run src/dep_graph.py)")
 
     print(f"[analyze] RQ1 rows={len(rq1)} RQ2 rows={len(rq2)} RQ3 packages={len(rq3)}")
     return 0

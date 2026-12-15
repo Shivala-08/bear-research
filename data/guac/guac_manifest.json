@@ -1,0 +1,136 @@
+{
+  "pilot": "BEAR Mini Research",
+  "note": "GUAC steps. Data source: local GUAC GraphQL server and deps.dev.",
+  "graphql_addr": "http://localhost:8081/query",
+  "guacone": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone",
+  "runs": [
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect files /Users/pallav/Downloads/bear/bear-mini-research/data/guac/ingest/Shivala-08__cinevault.cdx.json --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:23+0530",
+      "duration_seconds": 0.2,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/ingest-Shivala-08__cinevault.cdx.log"
+    },
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect files /Users/pallav/Downloads/bear/bear-mini-research/data/guac/ingest/Shivala-08__codebase-chunker.cdx.json --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:24+0530",
+      "duration_seconds": 0.1,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/ingest-Shivala-08__codebase-chunker.cdx.log"
+    },
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect files /Users/pallav/Downloads/bear/bear-mini-research/data/guac/ingest/Shivala-08__context-shifter.cdx.json --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:24+0530",
+      "duration_seconds": 0.1,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/ingest-Shivala-08__context-shifter.cdx.log"
+    },
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect files /Users/pallav/Downloads/bear/bear-mini-research/data/guac/ingest/Shivala-08__deploy-forge.cdx.json --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:24+0530",
+      "duration_seconds": 0.1,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/ingest-Shivala-08__deploy-forge.cdx.log"
+    },
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect files /Users/pallav/Downloads/bear/bear-mini-research/data/guac/ingest/Shivala-08__viswarupam-slm.cdx.json --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:24+0530",
+      "duration_seconds": 0.1,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/ingest-Shivala-08__viswarupam-slm.cdx.log"
+    },
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect files /Users/pallav/Downloads/bear/bear-mini-research/data/guac/ingest/axios__axios.cdx.json --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:24+0530",
+      "duration_seconds": 0.2,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/ingest-axios__axios.cdx.log"
+    },
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect files /Users/pallav/Downloads/bear/bear-mini-research/data/guac/ingest/fastapi__fastapi.cdx.json --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:24+0530",
+      "duration_seconds": 0.1,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/ingest-fastapi__fastapi.cdx.log"
+    },
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect files /Users/pallav/Downloads/bear/bear-mini-research/data/guac/ingest/pallets__flask.cdx.json --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:24+0530",
+      "duration_seconds": 0.1,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/ingest-pallets__flask.cdx.log"
+    },
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect files /Users/pallav/Downloads/bear/bear-mini-research/data/guac/ingest/pydantic__pydantic.cdx.json --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:24+0530",
+      "duration_seconds": 0.1,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/ingest-pydantic__pydantic.cdx.log"
+    },
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect files /Users/pallav/Downloads/bear/bear-mini-research/data/guac/ingest/sveltejs__svelte.cdx.json --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:24+0530",
+      "duration_seconds": 0.1,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/ingest-sveltejs__svelte.cdx.log"
+    },
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect files /Users/pallav/Downloads/bear/bear-mini-research/data/guac/ingest/vuejs__core.cdx.json --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:25+0530",
+      "duration_seconds": 0.1,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/ingest-vuejs__core.cdx.log"
+    },
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect deps_dev pkg:npm/picocolors@1.1.1 --retrieve-dependencies --use-csub=false --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:37+0530",
+      "duration_seconds": 0.3,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/depsdev-pkg_npm_picocolors-1.1.1.log"
+    },
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect deps_dev pkg:npm/debug@4.4.3 --retrieve-dependencies --use-csub=false --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:37+0530",
+      "duration_seconds": 0.4,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/depsdev-pkg_npm_debug-4.4.3.log"
+    },
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect deps_dev pkg:npm/cross-spawn@7.0.6 --retrieve-dependencies --use-csub=false --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:37+0530",
+      "duration_seconds": 0.4,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/depsdev-pkg_npm_cross-spawn-7.0.6.log"
+    },
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect deps_dev pkg:npm/sharp@0.34.5 --retrieve-dependencies --use-csub=false --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:38+0530",
+      "duration_seconds": 0.7,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/depsdev-pkg_npm_sharp-0.34.5.log"
+    },
+    {
+      "command": "/Users/pallav/Downloads/bear/bear-mini-research/.cache/guac/bin/guacone collect deps_dev pkg:pypi/filelock@3.32.2 --retrieve-dependencies --use-csub=false --gql-addr http://localhost:8081/query",
+      "started_at": "2026-12-15T16:48:39+0530",
+      "duration_seconds": 0.3,
+      "exit_code": 0,
+      "status": "ok",
+      "log": "data/guac/logs/depsdev-pkg_pypi_filelock-3.32.2.log"
+    }
+  ]
+}
