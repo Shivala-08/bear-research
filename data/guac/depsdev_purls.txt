@@ -1,0 +1,7 @@
+# PURLs enriched through GUAC's deps.dev collector (--retrieve-dependencies).
+# Chosen from data/processed/packages.csv: packages present in sampled SBOMs.
+pkg:npm/picocolors@1.1.1
+pkg:npm/debug@4.4.3
+pkg:npm/cross-spawn@7.0.6
+pkg:npm/sharp@0.34.5
+pkg:pypi/filelock@3.32.2

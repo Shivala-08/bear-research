@@ -1,0 +1,3 @@
+repo,root_ref,evidence
+Shivala-08/cinevault,pkg:npm/temp-next@0.1.0,"package.json at the pinned commit has name=temp-next version=0.1.0; the node has in-degree 0 and 14 outgoing edges, and two competing zero-in-degree nodes (sharp, @types/react) are dependency-of-dependency aliases"
+Shivala-08/viswarupam-slm,pkg:pypi/visvarupa@0.1.0,"the repository's own PyPI package node (visvarupa 0.1.0) is present in the saved CycloneDX graph with in-degree 0 and 8 outgoing edges; the npm frontend root is not a node in the graph"

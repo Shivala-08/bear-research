@@ -1,0 +1,10 @@
+threshold,dependency_type,well_scored_projects,deps_total,deps_with_scorecard,deps_with_osv_result,deps_low_scoring,deps_vulnerable,share_low_scoring,share_vulnerable,projects_with_low_scoring_dep,projects_with_vulnerable_dep
+7,DIRECT,2,21,10,21,6,0,0.286,0.000,1,0
+7,INDIRECT,2,45,33,45,20,0,0.444,0.000,1,0
+7,UNKNOWN,2,551,361,551,275,18,0.499,0.033,2,2
+8,DIRECT,0,0,0,0,0,0,,,0,0
+8,INDIRECT,0,0,0,0,0,0,,,0,0
+8,UNKNOWN,0,0,0,0,0,0,,,0,0
+9,DIRECT,0,0,0,0,0,0,,,0,0
+9,INDIRECT,0,0,0,0,0,0,,,0,0
+9,UNKNOWN,0,0,0,0,0,0,,,0,0

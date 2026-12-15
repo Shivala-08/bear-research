@@ -1,0 +1,128 @@
+{
+  "note": "Staged copies for GUAC ingestion. Only specVersion and $schema are rewritten; components and dependency edges are unchanged.",
+  "generated_at": "2026-12-15T16:48:21+0530",
+  "staged": [
+    {
+      "repo": "Shivala-08/deploy-forge",
+      "source": "data/raw/sboms/Shivala-08__deploy-forge.cdx.json",
+      "staged": "data/guac/ingest/Shivala-08__deploy-forge.cdx.json",
+      "original_spec_version": "1.7",
+      "fields_rewritten": [
+        "specVersion",
+        "$schema"
+      ],
+      "transform": "specVersion down-converted for GUAC's cyclonedx-go v0.9.2"
+    },
+    {
+      "repo": "Shivala-08/cinevault",
+      "source": "data/raw/sboms/Shivala-08__cinevault.cdx.json",
+      "staged": "data/guac/ingest/Shivala-08__cinevault.cdx.json",
+      "original_spec_version": "1.7",
+      "fields_rewritten": [
+        "specVersion",
+        "$schema"
+      ],
+      "transform": "specVersion down-converted for GUAC's cyclonedx-go v0.9.2"
+    },
+    {
+      "repo": "Shivala-08/context-shifter",
+      "source": "data/raw/sboms/Shivala-08__context-shifter.cdx.json",
+      "staged": "data/guac/ingest/Shivala-08__context-shifter.cdx.json",
+      "original_spec_version": "1.7",
+      "fields_rewritten": [
+        "specVersion",
+        "$schema"
+      ],
+      "transform": "specVersion down-converted for GUAC's cyclonedx-go v0.9.2"
+    },
+    {
+      "repo": "Shivala-08/codebase-chunker",
+      "source": "data/raw/sboms/Shivala-08__codebase-chunker.cdx.json",
+      "staged": "data/guac/ingest/Shivala-08__codebase-chunker.cdx.json",
+      "original_spec_version": "1.7",
+      "fields_rewritten": [
+        "specVersion",
+        "$schema"
+      ],
+      "transform": "specVersion down-converted for GUAC's cyclonedx-go v0.9.2"
+    },
+    {
+      "repo": "Shivala-08/viswarupam-slm",
+      "source": "data/raw/sboms/Shivala-08__viswarupam-slm.cdx.json",
+      "staged": "data/guac/ingest/Shivala-08__viswarupam-slm.cdx.json",
+      "original_spec_version": "1.7",
+      "fields_rewritten": [
+        "specVersion",
+        "$schema"
+      ],
+      "transform": "specVersion down-converted for GUAC's cyclonedx-go v0.9.2"
+    },
+    {
+      "repo": "axios/axios",
+      "source": "data/raw/sboms/axios__axios.cdx.json",
+      "staged": "data/guac/ingest/axios__axios.cdx.json",
+      "original_spec_version": "1.7",
+      "fields_rewritten": [
+        "specVersion",
+        "$schema"
+      ],
+      "transform": "specVersion down-converted for GUAC's cyclonedx-go v0.9.2"
+    },
+    {
+      "repo": "pallets/flask",
+      "source": "data/raw/sboms/pallets__flask.cdx.json",
+      "staged": "data/guac/ingest/pallets__flask.cdx.json",
+      "original_spec_version": "1.7",
+      "fields_rewritten": [
+        "specVersion",
+        "$schema"
+      ],
+      "transform": "specVersion down-converted for GUAC's cyclonedx-go v0.9.2"
+    },
+    {
+      "repo": "vuejs/core",
+      "source": "data/raw/sboms/vuejs__core.cdx.json",
+      "staged": "data/guac/ingest/vuejs__core.cdx.json",
+      "original_spec_version": "1.7",
+      "fields_rewritten": [
+        "specVersion",
+        "$schema"
+      ],
+      "transform": "specVersion down-converted for GUAC's cyclonedx-go v0.9.2"
+    },
+    {
+      "repo": "sveltejs/svelte",
+      "source": "data/raw/sboms/sveltejs__svelte.cdx.json",
+      "staged": "data/guac/ingest/sveltejs__svelte.cdx.json",
+      "original_spec_version": "1.7",
+      "fields_rewritten": [
+        "specVersion",
+        "$schema"
+      ],
+      "transform": "specVersion down-converted for GUAC's cyclonedx-go v0.9.2"
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "source": "data/raw/sboms/fastapi__fastapi.cdx.json",
+      "staged": "data/guac/ingest/fastapi__fastapi.cdx.json",
+      "original_spec_version": "1.7",
+      "fields_rewritten": [
+        "specVersion",
+        "$schema"
+      ],
+      "transform": "specVersion down-converted for GUAC's cyclonedx-go v0.9.2"
+    },
+    {
+      "repo": "pydantic/pydantic",
+      "source": "data/raw/sboms/pydantic__pydantic.cdx.json",
+      "staged": "data/guac/ingest/pydantic__pydantic.cdx.json",
+      "original_spec_version": "1.7",
+      "fields_rewritten": [
+        "specVersion",
+        "$schema"
+      ],
+      "transform": "specVersion down-converted for GUAC's cyclonedx-go v0.9.2"
+    }
+  ],
+  "skipped": []
+}

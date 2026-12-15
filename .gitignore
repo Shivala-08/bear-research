@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# GUAC staging: rebuilt from data/raw/sboms by `make guac-stage`
+data/guac/ingest/

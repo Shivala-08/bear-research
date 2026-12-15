@@ -1,0 +1,18 @@
+purl,cdx_children,depsdev_deps,in_both,only_cdx,only_depsdev,note
+pkg:npm/@emnapi/runtime@1.11.3,0,1,0,0,1,package has no node in the sampled CDX graphs
+pkg:npm/@img/sharp-darwin-arm64@0.34.5,0,1,0,0,1,package has no node in the sampled CDX graphs
+pkg:npm/@img/sharp-darwin-x64@0.34.5,0,1,0,0,1,package has no node in the sampled CDX graphs
+pkg:npm/@img/sharp-linux-arm64@0.34.5,0,1,0,0,1,package has no node in the sampled CDX graphs
+pkg:npm/@img/sharp-linux-arm@0.34.5,0,1,0,0,1,package has no node in the sampled CDX graphs
+pkg:npm/@img/sharp-linux-ppc64@0.34.5,0,1,0,0,1,package has no node in the sampled CDX graphs
+pkg:npm/@img/sharp-linux-riscv64@0.34.5,0,1,0,0,1,package has no node in the sampled CDX graphs
+pkg:npm/@img/sharp-linux-s390x@0.34.5,0,1,0,0,1,package has no node in the sampled CDX graphs
+pkg:npm/@img/sharp-linux-x64@0.34.5,0,1,0,0,1,package has no node in the sampled CDX graphs
+pkg:npm/@img/sharp-linuxmusl-arm64@0.34.5,0,1,0,0,1,package has no node in the sampled CDX graphs
+pkg:npm/@img/sharp-linuxmusl-x64@0.34.5,0,1,0,0,1,package has no node in the sampled CDX graphs
+pkg:npm/@img/sharp-wasm32@0.34.5,0,1,0,0,1,package has no node in the sampled CDX graphs
+pkg:npm/cross-spawn@7.0.6,6,3,3,3,0,
+pkg:npm/debug@4.4.3,2,1,1,1,0,
+pkg:npm/sharp@0.34.5,5,27,1,4,26,
+pkg:npm/shebang-command@2.0.0,1,1,1,0,0,
+pkg:npm/which@2.0.2,3,1,1,2,0,

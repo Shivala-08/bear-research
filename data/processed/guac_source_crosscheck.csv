@@ -1,0 +1,37 @@
+purl,guac_source_repo,registry_source_repo,agreement,note
+pkg:npm/@img/sharp-libvips-linuxmusl-x64,lovell/sharp-libvips,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/ms,vercel/ms,vercel/ms,agree,
+pkg:npm/cross-spawn,moxystudio/node-cross-spawn,moxystudio/node-cross-spawn,agree,
+pkg:npm/@img/sharp-darwin-arm64,lovell/sharp,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-libvips-linux-s390x,lovell/sharp-libvips,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-libvips-linux-x64,lovell/sharp-libvips,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-win32-ia32,lovell/sharp,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-win32-x64,lovell/sharp,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-linux-s390x,lovell/sharp,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-linuxmusl-x64,lovell/sharp,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/tslib,microsoft/tslib,microsoft/tslib,agree,
+pkg:npm/shebang-regex,sindresorhus/shebang-regex,sindresorhus/shebang-regex,agree,
+pkg:npm/@img/sharp-libvips-darwin-arm64,lovell/sharp-libvips,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-libvips-linux-arm,lovell/sharp-libvips,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-libvips-linuxmusl-arm64,lovell/sharp-libvips,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-linux-riscv64,lovell/sharp,,missing_in_registry_map,"recorded, not corrected"
+pkg:pypi/filelock,tox-dev/py-filelock,tox-dev/filelock,disagree,"recorded, not corrected"
+pkg:npm/isexe,isaacs/isexe,isaacs/isexe,agree,
+pkg:npm/@img/sharp-linux-arm64,lovell/sharp,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-wasm32,lovell/sharp,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-win32-arm64,lovell/sharp,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/shebang-command,kevva/shebang-command,kevva/shebang-command,agree,
+pkg:npm/@emnapi/runtime,toyobayashi/emnapi,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/colour,lovell/colour,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-darwin-x64,lovell/sharp,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-linuxmusl-arm64,lovell/sharp,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-libvips-darwin-x64,lovell/sharp-libvips,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/picocolors,alexeyraspopov/picocolors,alexeyraspopov/picocolors,agree,
+pkg:npm/path-key,sindresorhus/path-key,sindresorhus/path-key,agree,
+pkg:npm/@img/sharp-libvips-linux-arm64,lovell/sharp-libvips,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-linux-arm,lovell/sharp,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-linux-ppc64,lovell/sharp,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-linux-x64,lovell/sharp,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/semver,npm/node-semver,npm/node-semver,agree,
+pkg:npm/@img/sharp-libvips-linux-ppc64,lovell/sharp-libvips,,missing_in_registry_map,"recorded, not corrected"
+pkg:npm/@img/sharp-libvips-linux-riscv64,lovell/sharp-libvips,,missing_in_registry_map,"recorded, not corrected"
