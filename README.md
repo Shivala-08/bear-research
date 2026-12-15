@@ -1,487 +1,681 @@
-# BEAR Mini-Research: Inherited Supply Chain Risk Pilot
+# BEAR Mini Research — Exploring Inherited Software Supply Chain Risk
 
-A small, reproducible pilot for my LFX application to OpenSSF's **BEAR** project
-("Measuring Inherited Supply Chain Risk Across Open Source Ecosystems").
+## A. Hero
 
-The pilot asks a small version of BEAR's question: **do projects with good OpenSSF
-Scorecard scores still depend on weak or vulnerable packages?** It collects
-Scorecard results, Syft SBOMs and OSV vulnerability data for a convenience sample
-of public repositories, normalizes them into CSVs, maps dependencies to source
-repositories, and generates three preliminary tables with coverage and limitations
-next to every result.
+**Tagline:** A small, reproducible pilot that compares repository-level OpenSSF Scorecard results with dependency-level SBOM and OSV risk signals.
 
-This is a **pilot**, not a finished study. It uses 11 repositories (13 repo-ecosystem rows) in 2 ecosystems. It cannot answer BEAR's questions for whole ecosystems, and it does not claim statistical representativeness.
+[![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![OpenSSF Scorecard](https://img.shields.io/badge/OpenSSF-Scorecard%20v5.7.0-4B8BBE)](https://github.com/ossf/scorecard)
+[![Syft](https://img.shields.io/badge/Syft-1.57.2-2F6FED)](https://github.com/anchore/syft)
+[![OSV-Scanner](https://img.shields.io/badge/OSV-Scanner-2.7.1-1F883D)](https://github.com/google/osv-scanner)
+[![SPDX](https://img.shields.io/badge/SBOM-SPDX-555555)](https://spdx.dev/)
+[![CycloneDX](https://img.shields.io/badge/SBOM-CycloneDX-555555)](https://cyclonedx.org/)
 
-## Research questions
+BEAR Mini Research is an independent exploratory research prototype inspired by the OpenSSF BEAR (Beyond Ecosystem Artifact Risk) mentorship project. It asks a small, testable version of BEAR's central question:
 
-| ID | Question | Pilot output |
-| --- | --- | --- |
-| RQ1 | Which Scorecard checks fail most often, and does this differ between npm and PyPI? | Per-check pass / fail / not-evaluated counts by ecosystem (`reports/rq1_checks.csv`, `reports/rq1_checks.md`) |
-| RQ2 | How often do well-scored projects depend on low-scoring or vulnerable packages? | Shares at project score thresholds 7, 8 and 9 with coverage (`reports/rq2_thresholds.csv`, `reports/rq2_thresholds.md`) |
-| RQ3 | Do many projects rely on the same few weak packages? | Ranked PURLs by distinct sampled projects, with OSV and Scorecard findings (`reports/rq3_packages.csv`, `reports/rq3_packages.md`) |
+> **"Do projects with good repository-level security practices still inherit risk from weakly maintained or vulnerable dependencies?"**
 
-## Method
+The pilot collects OpenSSF Scorecard results, Syft SBOMs, and OSV-Scanner findings for a convenience sample of 11 public repositories across npm and PyPI. It normalizes the raw outputs into CSV files, maps package PURLs to source repositories and cached Scorecard results, and generates three preliminary research tables with explicit coverage and missing-data handling.
 
-```
-sample.csv (repo, ecosystem, pinned commit SHA)
-   |
-   +--> clone/fetch at pinned SHA
-   |       |
-   |       +--> Syft --> SPDX JSON + CycloneDX JSON SBOM
-   |       |                  |
-   |       |                  +--> OSV-Scanner (CycloneDX SBOM, --all-packages) --> OSV JSON
-   |       |
-   |       +--> OpenSSF Scorecard (project repo) --> JSON
-   |
-   +--> normalize.py --> projects.csv, scorecard_checks.csv, packages.csv, vulns.csv
-   |
-   +--> map_deps.py --> registry metadata --> source repo --> public Scorecard API
-   |                 --> dep_repo_map.csv, coverage.csv
-   |
-   +--> analyze.py --> RQ1, RQ2, RQ3 CSV tables
-   |
-   +--> report.py --> Markdown tables and this README
-```
+This is an independent experiment. It is **not** an official OpenSSF project, an official BEAR deliverable, or an implementation endorsed by the BEAR mentors. The snapshot in this repository was collected on **2026-12-15** and covers a small, non-representative sample.
 
-### Tools, versions and data sources
+## Contents
 
-| Tool | Pinned version recorded in run_manifest.json |
+| Section | What it covers |
 | --- | --- |
-| scorecard | v5.7.0 |
-| syft | 1.57.2 |
-| osv-scanner | 2.7.1 |
+| [A. Hero](#a-hero) | One-paragraph description, tool versions, and the scope disclaimer |
+| [B. The problem](#b-the-problem) | Why repository scores and dependency risk are different signals |
+| [C. Research objectives](#c-research-objectives) | RQ1, RQ2, RQ3, required data, outputs, and pilot definitions |
+| [D. Architecture](#d-architecture) | Component diagram plus what is implemented and what is not |
+| [E. Technology stack](#e-technology-stack) | Each tool: purpose, use here, and current status |
+| [F. Repository structure](#f-repository-structure) | File tree and purpose of every path |
+| [G. Getting started](#g-getting-started) | Prerequisites, installation, environment variables, commands, outputs |
+| [H. Experimental methodology](#h-experimental-methodology) | Sampling, collection, SBOM, OSV, mapping, processing, and RQ evaluation |
+| [I. Results and observations](#i-results-and-observations) | Coverage summary, project scores, RQ1, RQ2, RQ3, and what remains open |
+| [J. Data quality and limitations](#j-data-quality-and-limitations) | Thirteen numbered limitations |
+| [K. Reproducibility](#k-reproducibility) | Provenance, schemas, and step-by-step reproduction |
+| [L. Roadmap](#l-roadmap) | Completed, in progress, and planned work |
+| [M. Relationship to OpenSSF BEAR](#m-relationship-to-openssf-bear) | Scope of this pilot against BEAR's design, with references |
+| [N. Author](#n-author) | Author, contact, and transparency note |
+| [O. License and citation](#o-license-and-citation) | Licensing of code, docs, and data, plus how to cite |
 
-- **OpenSSF Scorecard** scans the remote default branch of each project through
-  the GitHub API. It does not scan the pinned commit. The manifest records both
-  the pinned SHA and the SHA that Scorecard reported. Compare them in
-  `data/raw/run_manifest.json`.
-- **Syft** scans the local checkout at the pinned SHA and writes SPDX and
-  CycloneDX JSON SBOMs. Only CycloneDX `library` components are used as packages.
-- **OSV-Scanner** queries OSV.dev using the CycloneDX SBOM with `--all-packages`.
-  This gives a result entry for every package, not only vulnerable ones. Exit
-  code 1 means vulnerabilities were found and is a valid result; raw JSON is
-  still saved.
-- **Dependency source repos** come from npm registry metadata (`repository`, then
-  `homepage`) and PyPI metadata (`project_urls` source-like keys, then
-  `Homepage`/`home`, then `home_page`). GitHub URLs and `owner/repo` shorthands are
-  normalized to `owner/repo`.
-- **Dependency Scorecard scores** come from the public Scorecard API
-  (`https://api.securityscorecards.dev/projects/github.com/OWNER/REPO`), cached on
-  disk. The pilot does **not** run Scorecard on every dependency. A missing API
-  result is never treated as a low score.
+## B. The problem
 
-### Raw data and reproducibility
+Repository-level security tools and dependency-level security tools observe different things:
 
-- Every scan writes a raw file under `data/raw/{scorecard,sboms,osv}/` and an entry
-  in `data/raw/run_manifest.json` with repo, step, tool, tool version, command,
-  pinned commit SHA, scanned commit SHA, start/finish time, exit code, status,
-  data source, output paths and log path.
-- The GitHub token is read only from the `GITHUB_AUTH_TOKEN` environment variable.
-  It is never written to a log, manifest or CSV.
-- Scorecard and OSV data change over time. Saved raw files are snapshots. Re-running
-  `make collect` later can produce different numbers. Pin the tool versions shown
-  above when reproducing this snapshot.
-- Registry metadata and Scorecard API lookups are cached under `data/raw/deps/`.
-  `BEAR_OFFLINE=1 make process` rebuilds processed CSVs from those caches without
-  network requests.
-- `make all` rebuilds `data/processed/*.csv`, `reports/*.csv`, `reports/*.md` and
-  this README from the saved raw files. It does not re-run the scanners.
+- **OpenSSF Scorecard** evaluates repository practices and configuration on GitHub, such as branch protection, code review, pinned dependencies, security policy, fuzzing, and CI tests.
+- **Syft SBOMs** describe which packages are present in a checkout. They do not, by themselves, say whether a package is well maintained or vulnerable.
+- **OSV** reports publicly disclosed vulnerabilities for package versions. No OSV match means no public record was found, not that the package is safe.
 
-| Repo | Scorecard | Syft | OSV-Scanner |
+A project can therefore have good repository hygiene and still depend on a package whose source repository has weak practices or whose exact version has public vulnerability records. For example:
+
+1. **Project A** has branch protection, code review, a security policy, and a high OpenSSF Scorecard overall score.
+2. Project A depends on **Package B**.
+3. Package B is published from a repository with weak review practices, or Package B at the resolved version has public OSV records.
+
+That is **inherited supply-chain risk**: the consumer project inherits exposure from a dependency it does not fully control. A weak dependency score does not prove that an exploitable vulnerability exists, and a vulnerable dependency does not prove that Project A is exploitable in practice. The purpose of this pilot is to measure how often dependencies with weak repository signals or public vulnerability records appear in the SBOMs of sampled projects, with coverage shown next to every result.
+
+## C. Research objectives
+
+| ID | Research question | Data required | Pilot output |
 | --- | --- | --- | --- |
-| Shivala-08/deploy-forge | ok | ok | ok |
-| Shivala-08/cinevault | ok | ok | ok |
-| Shivala-08/context-shifter | ok | ok | ok |
-| Shivala-08/codebase-chunker | ok | ok | ok |
-| Shivala-08/viswarupam-slm | ok | ok | ok |
-| axios/axios | ok | ok | ok |
-| pallets/flask | ok | ok | ok |
-| vuejs/core | ok | ok | ok |
-| sveltejs/svelte | ok | ok | ok |
-| fastapi/fastapi | ok | ok | ok |
-| pydantic/pydantic | ok | ok | ok |
+| **RQ1 — Common Security Gaps** | Which Scorecard checks fail most frequently, and how do these patterns differ across ecosystems? | Per-repository Scorecard check results; repository-to-ecosystem mapping; explicit rules for pass, fail, and not evaluated | `reports/rq1_checks.csv`, `reports/rq1_checks.md` |
+| **RQ2 — Hidden Dependency Risk** | How frequently do projects with good Scorecard scores depend on packages with weak security practices or publicly disclosed vulnerabilities? | Project Scorecard overall scores; SBOM packages; package-to-source-repo mapping; dependency Scorecard scores; exact-PURL OSV findings; defined score thresholds and coverage | `reports/rq2_thresholds.csv`, `reports/rq2_thresholds.md` |
+| **RQ3 — Shared Weak Points** | Do multiple projects depend on the same weak or vulnerable packages? | Package identities across projects (PURLs including version); distinct project counts; OSV findings; mapped Scorecard scores | `reports/rq3_packages.csv`, `reports/rq3_packages.md` |
 
-## Sample
+**Pilot definitions used in the tables:**
 
-Selection rules (written before looking at results): public repo, a default branch
-we could name, and a lockfile or pinned manifest. The sample is a **convenience
-sample** and is not representative.
+- RQ1 uses a binary convenience cutoff: `pass` = Scorecard check score >= 7; `fail` = 0–6; `not_evaluated` = -1 or missing. Scorecard does not define this binary cutoff; it is a pilot assumption, and `not_evaluated` is kept separate from `fail`.
+- RQ2 evaluates project thresholds 7, 8, and 9. A project is well-scored when its overall Scorecard score is at least the threshold. A dependency is low-scoring when its mapped source-repository Scorecard overall is below the same threshold. A missing dependency score is never counted as low-scoring. A dependency is counted as vulnerable when its exact PURL appears in `vulns.csv`.
+- RQ3 groups by the full PURL, which includes package name and version, and counts distinct sampled projects. It does not count downloads or ecosystem-wide dependents.
 
-| Repo | Ecosystem | Pinned commit SHA |
+## D. Architecture
+
+The diagram shows the components that exist in this repository. The only planned component is GUAC, shown separately with dashed styling. No GUAC binary, configuration, ingestion pipeline, or dependency-graph data exists in the repository.
+
+```mermaid
+flowchart TD
+  classDef implemented fill:#eef6ff,stroke:#1f6feb,color:#111
+  classDef data fill:#f6f8fa,stroke:#57606a,color:#111
+  classDef planned fill:#fafafa,stroke:#888888,stroke-dasharray: 5 5,color:#555
+
+  subgraph IMP["Implemented in this repository"]
+    GH["GitHub repositories<br/>sample.csv: 11 repos, pinned SHAs"]
+    CLONE["git clone/fetch at pinned SHA<br/>src/collect.py"]
+    SC["OpenSSF Scorecard v5.7.0<br/>remote default branch"]
+    SY["Syft 1.57.2<br/>scan local checkout"]
+    SBOM["SPDX JSON + CycloneDX JSON<br/>data/raw/sboms/"]
+    PKG["CycloneDX library components<br/>PURL extraction in src/normalize.py"]
+    OSV["OSV-Scanner 2.7.1<br/>CycloneDX SBOM, --all-packages"]
+    RAW["Raw snapshots + logs<br/>data/raw/ + run_manifest.json"]
+    PROC["Processed CSVs<br/>projects, checks, packages, vulns"]
+    MAP["src/map_deps.py<br/>npm/PyPI registry to source repo<br/>to public Scorecard API cache"]
+    COV["dep_repo_map.csv + coverage.csv"]
+    AN["src/analyze.py<br/>RQ1, RQ2, RQ3 tables"]
+    REP["reports/*.csv + reports/*.md<br/>src/report.py"]
+    OUT["README.md<br/>rendered from README.template.md"]
+
+    GH --> CLONE
+    GH -.->|remote default branch| SC
+    CLONE --> SY --> SBOM
+    SBOM --> PKG --> PROC
+    SBOM --> OSV --> RAW
+    SY --> RAW
+    SC --> RAW
+    RAW --> PROC
+    PROC --> MAP --> COV
+    PROC --> AN
+    COV --> AN
+    AN --> REP --> OUT
+  end
+
+  subgraph PLAN["Planned, not implemented"]
+    GUAC["GUAC<br/>no ingestion, deployment, or dependency graph"]
+  end
+
+  class GH,CLONE,SC,SY,PKG,OSV,MAP,AN,REP implemented
+  class SBOM,RAW,PROC,COV,OUT data
+  class GUAC planned
+```
+
+**Implementation status by component:**
+
+| Component | Status in this repository | Evidence / boundary |
 | --- | --- | --- |
-| Shivala-08/deploy-forge | npm | f221d9e0b63ba8cff3f3fd4990414c3ce3b5d75c |
-| Shivala-08/cinevault | npm | 276364f85cab63df35bc4a4f9efdd3629f8dafa0 |
-| Shivala-08/context-shifter | npm | cc78f2bfaeb84732cc9932fb176785d29651180b |
-| Shivala-08/codebase-chunker | npm | 768a7346369afacf681c0dd72e43e169f7b886c9 |
-| Shivala-08/codebase-chunker | PyPI | 768a7346369afacf681c0dd72e43e169f7b886c9 |
-| Shivala-08/viswarupam-slm | PyPI | 293706f8d3b83282dc54a3beed0f3e51f0403c0d |
-| Shivala-08/viswarupam-slm | npm | 293706f8d3b83282dc54a3beed0f3e51f0403c0d |
-| axios/axios | npm | 26fd9fd43a0c8690341a4254abcd60649c27e9c2 |
-| pallets/flask | PyPI | 49943b5a94413a530761350f04e896f76e8d620e |
-| vuejs/core | npm | c38f697f17840716c2ce6cdaba26ed7853b1c1e3 |
-| sveltejs/svelte | npm | 9aa1a82c3c3264611b8fa366ebd593a0d113cb93 |
-| fastapi/fastapi | PyPI | 96e1f9f35bb940b5ad94d107c924403e29ff1553 |
-| pydantic/pydantic | PyPI | 42b926def1c5980216035d0144c5f365fbd8791b |
+| Pinned checkout + scan collection | Implemented | `src/collect.py`; 11/11 clone runs and 33/33 scan runs succeeded in `run_manifest.json` |
+| OpenSSF Scorecard collection | Implemented | 11 JSON result files; fresh `scorecard` CLI runs in `data/raw/scorecard/` |
+| Syft SBOM generation | Implemented | 11 SPDX JSON and 11 CycloneDX JSON files in `data/raw/sboms/` |
+| OSV-Scanner matching | Implemented | 11 JSON result files in `data/raw/osv/`; `--all-packages` used |
+| Package extraction / PURL normalization | Implemented | `src/normalize.py`; CycloneDX `library` components only |
+| Package-to-repo mapping + Scorecard API lookup | Implemented | `src/map_deps.py`; cached registry and Scorecard API responses under `data/raw/deps/` |
+| RQ1, RQ2, RQ3 tables | Implemented | `src/analyze.py`; CSV and Markdown outputs in `reports/` |
+| Parser and analysis tests | Implemented | `tests/`; 20 unit tests pass with `make test` |
+| GUAC ingestion / dependency graph | **Not implemented** | No GUAC code, configuration, deployment, or graph output; planned only |
+| Direct vs transitive dependency resolution | **Not implemented** | `direct_or_transitive` and `depth` are `unknown` for all 2,633 package rows |
+| Dashboard, charts, statistical tests | **Not implemented** | No dashboard or statistical-test code in the repository |
 
-- `Shivala-08/*` are my own public student repositories (solo projects). They are
-  expected to score low on practices such as branch protection, code review and
-  security policy.
-- `axios/axios` and `pallets/flask` were the first well-maintained external
-  projects added to give RQ2 a chance to include well-scored projects. Both
-  scored below the lowest RQ2 threshold in this snapshot, so I added a fixed
-  pre-registered batch of more external projects with root lockfiles:
-  `vuejs/core`, `sveltejs/svelte`, `fastapi/fastapi` and `pydantic/pydantic`.
-  They were chosen before running Scorecard on them and kept regardless of their
-  scores.
-- `codebase-chunker` and `viswarupam-slm` each have npm and PyPI dependencies, so
-  each appears twice in `sample.csv`. For RQ1 they are counted in both ecosystems
-  (the RQ1 table states the repo count per ecosystem). For RQ2 and RQ3 a project
-  is counted once.
-- `context-shifter` has its lockfile under `cli/`; Syft scans the whole repo
-  recursively. `viswarupam-slm` is built on Himanshu Mohanty's Viśvarūpa graph, so
-  its Scorecard result describes the `Shivala-08/viswarupam-slm` repository
-  settings, not the upstream project.
-- `data_notes.md` records the M0 inspection: candidate list, SHAs, dependency files
-  found, weak SBOM risks and skipped repos.
+## E. Technology stack
 
-## Commands
+| Technology | What it does | Why it is relevant | How this project uses it | Current status |
+| --- | --- | --- | --- | --- |
+| **Python** | Data collection, file processing, mapping, analysis, and reporting | Keeps the pipeline readable, reproducible, and easy to audit | All scripts in `src/` use the Python standard library; `certifi` is an optional TLS fallback in `map_deps.py` | Implemented; 20 `unittest` tests pass |
+| **OpenSSF Scorecard** (v5.7.0) | Assesses repository security practices and produces check-level and overall scores | Measures the repository-level side of the question | Runs `scorecard --repo github.com/OWNER/REPO --format json --show-details` for each sampled project; stores fresh project scores; also uses the public Scorecard API for dependency source repositories | Implemented for project scans and API lookups |
+| **Syft** (1.57.2) | Generates SBOMs from local files and lockfiles | Turns a checkout into a package inventory | Scans each pinned local checkout and writes SPDX JSON and CycloneDX JSON to `data/raw/sboms/` | Implemented |
+| **OSV / OSV-Scanner** (OSV-Scanner 2.7.1) | Queries the OSV public vulnerability database for package versions | Adds publicly disclosed vulnerability context to packages | Runs `osv-scanner scan source -L <CycloneDX SBOM> --all-packages --format json --output-file ...` per repository; exit code 1 with valid JSON is accepted as a result | Implemented via OSV-Scanner CLI; direct OSV API usage is not implemented |
+| **GUAC** | Supply-chain metadata ingestion and dependency-graph analysis | Planned graph layer for relating projects, packages, and security evidence in BEAR's broader design | **Not used in the current implementation** | **Planned only; not implemented** |
+| **SPDX** | Standard SBOM format | Interoperable SBOM output | Syft writes one SPDX JSON file per repository; the current normalization code does **not** read SPDX files | Generated and saved; not parsed |
+| **CycloneDX** | Standard SBOM format | Interoperable SBOM input for package extraction and OSV scanning | Syft writes one CycloneDX JSON file per repository; `normalize.py` reads its `library` components; OSV-Scanner uses this file as input | Implemented for parsing and OSV input |
+
+**Versions recorded in `data/raw/run_manifest.json`:**
+
+| Tool | Recorded version | Where recorded |
+| --- | --- | --- |
+| git | 2.51.0 | `tool_version` in clone entries (`git version 2.51.0`) |
+| OpenSSF Scorecard | v5.7.0 | Top-level `tool_versions.scorecard` |
+| Syft | 1.57.2 | Top-level `tool_versions.syft` |
+| OSV-Scanner | 2.7.1 | Top-level `tool_versions.osv-scanner` |
+| Python | 3.13.6 | Environment used for processing and test runs; not recorded in `run_manifest.json` |
+
+## F. Repository structure
+
+The actual repository layout is shown below. Counts in parentheses are from the saved snapshot; `data/raw/deps/` caches contain public metadata only.
+
+```text
+bear-mini-research/
+├── README.md
+├── README.template.md
+├── LICENSE
+├── sample.csv
+├── data_notes.md
+├── Makefile
+├── .gitignore
+├── src/
+│   ├── __init__.py
+│   ├── collect.py
+│   ├── normalize.py
+│   ├── map_deps.py
+│   ├── analyze.py
+│   └── report.py
+├── tests/
+│   ├── fixtures/
+│   │   ├── scorecard_sample.json
+│   │   ├── cyclonedx_sample.json
+│   │   └── osv_sample.json
+│   ├── test_normalize.py
+│   ├── test_map_deps.py
+│   └── test_analyze.py
+├── data/
+│   ├── raw/
+│   │   ├── run_manifest.json
+│   │   ├── scorecard/                 # 11 JSON results + 11 logs
+│   │   ├── sboms/                     # 11 SPDX JSON + 11 CycloneDX JSON + 11 logs
+│   │   ├── osv/                       # 11 JSON results + 11 logs
+│   │   └── deps/
+│   │       ├── map_manifest.json
+│   │       ├── registry/              # cached npm and PyPI metadata
+│   │       ├── scorecard_cache/       # cached public Scorecard API lookups
+│   │       └── logs/                  # 11 git clone logs
+│   └── processed/
+│       ├── projects.csv
+│       ├── scorecard_checks.csv
+│       ├── packages.csv
+│       ├── vulns.csv
+│       ├── dep_repo_map.csv
+│       └── coverage.csv
+├── reports/
+│   ├── coverage.md
+│   ├── rq1_checks.csv
+│   ├── rq1_checks.md
+│   ├── rq2_thresholds.csv
+│   ├── rq2_thresholds.md
+│   ├── rq3_packages.csv
+│   └── rq3_packages.md
+└── .cache/                            # local git checkouts; gitignored
+```
+
+| Path | Purpose |
+| --- | --- |
+| `README.md` | Project documentation. `src/report.py` can regenerate this file from `README.template.md`; this version was written as a standalone review document. Running `make analyze` or `make all` will overwrite it with the template-rendered version. |
+| `README.template.md` | Template used by `src/report.py` to generate the pipeline README. |
+| `LICENSE` | MIT License for the code, plus the CC BY 4.0 notice for documentation, reports, and processed tables. |
+| `sample.csv` | Input sample: repository, ecosystem, and pinned commit SHA for each repo-ecosystem row. |
+| `data_notes.md` | Inspection notes written before running security tools: candidate repos, lockfiles, and selection decisions. |
+| `Makefile` | Entry points: `collect`, `process`, `analyze`, `all`, `test`. |
+| `src/collect.py` | Clones pinned commits, runs Scorecard/Syft/OSV-Scanner, writes raw files, logs, and `run_manifest.json`. |
+| `src/normalize.py` | Parses raw JSON into processed CSVs; handles Scorecard check statuses, PURL parsing, package extraction, and vulnerability extraction. |
+| `src/map_deps.py` | Maps PURLs to GitHub source repositories through registry metadata, looks up cached Scorecard API scores, and writes `dep_repo_map.csv` and `coverage.csv`. |
+| `src/analyze.py` | Builds RQ1, RQ2, and RQ3 tables from processed CSVs only. |
+| `src/report.py` | Renders Markdown reports and regenerates `README.md` from `README.template.md`; adds no numerical values beyond those in saved files. |
+| `data/raw/` | Saved snapshots from the tools, raw logs, and manifests. |
+| `data/raw/deps/` | Registry metadata cache, Scorecard API cache, mapping manifest, and git clone logs. |
+| `data/processed/` | Normalized CSVs consumed by analysis. |
+| `reports/` | RQ CSV tables, Markdown tables, and `coverage.md`. |
+| `tests/` | Parser and analysis tests with one small fixture per tool. |
+| `.cache/` | Local shallow clones at pinned SHAs; gitignored and not part of the committed dataset. |
+
+## G. Getting started
+
+### Prerequisites
+
+- Git (the snapshot used git 2.51.0).
+- Python 3 (the snapshot used Python 3.13.6). The scripts use only the Python standard library; `certifi` is optional if TLS certificate validation fails on your Python installation.
+- OpenSSF Scorecard v5.7.0, Syft 1.57.2, and OSV-Scanner 2.7.1 to reproduce the scan environment.
+- A GitHub token for fresh Scorecard scans. No token is required to inspect or rebuild from the saved raw files and caches.
+
+### Installation
 
 ```bash
-# Tools (versions used for this snapshot are above)
+# Clone the repository after it is published to GitHub
+git clone https://github.com/Shivala-08/bear-research.git
+cd bear-research
+
+# Python has no required third-party dependencies.
+# Optional TLS fallback on Python installations with missing CA certificates:
+python3 -m pip install certifi
+
+# One observed installation method on macOS; use the official installation
+# instructions for your platform if Homebrew is not available.
 brew install scorecard syft osv-scanner
 
-# Python 3.9+; scripts use only the standard library.
-# If urllib TLS fails on your Python, install certifi: pip install certifi
+# Check the installed CLI tools
+scorecard version
+syft version
+osv-scanner --version
+```
 
-# GitHub token: read from gh CLI, exported only in your shell
+Official tool documentation: [OpenSSF Scorecard](https://github.com/ossf/scorecard), [Syft](https://github.com/anchore/syft), [OSV-Scanner](https://github.com/google/osv-scanner), [OSV](https://osv.dev/).
+
+### Environment variables
+
+| Variable | Required? | Purpose |
+| --- | --- | --- |
+| `GITHUB_AUTH_TOKEN` | Required for fresh Scorecard scans (`make collect`); not required for offline rebuilds | Passed to the `scorecard` process. The collector records whether the variable was set and never writes its value to logs, manifests, or CSVs. |
+| `BEAR_OFFLINE` | Optional | Set to `1` to make `src/map_deps.py` use only cached registry and Scorecard API responses and make no network requests. |
+
+```bash
+# Option A: use an existing gh CLI login (token is exported only in this shell)
 export GITHUB_AUTH_TOKEN="$(gh auth token)"
 
-# 1. Run Scorecard, Syft and OSV-Scanner for every repo at its pinned SHA.
-#    Writes data/raw/ and data/raw/run_manifest.json. Slow; uses network.
+# Option B: use a placeholder that you replace locally; never commit a real token
+export GITHUB_AUTH_TOKEN="<YOUR_GITHUB_TOKEN>"
+```
+
+No `.env` loader is implemented. The repository contains no credentials or API tokens.
+
+### Execution commands
+
+```bash
+# Refresh raw scans from the network. Needs git, the three CLI tools,
+# GITHUB_AUTH_TOKEN for Scorecard, and network access. This overwrites
+# data/raw/ and run_manifest.json with a new snapshot.
 make collect
 
-# 2. Rebuild processed CSVs, dependency map and coverage from raw files.
-#    Uses cached registry and Scorecard lookups; first run needs network.
+# Rebuild processed CSVs and the dependency map from saved raw files.
+# Uses caches when present; the first run may need network access.
 make process
 
-# 3. Rebuild RQ tables, Markdown reports and README.md from processed CSVs.
+# Same mapping step with no network requests; requires existing caches.
+BEAR_OFFLINE=1 make process
+
+# Rebuild RQ tables and Markdown reports.
+# WARNING: this runs src/report.py, which rewrites README.md from README.template.md.
 make analyze
 
-# One command to rebuild processed data and reports from saved raw files:
+# Rebuild processed data, dependency mapping, reports, and README from saved
+# raw files. Does not re-run Scorecard, Syft, or OSV-Scanner.
 make all
+BEAR_OFFLINE=1 make all
 
-# Parser and analysis tests
+# Run the 20 parser and analysis unit tests.
 make test
 ```
 
-`make collect` skips failed commands and records them; it does not crash the loop.
-If a tool fails, check the log path in `run_manifest.json` and the raw log file.
+**Important README note:** this `README.md` is a hand-written review document. `make analyze` and `make all` invoke `src/report.py`, which replaces `README.md` with the version rendered from `README.template.md`. Save or restore this file if you want to keep it while regenerating reports.
 
-## Coverage
+### Expected output locations
 
-| Repo | Deps total | With valid PURL | With source repo | With Scorecard result | With OSV result |
-| --- | --- | --- | --- | --- | --- |
-| Shivala-08/deploy-forge | 197 | 197 | 192 | 136 | 197 |
-| Shivala-08/cinevault | 468 | 468 | 463 | 328 | 468 |
-| Shivala-08/context-shifter | 1 | 1 | 1 | 0 | 1 |
-| Shivala-08/codebase-chunker | 43 | 43 | 42 | 35 | 43 |
-| Shivala-08/viswarupam-slm | 162 | 162 | 160 | 128 | 162 |
-| axios/axios | 215 | 215 | 208 | 170 | 213 |
-| pallets/flask | 100 | 100 | 99 | 76 | 100 |
-| vuejs/core | 628 | 627 | 618 | 430 | 627 |
-| sveltejs/svelte | 450 | 450 | 447 | 307 | 450 |
-| fastapi/fastapi | 167 | 167 | 159 | 97 | 167 |
-| pydantic/pydantic | 202 | 201 | 190 | 135 | 201 |
+| Output | Location |
+| --- | --- |
+| Scan manifest and command provenance | `data/raw/run_manifest.json` |
+| Raw Scorecard results and logs | `data/raw/scorecard/` |
+| Raw SPDX and CycloneDX SBOMs and logs | `data/raw/sboms/` |
+| Raw OSV-Scanner results and logs | `data/raw/osv/` |
+| Registry and Scorecard API caches, mapping manifest | `data/raw/deps/` |
+| Normalized data tables | `data/processed/*.csv` |
+| Research tables and coverage report | `reports/` |
+| Generated documentation (when `make analyze` runs) | `README.md` |
 
-Unique PURLs mapped: **2210**. Status counts: `mapped_no_score`: 642, `mapped_scored`: 1519, `unmapped`: 49.
+## H. Experimental methodology
 
-Raw mapping files are in `data/processed/dep_repo_map.csv` (one row per PURL) and
-`data/processed/coverage.csv` (one row per repo). `Deps total` includes every
-CycloneDX `library` component Syft reports, including components from other
-ecosystems (for example a Rust crate or a GitHub Actions workflow) that have no
-npm/PyPI PURL; those are counted in `Deps total` and not in `With valid PURL`.
-Mapping status values:
+### 1. Repository selection
 
-- `mapped_scored`: source repo found and public Scorecard API returned a score.
-- `mapped_no_score`: source repo found, but no Scorecard score was available
-  (for example HTTP 404 or missing score). This is **not** a low score.
-- `unmapped`: no GitHub source repo could be identified from registry metadata.
-- `ambiguous`: registry metadata pointed to more than one distinct GitHub repo;
-  no score lookup is done.
+The sample is a **convenience sample**, not a random or representative sample. Selection required a public repository, a default branch that could be named, and a lockfile or pinned manifest where possible. `data_notes.md` records the inspection notes from before the security tools were run.
 
-## Results
+- **Own repositories (5):** `Shivala-08/deploy-forge`, `Shivala-08/cinevault`, `Shivala-08/context-shifter`, `Shivala-08/codebase-chunker`, `Shivala-08/viswarupam-slm`. These are public student repositories, mostly solo projects.
+- **External repositories (6):** `axios/axios` (npm), `pallets/flask` (PyPI), `vuejs/core` (npm), `sveltejs/svelte` (npm), `fastapi/fastapi` (PyPI), and `pydantic/pydantic` (PyPI).
+- The first external pair (`axios/axios`, `pallets/flask`) was chosen before running tools and scored below the lowest RQ2 threshold. A fixed batch of four additional external repositories with root lockfiles was then pre-registered and added to test RQ2 with a non-zero denominator. All four were kept regardless of their scores. `data_notes.md` records this decision.
+- `codebase-chunker` and `viswarupam-slm` have both npm and PyPI dependencies, so each appears twice in `sample.csv`. They count in both ecosystems for RQ1 and once as a project for RQ2 and RQ3.
+- The final sample has **11 repositories**, **13 repo-ecosystem rows**, and **2 ecosystems** (npm and PyPI).
 
-All numbers below are generated by `src/report.py` from the saved CSV files. Do not
-edit these tables by hand. Collection manifest timestamp: `2026-12-15T10:25:42+00:00`.
+### 2. Scorecard result collection
 
-### RQ1: Which Scorecard checks fail most often?
+`src/collect.py` checks out each repository at the commit SHA in `sample.csv` and runs:
 
-| Ecosystem | Check | Pass | Fail | Not evaluated | Total | Repos |
-| --- | --- | --- | --- | --- | --- | --- |
-| npm | Branch-Protection | 0 | 8 | 0 | 8 | 8 |
-| npm | CII-Best-Practices | 0 | 8 | 0 | 8 | 8 |
-| npm | Fuzzing | 0 | 8 | 0 | 8 | 8 |
-| npm | SAST | 0 | 8 | 0 | 8 | 8 |
-| npm | Vulnerabilities | 1 | 7 | 0 | 8 | 8 |
-| npm | Code-Review | 2 | 6 | 0 | 8 | 8 |
-| npm | Pinned-Dependencies | 2 | 6 | 0 | 8 | 8 |
-| npm | Contributors | 3 | 5 | 0 | 8 | 8 |
-| npm | Dependency-Update-Tool | 3 | 5 | 0 | 8 | 8 |
-| npm | Security-Policy | 3 | 5 | 0 | 8 | 8 |
-| npm | Token-Permissions | 2 | 4 | 2 | 8 | 8 |
-| npm | Maintained | 4 | 4 | 0 | 8 | 8 |
-| npm | Signed-Releases | 0 | 1 | 7 | 8 | 8 |
-| npm | CI-Tests | 2 | 1 | 5 | 8 | 8 |
-| npm | License | 7 | 1 | 0 | 8 | 8 |
-| npm | Packaging | 2 | 0 | 6 | 8 | 8 |
-| npm | Dangerous-Workflow | 6 | 0 | 2 | 8 | 8 |
-| npm | Binary-Artifacts | 8 | 0 | 0 | 8 | 8 |
-| PyPI | Branch-Protection | 0 | 5 | 0 | 5 | 5 |
-| PyPI | CII-Best-Practices | 0 | 5 | 0 | 5 | 5 |
-| PyPI | Code-Review | 0 | 5 | 0 | 5 | 5 |
-| PyPI | Pinned-Dependencies | 1 | 4 | 0 | 5 | 5 |
-| PyPI | SAST | 1 | 4 | 0 | 5 | 5 |
-| PyPI | Vulnerabilities | 1 | 4 | 0 | 5 | 5 |
-| PyPI | Fuzzing | 2 | 3 | 0 | 5 | 5 |
-| PyPI | Contributors | 3 | 2 | 0 | 5 | 5 |
-| PyPI | Dependency-Update-Tool | 3 | 2 | 0 | 5 | 5 |
-| PyPI | Maintained | 3 | 2 | 0 | 5 | 5 |
-| PyPI | Security-Policy | 3 | 2 | 0 | 5 | 5 |
-| PyPI | Signed-Releases | 0 | 1 | 4 | 5 | 5 |
-| PyPI | Token-Permissions | 2 | 1 | 2 | 5 | 5 |
-| PyPI | License | 4 | 1 | 0 | 5 | 5 |
-| PyPI | Packaging | 0 | 0 | 5 | 5 | 5 |
-| PyPI | CI-Tests | 3 | 0 | 2 | 5 | 5 |
-| PyPI | Dangerous-Workflow | 3 | 0 | 2 | 5 | 5 |
-| PyPI | Binary-Artifacts | 5 | 0 | 0 | 5 | 5 |
+```bash
+scorecard --repo github.com/OWNER/REPO --format json --show-details
+```
 
-Full table: `reports/rq1_checks.csv`. Markdown with notes: `reports/rq1_checks.md`.
+Scorecard scans the remote default branch through the GitHub API, not the local checkout. The manifest records both the pinned SHA and the SHA reported by Scorecard. In this snapshot all 11 Scorecard scans reported a scanned commit SHA equal to the pinned SHA in `sample.csv`, but this equality is an observation, not a guarantee for future scans. Scorecard check scores of -1 or missing are mapped to `not_evaluated`; scores 0–6 are mapped to `fail`, and scores >= 7 to `pass` for RQ1 only.
 
-Assumption: pass = check score >= 7, fail = score 0-6, not evaluated = -1 or
-missing. Scorecard does not define a binary pass/fail, so this cutoff is a pilot
-choice. `not_evaluated` is kept separate from `fail` and is not merged into it.
+### 3. SBOM generation
 
-### RQ2: Do well-scored projects depend on weak or vulnerable packages?
+`src/collect.py` runs Syft on the pinned local checkout:
+
+```bash
+syft scan dir:<pinned-checkout> -o spdx-json=<file>.spdx.json -o cyclonedx-json=<file>.cdx.json
+```
+
+Both SPDX and CycloneDX JSON files are saved. `src/normalize.py` reads only the CycloneDX file and keeps `library` components (skipping Syft `file` components). It filters components whose PURL ecosystem is not allowed for that repository by `sample.csv`; components with no PURL are still retained with an empty ecosystem. For example, the snapshot includes two such non-target rows: `pydantic-core` (Rust crate component without a PURL) for `pydantic/pydantic`, and a GitHub Actions workflow component for `vuejs/core`.
+
+The quality of the SBOM depends heavily on manifest files:
+
+- `Shivala-08/context-shifter` has its lockfile under `cli/`; Syft scanned the whole repository, but the resulting normalized package table has only one npm row: the project's own `context-shifter@0.1.1`. Its lockfile dev entries were not cataloged by Syft in this snapshot.
+- `Shivala-08/codebase-chunker` has an npm lockfile, but its Python `backend/requirements.txt` uses only `>=` lower bounds. The normalized PyPI contribution for that repository is zero packages.
+- `pallets/flask`, `fastapi/fastapi`, `pydantic/pydantic`, and `viswarupam-slm` provide `uv.lock` files; `vuejs/core` and `sveltejs/svelte` provide `pnpm-lock.yaml`; other npm repositories use `package-lock.json`.
+
+### 4. Package identification and normalization
+
+`src/normalize.py` parses PURLs into ecosystem type, package name, and version, including URL-encoded scoped npm names such as `pkg:npm/%40auth/core@0.41.2`. The display ecosystem maps `pypi` to `PyPI` and keeps `npm` as `npm`. Duplicate components within a repository are deduplicated by `(purl, name, version)`.
+
+Package identity for mapping, OSV matching, and RQ3 is the **full PURL including version**. The snapshot contains 2,633 package rows, 2,631 rows with a non-empty PURL, and 2,210 unique PURLs. The two rows without a PURL are retained in `packages.csv` with ecosystem `""` but are not mapped or matched.
+
+The CycloneDX output used here does not identify the root project's direct dependency edges. Consequently, `direct_or_transitive` and `depth` are set to `unknown` for every package row; the pipeline does not guess them.
+
+### 5. Vulnerability matching using OSV-Scanner
+
+`src/collect.py` runs OSV-Scanner on the CycloneDX SBOM:
+
+```bash
+osv-scanner scan source -L <CycloneDX SBOM> --all-packages --format json --output-file <file>.osv.json
+```
+
+`--all-packages` makes OSV-Scanner return a package entry for every package it can query, not only packages with vulnerabilities. Exit code 0 is accepted as success; exit code 1 is accepted as a valid result only when the output JSON parses, because OSV-Scanner exits 1 when it finds vulnerabilities. Raw OSV JSON and logs are saved in `data/raw/osv/`.
+
+`src/normalize.py` extracts `(purl, osv_id)` rows from the saved JSON, deduplicates them across repositories, and records aliases, reported severity, and fixed versions using simple heuristics:
+
+- `severity_as_reported` uses OSV `database_specific.severity` when present; otherwise it joins the first available CVSS vector/type strings from OSV `severity`.
+- `fixed_version` collects fixed event values from matching OSV affected ranges and joins multiple values with `;`; it is a best-effort summary, not a complete range model.
+- OSV output is not filtered by the repository's allowed ecosystems in `normalize.py`; therefore `vulns.csv` contains 79 distinct PURLs, while only 77 of the 2,210 PURLs in `packages.csv` appear in `vulns.csv`. The two extra PURLs are `pkg:cargo/serde_json@1.0.154` and `pkg:github/pypa/gh-action-pypi-publish@v1.14.2`, which were reported by OSV-Scanner for non-target-ecosystem components.
+
+### 6. Dependency relationship analysis
+
+Dependency relationships here are **package occurrences plus source-repository mapping**, not a resolved dependency graph:
+
+1. For every unique PURL in `packages.csv` that has a valid npm or PyPI PURL, `src/map_deps.py` reads registry metadata:
+   - npm: `https://registry.npmjs.org/<name>/latest`, using `repository` and then `homepage`.
+   - PyPI: `https://pypi.org/pypi/<name>/json`, using source-like `project_urls` keys, then homepage/home keys, then `home_page`.
+2. Only GitHub URLs and `owner/repo` shorthands are normalized to lowercase `owner/repo`. A single distinct candidate becomes `source_repo`.
+3. The mapper looks up the public Scorecard API at `https://api.securityscorecards.dev/projects/github.com/OWNER/REPO`, with cached responses and retry handling for HTTP 429.
+4. Mapping statuses are `mapped_scored`, `mapped_no_score`, `unmapped`, and `ambiguous`. In this snapshot there are 1,519 `mapped_scored`, 642 `mapped_no_score`, 49 `unmapped`, and 0 `ambiguous` unique PURLs.
+
+The pilot does **not** run Scorecard on dependency repositories itself; dependency scores come from the public Scorecard API cache. A package published from a monorepo inherits the Scorecard of the whole source repository, not a package-specific score.
+
+`coverage.csv` counts per repository: total package rows, rows with a valid PURL, rows with an identifiable source repository (`mapped_scored` or `mapped_no_score`), rows with a Scorecard result (`mapped_scored` only), and rows whose PURL appears in that repository's saved OSV result.
+
+### 7. Data processing
+
+The pipeline stages are:
+
+```text
+data/raw/*.json
+  -> src/normalize.py
+       projects.csv, scorecard_checks.csv, packages.csv, vulns.csv
+  -> src/map_deps.py
+       dep_repo_map.csv, coverage.csv
+       caches under data/raw/deps/
+  -> src/analyze.py
+       reports/rq1_checks.csv, rq2_thresholds.csv, rq3_packages.csv
+  -> src/report.py
+       reports/*.md and README.md (from README.template.md)
+```
+
+Missing raw files are tolerated by `normalize.py`: a missing SBOM results in no package rows, and a missing Scorecard file results in no score rather than a crash. This means coverage columns must be read with results.
+
+### 8. Research question evaluation
+
+- **RQ1:** `build_rq1()` maps each repository to the ecosystems listed in `sample.csv`, then counts `pass`, `fail`, and `not_evaluated` for every check name and ecosystem. Mixed-ecosystem repos count in both ecosystem columns. Rows are sorted by ecosystem, then fail count, not-evaluated count, and check name.
+- **RQ2:** `build_rq2()` loops over thresholds 7, 8, and 9. For each project with a non-missing overall score >= threshold, it scans the project's package PURLs. It counts a project as having a low-scoring dependency if any mapped dependency Scorecard overall is below the threshold; it counts a project as having a vulnerable dependency if any exact PURL is in `vulns.csv`. A project is in `well_scored_with_either` if it meets either condition. Shares are computed only when the denominator is non-zero. Coverage columns count dependencies of the well-scored projects only.
+- **RQ3:** `build_rq3()` groups packages by full PURL, adds distinct sampled project names, counts projects whose saved OSV output contains that PURL, counts distinct OSV IDs in `vulns.csv`, and joins the mapped dependency Scorecard result. Rows are ranked by project count descending, OSV ID count descending, mapped Scorecard score ascending (missing scores last), and PURL for determinism. Markdown shows the top 30; the CSV has all 2,210 PURLs.
+
+## I. Results and observations
+
+All figures below come from the saved snapshot and generated CSV files. The collection manifest generated at `2026-12-15T10:25:42+00:00` records 44 successful commands out of 44: 11 clone, 11 Scorecard, 11 Syft, and 11 OSV-Scanner runs.
+
+### Collection and sample summary
+
+| Metric | Observed value | Source |
+| --- | --- | --- |
+| Repositories examined | 11 | `sample.csv` |
+| Repo-ecosystem rows | 13 (8 npm, 5 PyPI) | `sample.csv`, `projects.csv` |
+| Ecosystems represented | 2 (npm, PyPI) | `sample.csv` |
+| Scorecard result files / check rows | 11 / 198 | `data/raw/scorecard/`, `scorecard_checks.csv` |
+| Syft SBOMs generated | 11 SPDX JSON + 11 CycloneDX JSON | `data/raw/sboms/` |
+| OSV-Scanner result files | 11 JSON | `data/raw/osv/` |
+| Raw command runs successful | 44 / 44 | `run_manifest.json` |
+| Package records | 2,633 | `packages.csv` |
+| Package records with non-empty PURL | 2,631 | `packages.csv` / `coverage.csv` |
+| Unique PURLs (full PURL including version) | 2,210 | `map_manifest.json` / `dep_repo_map.csv` |
+| Unique PURLs with a Scorecard result | 1,519 `mapped_scored` | `map_manifest.json` |
+| Unique PURLs with source repo but no Scorecard score | 642 `mapped_no_score` | `map_manifest.json` |
+| Unique PURLs unmapped / ambiguous | 49 / 0 | `map_manifest.json` |
+| Dependency rows with identifiable source repo | 2,579 of 2,633 | `coverage.csv` sum |
+| Dependency rows with Scorecard result | 1,842 of 2,633 | `coverage.csv` sum |
+| Dependency rows with OSV package result | 2,629 of 2,633 | `coverage.csv` sum |
+| Vulnerability rows `(purl, osv_id)` | 482 | `vulns.csv` |
+| Distinct OSV IDs | 364 | `vulns.csv` |
+| PURLs in `packages.csv` with at least one OSV record | 77 of 2,210 | `reports/rq3_packages.csv` |
+| Distinct PURLs in `vulns.csv` | 79 (includes two non-target PURLs) | `vulns.csv` |
+| Unit tests | 20 tests in 3 modules; all pass | `make test` |
+
+### Sampled projects and project-level Scorecard overall
+
+The table shows the 11 repositories and their pinned commits. Mixed-ecosystem repositories have one overall project score and count once for RQ2/RQ3.
+
+| Repository | Ecosystem(s) | Scorecard overall | Pinned commit SHA |
+| --- | --- | --- | --- |
+| `Shivala-08/deploy-forge` | npm | 2.6 | `f221d9e0b63ba8cff3f3fd4990414c3ce3b5d75c` |
+| `Shivala-08/cinevault` | npm | 2.2 | `276364f85cab63df35bc4a4f9efdd3629f8dafa0` |
+| `Shivala-08/context-shifter` | npm | 3.9 | `cc78f2bfaeb84732cc9932fb176785d29651180b` |
+| `Shivala-08/codebase-chunker` | npm, PyPI | 1.0 | `768a7346369afacf681c0dd72e43e169f7b886c9` |
+| `Shivala-08/viswarupam-slm` | npm, PyPI | 2.0 | `293706f8d3b83282dc54a3beed0f3e51f0403c0d` |
+| `axios/axios` | npm | 6.8 | `26fd9fd43a0c8690341a4254abcd60649c27e9c2` |
+| `pallets/flask` | PyPI | 6.8 | `49943b5a94413a530761350f04e896f76e8d620e` |
+| `vuejs/core` | npm | 6.2 | `c38f697f17840716c2ce6cdaba26ed7853b1c1e3` |
+| `sveltejs/svelte` | npm | 7.2 | `9aa1a82c3c3264611b8fa366ebd593a0d113cb93` |
+| `fastapi/fastapi` | PyPI | 7.5 | `96e1f9f35bb940b5ad94d107c924403e29ff1553` |
+| `pydantic/pydantic` | PyPI | 6.4 | `42b926def1c5980216035d0144c5f365fbd8791b` |
+
+Only two projects reached the lowest RQ2 threshold of 7: `fastapi/fastapi` (7.5) and `sveltejs/svelte` (7.2). All five own student repositories scored below 7. The per-repository package coverage table is in `reports/coverage.md` and `data/processed/coverage.csv`.
+
+### RQ1 — Common security gaps in this sample
+
+RQ1 counts Scorecard check outcomes by ecosystem. The full table has 36 rows (18 checks for each of npm and PyPI). Selected checks that fail often in this sample:
+
+| Scorecard check | npm: pass / fail / not evaluated (n=8) | PyPI: pass / fail / not evaluated (n=5) |
+| --- | --- | --- |
+| Branch-Protection | 0 / 8 / 0 | 0 / 5 / 0 |
+| CII-Best-Practices | 0 / 8 / 0 | 0 / 5 / 0 |
+| Code-Review | 2 / 6 / 0 | 0 / 5 / 0 |
+| Pinned-Dependencies | 2 / 6 / 0 | 1 / 4 / 0 |
+| SAST | 0 / 8 / 0 | 1 / 4 / 0 |
+| Vulnerabilities | 1 / 7 / 0 | 1 / 4 / 0 |
+| Fuzzing | 0 / 8 / 0 | 2 / 3 / 0 |
+
+`n` is the number of repo-ecosystem observations in that ecosystem. These are patterns in this small convenience sample, not ecosystem-wide estimates. Full outcomes, including checks with many `not_evaluated` results such as `Signed-Releases`, `Packaging`, and `CI-Tests`, are in `reports/rq1_checks.md` and `reports/rq1_checks.csv`.
+
+### RQ2 — Well-scored projects and dependency risk
 
 | Project threshold | Well-scored projects (denominator) | With low-scoring dep | With vulnerable dep | With either | Share with either | Deps with Scorecard / total | Deps with OSV result / total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 7 | 2 | 2 | 2 | 2 | 2/2 (100.0%) | 404/617 | 617/617 |
-| 8 | 0 | 0 | 0 | 0 | 0/0 | 0/0 | 0/0 |
-| 9 | 0 | 0 | 0 | 0 | 0/0 | 0/0 | 0/0 |
+| 7 | 2 | 2 | 2 | 2 | 2/2 (100.0%) | 404 / 617 | 617 / 617 |
+| 8 | 0 | 0 | 0 | 0 | 0/0 | 0 / 0 | 0 / 0 |
+| 9 | 0 | 0 | 0 | 0 | 0/0 | 0 / 0 | 0 / 0 |
 
-Full table: `reports/rq2_thresholds.csv`. Markdown with notes:
-`reports/rq2_thresholds.md`.
+At threshold 7, the denominator is 2 projects: `fastapi/fastapi` (7.5) and `sveltejs/svelte` (7.2). Both projects had at least one dependency with a mapped Scorecard overall below 7 and at least one dependency whose exact PURL appeared in `vulns.csv`. This is a two-project result, not evidence about well-scored projects in general. Thresholds 8 and 9 have zero well-scored projects, so no share exists there. The table uses the project-level and dependency-level definitions in Section C; a missing dependency Scorecard score is not treated as low.
 
-Generated summary: threshold 7: 2/2 well-scored projects (100.0%); threshold 8: 0/0 well-scored projects; threshold 9: 0/0 well-scored projects.
+### RQ3 — Shared packages and vulnerabilities in this sample
 
-Definitions: a project is well-scored when its own Scorecard overall is at least
-the threshold (7, 8 or 9). A dependency is low-scoring when its mapped Scorecard
-overall is below the same threshold. A dependency is vulnerable when its exact PURL
-appears in `vulns.csv`. These thresholds are exploratory, not established
-definitions. The denominator and coverage are next to every share. A missing
-dependency Scorecard result is never counted as low-scoring.
+The table shows the top shared PURLs and selected shared PURLs with OSV records. All rows shown have mapping status `mapped_scored`. Full ranking: `reports/rq3_packages.md` (top 30) and `reports/rq3_packages.csv` (all 2,210 PURLs).
 
-### RQ3: Do many projects rely on the same few weak packages?
+| Rank | Package@version | Ecosystem | Projects | Projects with OSV result | Distinct OSV IDs | Mapped Scorecard |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | `picocolors@1.1.1` | npm | 6 | 6 | 0 | 3.2 |
+| 2 | `debug@4.4.3` | npm | 5 | 5 | 0 | 2.8 |
+| 3 | `fsevents@2.3.3` | npm | 5 | 5 | 0 | 3.1 |
+| 4 | `ms@2.1.3` | npm | 5 | 5 | 0 | 5 |
+| 17 | `cross-spawn@7.0.6` | npm | 3 | 3 | 3 | 3.6 |
+| 57 | `postcss@8.4.31` | npm | 2 | 2 | 4 | 7.6 |
+| 58 | `sharp@0.34.5` | npm | 2 | 2 | 3 | 6.7 |
 
-| Rank | Package | Version | Ecosystem | Projects | Projects with OSV result | OSV vulns | Scorecard overall | Map status |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | picocolors | 1.1.1 | npm | 6 | 6 | 0 | 3.2 | mapped_scored |
-| 2 | debug | 4.4.3 | npm | 5 | 5 | 0 | 2.8 | mapped_scored |
-| 3 | fsevents | 2.3.3 | npm | 5 | 5 | 0 | 3.1 | mapped_scored |
-| 4 | ms | 2.1.3 | npm | 5 | 5 | 0 | 5 | mapped_scored |
-| 5 | shebang-command | 2.0.0 | npm | 4 | 4 | 0 | 3.1 | mapped_scored |
-| 6 | fdir | 6.5.0 | npm | 4 | 4 | 0 | 3.3 | mapped_scored |
-| 7 | shebang-regex | 3.0.0 | npm | 4 | 4 | 0 | 3.5 | mapped_scored |
-| 8 | path-key | 3.1.1 | npm | 4 | 4 | 0 | 3.6 | mapped_scored |
-| 9 | convert-source-map | 2.0.0 | npm | 4 | 4 | 0 | 3.9 | mapped_scored |
-| 10 | colorama | 0.4.6 | PyPI | 4 | 4 | 0 | 4.1 | mapped_scored |
-| 11 | isexe | 2.0.0 | npm | 4 | 4 | 0 | 4.5 | mapped_scored |
-| 12 | which | 2.0.2 | npm | 4 | 4 | 0 | 5.5 | mapped_scored |
-| 13 | typing-extensions | 4.16.0 | PyPI | 4 | 4 | 0 | 8.7 | mapped_scored |
-| 14 | @jridgewell/remapping | 2.3.5 | npm | 4 | 4 | 0 | no score | mapped_no_score |
-| 15 | @jridgewell/trace-mapping | 0.3.31 | npm | 4 | 4 | 0 | no score | mapped_no_score |
-| 16 | function-bind | 1.1.2 | npm | 4 | 4 | 0 | no score | mapped_no_score |
-| 17 | cross-spawn | 7.0.6 | npm | 3 | 3 | 3 | 3.6 | mapped_scored |
-| 18 | cssesc | 3.0.0 | npm | 3 | 3 | 0 | 2 | mapped_scored |
-| 19 | immediate | 3.0.6 | npm | 3 | 3 | 0 | 2.1 | mapped_scored |
-| 20 | is-number | 7.0.0 | npm | 3 | 3 | 0 | 2.1 | mapped_scored |
-| 21 | fast-deep-equal | 3.1.3 | npm | 3 | 3 | 0 | 2.3 | mapped_scored |
-| 22 | require-from-string | 2.0.2 | npm | 3 | 3 | 0 | 2.3 | mapped_scored |
-| 23 | escalade | 3.2.0 | npm | 3 | 3 | 0 | 2.9 | mapped_scored |
-| 24 | clsx | 2.1.1 | npm | 3 | 3 | 0 | 3 | mapped_scored |
-| 25 | is-extglob | 2.1.1 | npm | 3 | 3 | 0 | 3 | mapped_scored |
-| 26 | to-regex-range | 5.0.1 | npm | 3 | 3 | 0 | 3 | mapped_scored |
-| 27 | js-tokens | 4.0.0 | npm | 3 | 3 | 0 | 3.2 | mapped_scored |
-| 28 | fill-range | 7.1.1 | npm | 3 | 3 | 0 | 3.3 | mapped_scored |
-| 29 | mdurl | 0.1.2 | PyPI | 3 | 3 | 0 | 3.4 | mapped_scored |
-| 30 | object-assign | 4.1.1 | npm | 3 | 3 | 0 | 3.6 | mapped_scored |
+`picocolors@1.1.1` is the most widely shared exact PURL in this sample (6 distinct projects) and has no OSV record for that version. `cross-spawn@7.0.6` is the most shared PURL with OSV records (3 projects and 3 distinct OSV IDs). OSV ID counts are raw counts of records matching the exact PURL, not a severity-weighted or exploitability score; one PyPI PURL in this snapshot (`filelock@3.32.2`, one project) has 39 OSV IDs. The mapped Scorecard value belongs to the source repository of the package, not to the package itself.
 
-Full table: `reports/rq3_packages.csv`. Markdown with notes:
-`reports/rq3_packages.md`.
+### Observed, preliminary, and open
 
-PURLs are grouped by the full PURL (name and version), count distinct sampled
-projects, and join OSV findings and the mapped dependency Scorecard score. The
-`Projects with OSV result` column shows how many of those projects have an OSV
-package result for that PURL. Aggregates only; no maintainers are named.
+- **Observed (direct from saved files):** 44/44 collection commands succeeded; 11 repositories across 2 ecosystems were scanned; all 11 Scorecard result files, 11 SPDX SBOMs, 11 CycloneDX SBOMs, and 11 OSV result files were saved. The processed data has 2,633 package rows and 2,210 unique PURLs. In RQ1, Branch-Protection and CII-Best-Practices fail in every sampled repo-ecosystem observation. In RQ2, the threshold-7 denominator is 2 and both projects have a dependency with low mapped Scorecard or an OSV record. In RQ3, `picocolors@1.1.1` appears in 6 projects.
+- **Preliminary observations (sample-bound):** In this small sample, high repository scores co-occurred with at least one low-scoring or publicly vulnerable dependency. Common repository-level gaps include branch protection, code review, SAST, pinned dependencies, and vulnerability practices. Some popular packages appear across many sampled projects, including packages with low source-repository scores. These patterns cannot be generalized to npm, PyPI, or open source as a whole.
+- **Hypotheses for future tests:** Larger, pre-registered samples with balanced ecosystems may show whether the RQ2 pattern persists. Direct dependencies may show a different relationship than transitive or development dependencies. Explicit dependency graphs may change which packages are considered inherited risk.
+- **Unanswered questions:** Are the RQ1 patterns due to the sample's many solo student repositories? What are the shares at thresholds 8 and 9 with a larger sample? How much of RQ2 depends on direct vs transitive/dev dependencies? How should Scorecard check outcomes be weighted for dependency risk? Does GUAC graph analysis change the ranking? Are OSV record counts associated with exploitability or severity? No causal claim is made.
 
-### Key observations from this snapshot
+## J. Data quality and limitations
 
-- Dependency mapping: 2210 unique PURLs; mapped_no_score: 642, mapped_scored: 1519, unmapped: 49.
-- OSV findings: 77 of 2210 unique PURLs have at least one OSV record for that exact version.
-- Most shared PURL: picocolors 1.1.1 (npm), in 6 sampled projects; mapped Scorecard overall: 3.2.
-- Most shared PURL with an OSV record: cross-spawn 7.0.6 (npm), in 3 sampled projects, 3 OSV records; mapped Scorecard overall: 3.6.
-- Coverage totals across 11 repos: 2633 dependency rows; 2579 with a source repo, 1842 with a Scorecard result, 2629 with an OSV result.
+1. **Small, non-representative sample.** The 11 repositories are a convenience sample: five own student repositories and six external projects. The sample is not statistically representative. Most own repositories are solo projects and score low on branch protection, code review, and security policy. The fixed external batch added after the initial RQ2 denominator was zero keeps all four added repositories, but the well-scored count is only 2 at threshold 7 and 0 at thresholds 8 and 9.
+2. **Missing Scorecard results are not low scores.** For dependency mapping, 642 of 2,210 unique PURLs are `mapped_no_score` (source repository identified but no public Scorecard API score), 49 are `unmapped`, and 0 are `ambiguous`. Missing dependency Scorecard results are excluded from `deps_with_scorecard` and are never counted as low-scoring. At row level, 1,842 of 2,633 package rows have a Scorecard result.
+3. **Incomplete SBOMs.** SBOM completeness depends on lockfiles and Syft catalogers. `Shivala-08/codebase-chunker` has an unpinned `backend/requirements.txt` (`>=` only), so its PyPI package count is zero even though the repository is listed for PyPI. `Shivala-08/context-shifter` has only one normalized npm row: the repository's own package `context-shifter@0.1.1`; its dev-only lockfile entries were not cataloged. Small lockfiles or missing dev entries undercount packages and affect all three RQs.
+4. **Non-target components and package filters.** `packages.csv` keeps two library components without a PURL (ecosystem `""`): a Rust crate component in `pydantic/pydantic` and a GitHub Actions workflow file in `vuejs/core`. `vulns.csv` is not ecosystem-filtered, so it contains 79 distinct PURLs while only 77 of the 2,210 PURLs in `packages.csv` have an OSV record. Two OSV PURLs (`pkg:cargo/serde_json@1.0.154` and `pkg:github/pypa/gh-action-pypi-publish@v1.14.2`) are outside the npm/PyPI package table.
+5. **Package identities and missing metadata.** PURL parsing handles URL-encoded names and uses full PURL including version, but 2 package rows have no PURL. Different versions of the same package are separate PURLs. Missing PURLs and missing source repositories are kept visible in coverage rather than silently dropped.
+6. **Package-to-repository mapping is noisy.** Registry metadata comes from the package's current `latest` metadata (npm) or current PyPI JSON, not necessarily from the exact historical version in the SBOM. Metadata can point to a monorepo, a documentation site, a fork, a moved repository, or multiple candidates. Only one distinct GitHub candidate is used; more than one would be marked `ambiguous` and excluded from mapped counts (0 in this snapshot). Package-level risk is represented by the Scorecard of the whole source repository, which is a proxy, not a package-specific security assessment.
+7. **Dependency depth is unknown.** All 2,633 package rows have `direct_or_transitive = unknown` and `depth = unknown`. Syft's CycloneDX output used here does not expose the root project's direct dependency edges. RQ2 and RQ3 therefore treat every cataloged package occurrence the same, including development or transitive packages that Syft happens to catalog. A resolved dependency graph is not implemented; GUAC is not integrated.
+8. **OSV coverage and automated matching.** OSV-Scanner queries publicly disclosed records. No OSV match means no public record was found for that exact PURL, not proof of safety. 2,629 of 2,633 dependency rows have an OSV package result; four rows lack one (two without PURLs and two npm rows in `axios/axios`). OSV records can be version-specific and can include multiple IDs for one package. Vulnerability rows are counted as distinct `(purl, osv_id)` pairs; they are not severity-weighted, deduplicated across aliases/CVEs, or manually reviewed for applicability or exploitability. `fixed_version` and `severity_as_reported` are heuristic summaries.
+9. **Missing data can bias results.** If packages or lockfiles are missing, vulnerable or weak dependencies may be missing from the counts. If Scorecard API lookups fail or return no score, the dependency is `mapped_no_score`; treating that as safe or weak would be wrong. Coverage columns are part of the result, not an appendix.
+10. **Ecosystem differences.** npm and PyPI have different manifest formats, registry metadata shapes, and package naming conventions. The sample is unbalanced (8 npm observations, 5 PyPI observations), and mixed-ecosystem repositories contribute to both sides in RQ1. Cross-ecosystem comparisons are descriptive only.
+11. **Time sensitivity and mixed score snapshots.** Scorecard and OSV data are snapshots collected on 2026-12-15. Project Scorecard scores come from fresh CLI runs; dependency Scorecard scores come from the public API cache, whose data may be older and from a different date. Registry metadata and OSV records change over time. Re-running `make collect` or clearing caches can change numbers. The raw collection manifest timestamp is `2026-12-15T10:25:42+00:00`; the current `map_manifest.json` records an offline rebuild at `2026-12-15T10:29:43+00:00`.
+12. **Scorecard is a heuristic and the pass cutoff is a pilot choice.** Scorecard measures repository practices and configuration, not package vulnerability status. It scans the remote default branch rather than the pinned commit; in this snapshot all 11 reported scanned SHAs matched the pinned SHAs, but future scans can differ. The RQ1 binary pass/fail threshold (>= 7) and the RQ2 thresholds (7, 8, 9) are exploratory, not established definitions. Scorecard checks can have false positives and false negatives, and overall scores hide check-level details.
+13. **No causal or generalizable claims.** Correlations in this small convenience sample do not show that repository scores cause dependency vulnerabilities, or that a weak dependency is exploitable in the consuming project. GUAC graph analysis, statistical testing, severity weighting, threshold sensitivity analysis, and manual package audit are not implemented.
 
-## Reading before design: what BEAR adds
+## K. Reproducibility
 
-Earlier work by Zahan et al. evaluated OpenSSF Scorecard across npm and PyPI
-packages, found gaps in practices such as Code-Review, Maintained, Branch
-Protection, License and Security Policy, and noted that some checks have limited
-applicability there (for example, Pinned-Dependencies did not inspect
-`package.json` / lockfiles, and Packaging and Signed-Releases often returned
-not-evaluated scores). A related study asked whether Scorecard practices predict
-vulnerabilities in npm and PyPI packages, but later work describes its
-package-level vulnerability data, small dataset size and temporal mismatch as
-limits, with low explanatory power. BEAR adds whole dependency trees across
-ecosystems, combining Scorecard, SBOMs (Syft), GUAC and OSV to measure **inherited**
-risk from dependencies, and asks whether well-scored projects still depend on weak
-or vulnerable packages and whether many projects share the same weak packages.
+### Snapshot metadata and provenance
 
-This pilot tests a small version of that method and surfaces the method problems:
-missing dependency Scorecard scores, package-to-repo matching, unpinned manifests
-and coverage gaps.
+| Item | Value / location |
+| --- | --- |
+| Collection date | 2026-12-15 (UTC in manifest timestamps) |
+| Collection manifest | `data/raw/run_manifest.json`; `generated_at` = `2026-12-15T10:25:42+00:00` |
+| Collection commands | 44 entries: 11 clone, 11 scorecard, 11 syft, 11 osv; all status `ok` |
+| Mapping manifest | `data/raw/deps/map_manifest.json`; `generated_at` = `2026-12-15T10:29:43+00:00`, `offline: true` (last offline rebuild) |
+| Pinned repository commits | `sample.csv`, `data/raw/run_manifest.json`, `data/processed/projects.csv`; all 11 full SHAs shown in Section I |
+| Tool versions | Scorecard v5.7.0, Syft 1.57.2, OSV-Scanner 2.7.1, git 2.51.0 (manifest); Python 3.13.6 (environment) |
+| Token handling | Token read only from `GITHUB_AUTH_TOKEN`; never written to logs, manifest, or CSV |
+| Raw data sources | GitHub repositories; public npm and PyPI metadata APIs; public Scorecard API; OSV public database via OSV-Scanner |
 
-Sources:
-- LFX Mentorship program listing, "BEAR Mentorship Project: Measuring Inherited
-  Supply Chain Risk Across Open Source Ecosystems":
-  <https://mentorship.linuxfoundation.org/programs>
-- N. Zahan, P. Kanakiya, B. Hambleton, S. Shohan, L. Williams, "OpenSSF Scorecard:
-  On the Path Toward Ecosystem-Wide Automated Security Metrics", IEEE Security &
-  Privacy, 2023 (arXiv:2208.03412): <https://arxiv.org/abs/2208.03412>
-- N. Zahan, S. Shohan, D. Harris, L. Williams, "Do Software Security Practices
-  Yield Fewer Vulnerabilities?" (arXiv:2210.14884): <https://arxiv.org/abs/2210.14884>
-- "Assumptions to Evidence: Evaluating Security Practices Adoption and Their
-  Impact on Outcomes in the npm Ecosystem" (arXiv:2504.14026), which summarises
-  the Zahan et al. limits: <https://arxiv.org/html/2504.14026>
-- OpenSSF Scorecard documentation and scoring caveats:
-  <https://github.com/ossf/scorecard>
+Each `run_manifest.json` entry records repo, step, tool, tool version, command, pinned commit SHA, scanned commit SHA, start/finish timestamps, exit code, status, notes, data source, output paths, and log path. Each raw file has a matching log file under the corresponding `data/raw/` subdirectory.
 
-## Limitations
+### Input files and schemas
 
-1. **Sample size and selection.** 11 repositories (13 repo-ecosystem rows) are a
-   convenience sample, chosen before results but mostly solo student projects.
-   This is not statistically representative. The external projects are a small
-   convenience subset and cannot support ecosystem-wide claims.
-2. **Solo-student repos cluster low.** Most own repos score low because solo repos
-   usually lack branch protection, review rules and security policies. RQ2
-   thresholds 8 and 9 may have a very small denominator (or zero); the table shows
-   the denominator next to every share. Do not compare shares across thresholds
-   without reading the denominator.
-3. **Missing data can bias results.** A missing dependency Scorecard score is
-   stored as no score, not as a low score. OSV-Scanner only returns publicly
-   disclosed records in OSV; no match means "no public record found", not "safe".
-   Some packages cannot be mapped to a GitHub source repo, and some repos have no
-   Scorecard score in the public API (for example new or small own repos).
-4. **Package-to-repo matching is hard and noisy.** Registry metadata can point to a
-   monorepo, a docs site, a fork or a moved repo. A package published from a
-   monorepo inherits the Scorecard of the whole repo, not of the package. Multiple
-   candidate repos are marked    `ambiguous` and excluded from mapped counts. PyPI
-   metadata is inconsistent across projects; npm metadata sometimes lacks a
-   repository URL. Registry metadata is fetched from the package's current
-   `latest` version (npm) or current PyPI JSON, not from the exact historical
-   version in the SBOM, so a repo URL can have moved since that version. Mapping
-   was not manually verified for every package.
-5. **Unpinned manifests and Syft cataloger limits give weak SBOMs.**
-   `codebase-chunker`'s `backend/requirements.txt` uses only `>=` lower bounds, so
-   Syft cannot resolve exact versions; such files can produce zero or very few PyPI
-   packages. In this snapshot `context-shifter` has only one npm package row:
-   its lockfile entries are dev-only (`"dev": true`) and Syft did not catalog
-   them; Syft also listed the project's own root package. This undercounts real
-   dependencies and affects coverage, RQ2 and RQ3. Small lockfiles in some repos
-   also produce very few packages. Treat coverage counts as part of the result.
-6. **Dependency graph details are unknown.** Syft's CycloneDX output does not say
-   which dependencies are direct or transitive for this input, so
-   `direct_or_transitive` and `depth` are stored as `unknown` and not guessed.
-   Repeated packages across multiple lockfiles in one repo are deduplicated by
-   PURL.
-7. **Scorecard is a heuristic snapshot.** Scorecard scans the remote default
-   branch, not the pinned SHA; both SHAs are in `run_manifest.json`. Checks have
-   false positives and false negatives, and aggregate scores hide which checks
-   passed. The binary pass/fail cutoff (>= 7) is a pilot assumption.
-8. **RQ2 definitions are exploratory.** Low-scoring uses the same threshold as the
-   project score. A vulnerable dependency is defined by an exact PURL match in
-   saved OSV output. A dependency with no OSV result is not counted as vulnerable
-   or safe. Coverage columns show how many dependencies had a Scorecard score and
-   an OSV result.
-9. **RQ3 groups by full PURL.** Different versions of the same package are separate
-   rows because PURL includes the version. Counts are distinct sampled projects,
-   not downloads or dependents across the whole ecosystem. Aggregates only; no
-   maintainer is named.
-10. **Time and mixed score snapshots.** Project Scorecard scores come from my
-    fresh Scorecard runs; dependency Scorecard scores come from the public
-    Scorecard API cache, which may be older (the cache stores the API date). A
-    dependency's API score can differ from a fresh Scorecard run, so project and
-    dependency scores are not guaranteed to be from the same day. OSV records and
-    registry metadata also change over time. Registry metadata and Scorecard API
-    lookups are cached; deleting caches and re-running later can change mapping
-    and results. OSV-Scanner exiting 1 on findings is treated as a valid result
-    only when the JSON file parses.
-11. **Scope not done.** No GUAC deployment (optional stretch), no dashboard, no
-    polished charts, no manual audit of every package, and no statistical tests.
-    Raw SBOM/OSV files can be large; the saved files are snapshots, not a live feed.
-12. **RQ2 sample limit.** Small denominator: threshold 7: 2 well-scored project(s); threshold 8: 0 well-scored project(s); threshold 9: 0 well-scored project(s). The extra external repositories were added as a fixed pre-registered batch after the first two external projects scored below the lowest threshold; all were kept regardless of their scores. Treat shares as preliminary and read the denominator and coverage next to every share.
+Inputs:
 
-## Assumptions
+- `sample.csv`: `repo, ecosystem, commit_sha`
+- Raw `data/raw/scorecard/*.json`, `data/raw/sboms/*.spdx.json`, `data/raw/sboms/*.cdx.json`, `data/raw/osv/*.osv.json`
+- Cached metadata under `data/raw/deps/registry/` and `data/raw/deps/scorecard_cache/`
+- `data/raw/deps/map_manifest.json` for mapping status counts
 
-- Ecosystem labels: npm and PyPI (`pypi` PURL type is displayed as `PyPI`).
-- Pass threshold for RQ1: Scorecard check score >= 7; fail 0-6; not evaluated -1
-  or missing.
-- RQ2 thresholds: project score >= 7, >= 8, >= 9; dependency low-scoring if its
-  mapped Scorecard overall is below the same threshold.
-- Vulnerable dependency: exact PURL appears in `vulns.csv` (OSV record for that
-  version).
-- `severity_as_reported` uses OSV `database_specific.severity` when present,
-  otherwise the first/joined CVSS vector string. `fixed_version` comes from the
-  first matching fixed event(s) in OSV affected ranges and may join several values
-  with `;`.
-- Mapping picks a source repo only when registry metadata yields exactly one
-  distinct GitHub repo; more than one is `ambiguous`. Only GitHub repos are looked
-  up in the public Scorecard API.
-- Scorecard API HTTP 404 or missing score becomes `mapped_no_score`, never a low
-  score.
-- Direct/transitive and depth are `unknown` because the SBOM does not provide them.
-- Mixed-ecosystem repos count in both ecosystems for RQ1, and once per project for
-  RQ2 and RQ3.
+Processed CSV schemas:
 
-## Repository layout
+| File | Columns |
+| --- | --- |
+| `data/processed/projects.csv` | `repo, ecosystem, commit_sha, scorecard_overall, scan_time, tool_versions` |
+| `data/processed/scorecard_checks.csv` | `repo, check_name, score, status, reason` |
+| `data/processed/packages.csv` | `repo, purl, name, version, ecosystem, direct_or_transitive, depth` |
+| `data/processed/vulns.csv` | `purl, osv_id, aliases, severity_as_reported, fixed_version` |
+| `data/processed/dep_repo_map.csv` | `purl, source_repo, map_status, scorecard_overall, scorecard_status` |
+| `data/processed/coverage.csv` | `repo, deps_total, deps_with_purl, deps_with_repo, deps_with_scorecard, deps_with_osv_result` |
 
+Report outputs: `reports/rq1_checks.csv`, `reports/rq2_thresholds.csv`, `reports/rq3_packages.csv`, corresponding `.md` files, and `reports/coverage.md`.
+
+### How another developer can reproduce the experiment
+
+1. Install git, Python 3, OpenSSF Scorecard v5.7.0, Syft 1.57.2, and OSV-Scanner 2.7.1. Optional: install `certifi` if Python TLS validation fails.
+2. Clone or unpack the repository. Keep the saved `data/raw/` files and caches to reproduce the exact snapshot.
+3. For an offline rebuild from saved raw files and caches, run:
+
+   ```bash
+   BEAR_OFFLINE=1 make all
+   make test
+   ```
+
+   This rebuilds `data/processed/*.csv`, `reports/*.csv`, `reports/*.md`, and `README.md` (from `README.template.md`) without calling the scanners or network APIs. If you want to preserve this hand-written README, save a copy first; `make all` overwrites it.
+4. For a fresh collection, export `GITHUB_AUTH_TOKEN` and run `make collect`, then `make process` and `make analyze`. This replaces the saved snapshot and may produce different numbers because Scorecard, OSV, and registry metadata change over time.
+5. Check `data/raw/run_manifest.json` for tool versions, commands, timestamps, and SHA provenance, and `data/raw/deps/map_manifest.json` for mapping counts and data sources. `make test` runs 20 unit tests; no code-coverage tool is configured and no coverage percentage is reported.
+
+## L. Roadmap
+
+### Completed
+
+- Defined a convenience sample in `sample.csv` with pinned commit SHAs and recorded pre-tool inspection notes in `data_notes.md`.
+- Implemented collection with OpenSSF Scorecard, Syft (SPDX and CycloneDX), and OSV-Scanner, with per-command raw files, logs, and `run_manifest.json`.
+- Implemented normalization into `projects.csv`, `scorecard_checks.csv`, `packages.csv`, and `vulns.csv`.
+- Implemented PURL-to-source-repository mapping with npm/PyPI registry metadata, cached public Scorecard API lookups, and `coverage.csv`.
+- Implemented RQ1, RQ2, and RQ3 CSV and Markdown report generation in `src/analyze.py` and `src/report.py`.
+- Implemented a reproducible offline processing path (`BEAR_OFFLINE=1 make all`) from saved raw files and caches.
+- Added 20 unit tests covering Scorecard parsing, CycloneDX package parsing, OSV parsing, repository metadata normalization, and RQ aggregation rules.
+
+### In progress
+
+- No additional implementation is in progress in this repository. The current work is documentation and review of the 2026-12-15 snapshot. The research definitions (thresholds, pass cutoff, mapping rules) remain exploratory.
+
+### Planned
+
+- Expand and pre-register a larger, ecosystem-balanced sample before running tools; keep all selected repositories regardless of results.
+- Improve PURL normalization and package-to-repository mapping, including historical-version metadata, monorepo handling, and manual validation of a sample of mappings.
+- Investigate dependency relationships and depth; currently `direct_or_transitive` and `depth` are always `unknown`.
+- Implement GUAC ingestion and a dependency graph as a separate, clearly labeled stage; GUAC is not implemented today.
+- Add automated data validation for schema checks, duplicate rows, ecosystem filtering, and OSV input/output consistency.
+- Add threshold sensitivity analysis, severity-aware summaries, and statistical tests appropriate for a defined sampling design.
+- Generate research visualizations and a documented, versioned dataset release if the sample is expanded.
+- Update the README template or reporting path so generated documentation and review documentation do not overwrite each other unexpectedly.
+
+## M. Relationship to OpenSSF BEAR
+
+The OpenSSF BEAR mentorship project explores measuring inherited supply-chain risk across open-source ecosystems. Its design combines repository practice signals from OpenSSF Scorecard with package inventories from Syft, graph/metadata modeling associated with GUAC, and public vulnerability data from OSV, to study whether projects with good repository security practices still depend on weak or vulnerable packages.
+
+This repository is an **independent learning and research prototype inspired by BEAR**. It was built to understand the tools, practice a reproducible data pipeline, test the research questions on a small sample, and expose open design questions such as missing dependency Scorecard scores, package-to-repository matching, unpinned manifests, and dependency depth.
+
+It is **not** an official OpenSSF project, is not part of the BEAR mentorship deliverables, and is not endorsed or reviewed by BEAR mentors. It does not implement BEAR's full scope: GUAC is not integrated, the sample is small and non-representative, and no statistical or causal claims are made.
+
+Background reading and references:
+
+- OpenSSF Scorecard: <https://github.com/ossf/scorecard>
+- Syft: <https://github.com/anchore/syft>
+- GUAC: <https://guac.sh/>
+- OSV and OSV-Scanner: <https://osv.dev/>, <https://github.com/google/osv-scanner>
+- N. Zahan et al., "OpenSSF Scorecard: On the Path Toward Ecosystem-Wide Automated Security Metrics" (arXiv:2208.03412): <https://arxiv.org/abs/2208.03412>
+- N. Zahan et al., "Do Software Security Practices Yield Fewer Vulnerabilities?" (arXiv:2210.14884): <https://arxiv.org/abs/2210.14884>
+
+## N. Author
+
+**Pallav Dholariya**
+
+GitHub: <https://github.com/Shivala-08>
+
+This is an independent exploration of software supply-chain security, data engineering, and open-source research methodology.
+
+*Transparency note: AI coding assistance was used during the pilot's implementation. The repository's results are produced by scripts from saved raw data; this README documents the implementation as found in the repository and distinguishes completed components from planned ones.*
+
+## O. License and citation
+
+### License
+
+| Material | Location | License |
+| --- | --- | --- |
+| Pipeline code, `Makefile`, and tests | `src/`, `tests/`, `Makefile` | MIT License; see [`LICENSE`](LICENSE) |
+| Documentation, reports, and processed tables | `README.md`, `README.template.md`, `data_notes.md`, `reports/`, `data/processed/` | Creative Commons Attribution 4.0 International (CC BY 4.0) |
+| Raw third-party snapshots | `data/raw/` | Not relicensed here. These files are copies of output from GitHub repositories, the npm and PyPI registries, the public OpenSSF Scorecard API, and the OSV database, and remain subject to those sources' own terms. |
+
+If you reuse the tables or findings, attribute the author and cite the repository as shown below, and keep the coverage and limitation notes next to any number you quote.
+
+### Citation
+
+```bibtex
+@misc{dholariya2026bearmini,
+  author       = {Dholariya, Pallav},
+  title        = {BEAR Mini Research: Exploring Inherited Software Supply Chain Risk},
+  year         = {2026},
+  month        = {12},
+  howpublished = {GitHub repository},
+  url          = {https://github.com/Shivala-08/bear-research},
+  note         = {Exploratory pilot: OpenSSF Scorecard, Syft SBOMs and OSV-Scanner data for 11 repositories}
+}
 ```
-bear-mini-research/
-  README.md                  generated by src/report.py from README.template.md
-  README.template.md         source of README text; edit this, then `make analyze`
-  sample.csv                 repo, ecosystem, pinned commit SHA
-  data_notes.md              M0 inspection notes
-  Makefile                   collect, process, analyze, all, test
-  data/
-    raw/
-      scorecard/             Scorecard JSON + logs per repo
-      sboms/                 SPDX and CycloneDX JSON + logs per repo
-      osv/                   OSV-Scanner JSON + logs per repo
-      deps/                  cached registry metadata, Scorecard API cache, map_manifest
-      run_manifest.json      every clone/scan: tool version, command, SHA, time, status
-    processed/
-      projects.csv
-      scorecard_checks.csv
-      packages.csv
-      vulns.csv
-      dep_repo_map.csv
-      coverage.csv
-  src/
-    collect.py               runs tools, saves raw output + run manifest
-    normalize.py             raw -> processed CSVs
-    map_deps.py              package -> source repo mapping, Scorecard lookup, coverage
-    analyze.py               RQ1, RQ2, RQ3 tables from processed CSVs
-    report.py                Markdown reports + README.md
-  reports/                   RQ CSV/Markdown tables and coverage.md
-  tests/                     parser and analysis tests with one real fixture per tool
-```
+
+Plain-text form: Dholariya, P. (2026). *BEAR Mini Research: Exploring Inherited Software Supply Chain Risk* [Computer software]. <https://github.com/Shivala-08/bear-research>
+
+This pilot is not an OpenSSF or BEAR deliverable, so it should not be cited as a BEAR result. Cite the BEAR project itself for BEAR's method.
