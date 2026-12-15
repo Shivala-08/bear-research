@@ -588,17 +588,17 @@ assigned a relation to their packages from the saved SBOM graphs:
 
 | Repository | Package rows | DIRECT | INDIRECT | UNKNOWN | Resolved share | Root rule |
 | --- | --- | --- | --- | --- | --- | --- |
-| `Shivala-08/deploy-forge` | 197 | 30 | 129 | 38 | 0.807 | R2a repository name |
-| `Shivala-08/cinevault` | 468 | 14 | 413 | 41 | 0.912 | R0 override |
+| `Shivala-08/deploy-forge` | 197 | 30 | 128 | 39 | 0.802 | R2a repository name |
+| `Shivala-08/cinevault` | 468 | 14 | 412 | 42 | 0.910 | R0 override |
 | `Shivala-08/context-shifter` | 1 | 0 | 0 | 1 | 0.000 | no dependency graph |
-| `Shivala-08/codebase-chunker` | 43 | 3 | 40 | 0 | 1.000 | R3 single zero in-degree |
-| `Shivala-08/viswarupam-slm` | 162 | 8 | 17 | 137 | 0.154 | R0 override |
-| `axios/axios` | 215 | 3 | 24 | 188 | 0.126 | R2a repository name |
-| `pallets/flask` | 100 | 8 | 2 | 90 | 0.100 | R2a repository name |
+| `Shivala-08/codebase-chunker` | 43 | 3 | 39 | 1 | 0.977 | R3 single zero in-degree |
+| `Shivala-08/viswarupam-slm` | 162 | 8 | 16 | 138 | 0.148 | R0 override |
+| `axios/axios` | 215 | 3 | 23 | 189 | 0.121 | R2a repository name |
+| `pallets/flask` | 100 | 8 | 1 | 91 | 0.090 | R2a repository name |
 | `vuejs/core` | 627 | 0 | 0 | 627 | 0.000 | R4 ambiguous root |
 | `sveltejs/svelte` | 450 | 0 | 0 | 450 | 0.000 | R4 ambiguous root |
-| `fastapi/fastapi` | 167 | 21 | 46 | 100 | 0.401 | R2a repository name |
-| `pydantic/pydantic` | 201 | 6 | 3 | 193 | 0.045 | R2b workspace node |
+| `fastapi/fastapi` | 167 | 21 | 45 | 101 | 0.395 | R2a repository name |
+| `pydantic/pydantic` | 201 | 6 | 3 | 192 | 0.045 | R2b workspace node |
 | **Total** | **2,631** | **93** | **667** | **1,871** | **0.289** | |
 
 The unresolved share is not evenly spread: `axios`, `flask` and `pydantic` have
@@ -620,7 +620,7 @@ their direct and transitive dependencies. All public vulnerability records in th
 slice sit in the `UNKNOWN` bucket, which is exactly the bucket whose resolution is
 weakest — a reason to treat the split as preliminary rather than as evidence that
 direct dependencies are safer. Full table: `reports/rq2_by_dep_type.csv`;
-per-relation strong signals per package: `reports/rq3_by_dep_type.csv`.
+per-package direct/indirect/unknown counts: `reports/rq3_by_dep_type.csv`.
 
 ### GUAC cross-checks of the dependency data
 
