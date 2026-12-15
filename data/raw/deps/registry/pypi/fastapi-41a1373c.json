@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:27:18+00:00",
+  "url": "https://pypi.org/pypi/fastapi/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "fastapi",
+      "project_urls": {
+        "Changelog": "https://fastapi.tiangolo.com/release-notes/",
+        "Documentation": "https://fastapi.tiangolo.com/",
+        "Homepage": "https://github.com/fastapi/fastapi",
+        "Issues": "https://github.com/fastapi/fastapi/issues",
+        "Repository": "https://github.com/fastapi/fastapi"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

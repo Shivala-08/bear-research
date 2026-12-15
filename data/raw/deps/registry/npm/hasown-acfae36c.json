@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:46+00:00",
+  "url": "https://registry.npmjs.org/hasown/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "hasown",
+    "repository": {
+      "url": "git+https://github.com/inspect-js/hasOwn.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/inspect-js/hasOwn#readme"
+  },
+  "note": "network"
+}

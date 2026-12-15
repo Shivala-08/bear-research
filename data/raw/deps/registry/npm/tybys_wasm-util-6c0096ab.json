@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:23+00:00",
+  "url": "https://registry.npmjs.org/%40tybys%2Fwasm-util/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@tybys/wasm-util",
+    "repository": {
+      "url": "git+https://github.com/toyobayashi/wasm-util.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/toyobayashi/wasm-util#readme"
+  },
+  "note": "network"
+}

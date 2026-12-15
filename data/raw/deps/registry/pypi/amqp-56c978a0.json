@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:24+00:00",
+  "url": "https://pypi.org/pypi/amqp/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "amqp",
+      "project_urls": {
+        "Homepage": "http://github.com/celery/py-amqp"
+      },
+      "home_page": "http://github.com/celery/py-amqp"
+    }
+  },
+  "note": "network"
+}

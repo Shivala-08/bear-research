@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:34+00:00",
+  "url": "https://registry.npmjs.org/conventional-changelog-preset-loader/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "conventional-changelog-preset-loader",
+    "repository": {
+      "url": "https://github.com/conventional-changelog/conventional-changelog.git",
+      "type": "git",
+      "directory": "packages/conventional-changelog-preset-loader"
+    },
+    "homepage": "https://conventional-changelog.js.org/preset-loader/"
+  },
+  "note": "network"
+}

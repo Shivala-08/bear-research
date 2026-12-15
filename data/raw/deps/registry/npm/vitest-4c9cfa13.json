@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:06+00:00",
+  "url": "https://registry.npmjs.org/vitest/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "vitest",
+    "repository": {
+      "url": "git+https://github.com/vitest-dev/vitest.git",
+      "type": "git",
+      "directory": "packages/vitest"
+    },
+    "homepage": "https://vitest.dev"
+  },
+  "note": "network"
+}

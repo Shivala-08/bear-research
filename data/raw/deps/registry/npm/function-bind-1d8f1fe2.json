@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:43+00:00",
+  "url": "https://registry.npmjs.org/function-bind/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "function-bind",
+    "repository": {
+      "url": "git+https://github.com/Raynos/function-bind.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/Raynos/function-bind"
+  },
+  "note": "network"
+}

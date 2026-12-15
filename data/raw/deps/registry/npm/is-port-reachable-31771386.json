@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:44+00:00",
+  "url": "https://registry.npmjs.org/is-port-reachable/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-port-reachable",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/is-port-reachable.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/is-port-reachable#readme"
+  },
+  "note": "network"
+}

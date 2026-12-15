@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:19+00:00",
+  "url": "https://registry.npmjs.org/%40ungap%2Fstructured-clone/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@ungap/structured-clone",
+    "repository": {
+      "url": "git+https://github.com/ungap/structured-clone.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/ungap/structured-clone#readme"
+  },
+  "note": "network"
+}

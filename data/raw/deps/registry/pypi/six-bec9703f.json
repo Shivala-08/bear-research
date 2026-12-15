@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:55+00:00",
+  "url": "https://pypi.org/pypi/six/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "six",
+      "project_urls": {
+        "Homepage": "https://github.com/benjaminp/six"
+      },
+      "home_page": "https://github.com/benjaminp/six"
+    }
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:46+00:00",
+  "url": "https://registry.npmjs.org/jszip/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "jszip",
+    "repository": {
+      "url": "git+https://github.com/Stuk/jszip.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/Stuk/jszip#readme"
+  },
+  "note": "network"
+}

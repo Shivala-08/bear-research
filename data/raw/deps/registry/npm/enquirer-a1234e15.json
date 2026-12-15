@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:37+00:00",
+  "url": "https://registry.npmjs.org/enquirer/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "enquirer",
+    "repository": {
+      "url": "git+https://github.com/enquirer/enquirer.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/enquirer/enquirer"
+  },
+  "note": "network"
+}

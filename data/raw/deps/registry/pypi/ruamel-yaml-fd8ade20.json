@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:46+00:00",
+  "url": "https://pypi.org/pypi/ruamel-yaml/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "ruamel.yaml",
+      "project_urls": {
+        "Documentation": "https://yaml.dev/doc/ruamel.yaml",
+        "Home": "https://sourceforge.net/p/ruamel-yaml/",
+        "Source": "https://sourceforge.net/p/ruamel-yaml/code/ci/default/tree/",
+        "Tracker": "https://sourceforge.net/p/ruamel-yaml/tickets/"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

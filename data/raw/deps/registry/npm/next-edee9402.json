@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:59+00:00",
+  "url": "https://registry.npmjs.org/next/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "next",
+    "repository": {
+      "url": "vercel/next.js",
+      "type": "git"
+    },
+    "homepage": "https://nextjs.org"
+  },
+  "note": "network"
+}

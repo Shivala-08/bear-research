@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:56+00:00",
+  "url": "https://registry.npmjs.org/merge-stream/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "merge-stream",
+    "repository": {
+      "url": "git+https://github.com/grncdr/merge-stream.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/grncdr/merge-stream#readme"
+  },
+  "note": "network"
+}

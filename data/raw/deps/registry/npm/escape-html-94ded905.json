@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:39+00:00",
+  "url": "https://registry.npmjs.org/escape-html/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "escape-html",
+    "repository": {
+      "url": "https://github.com/component/escape-html",
+      "type": "git"
+    },
+    "homepage": "https://github.com/component/escape-html"
+  },
+  "note": "network"
+}

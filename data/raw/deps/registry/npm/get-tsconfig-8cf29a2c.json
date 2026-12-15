@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:41+00:00",
+  "url": "https://registry.npmjs.org/get-tsconfig/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "get-tsconfig",
+    "repository": {
+      "url": "git+https://github.com/privatenumber/get-tsconfig.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/privatenumber/get-tsconfig#readme"
+  },
+  "note": "network"
+}

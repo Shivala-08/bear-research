@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:07+00:00",
+  "url": "https://registry.npmjs.org/%40panva%2Fhkdf/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@panva/hkdf",
+    "repository": {
+      "url": "git+https://github.com/panva/hkdf.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/panva/hkdf"
+  },
+  "note": "network"
+}

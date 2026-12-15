@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:46+00:00",
+  "url": "https://registry.npmjs.org/known-css-properties/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "known-css-properties",
+    "repository": {
+      "url": "git+https://github.com/known-css/known-css-properties.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/known-css/known-css-properties#readme"
+  },
+  "note": "network"
+}

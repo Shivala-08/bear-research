@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:38+00:00",
+  "url": "https://registry.npmjs.org/es-errors/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "es-errors",
+    "repository": {
+      "url": "git+https://github.com/ljharb/es-errors.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/ljharb/es-errors#readme"
+  },
+  "note": "network"
+}

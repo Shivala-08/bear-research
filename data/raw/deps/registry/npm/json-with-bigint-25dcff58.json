@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:53+00:00",
+  "url": "https://registry.npmjs.org/json-with-bigint/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "json-with-bigint",
+    "repository": {
+      "url": "git+https://github.com/Ivan-Korolenko/json-with-bigint.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/Ivan-Korolenko/json-with-bigint#readme"
+  },
+  "note": "network"
+}

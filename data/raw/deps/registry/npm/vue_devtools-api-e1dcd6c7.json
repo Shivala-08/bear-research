@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:20+00:00",
+  "url": "https://registry.npmjs.org/%40vue%2Fdevtools-api/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@vue/devtools-api",
+    "repository": {
+      "url": "git+https://github.com/vuejs/devtools.git",
+      "type": "git",
+      "directory": "packages/devtools-api"
+    },
+    "homepage": "https://github.com/vuejs/devtools#readme"
+  },
+  "note": "network"
+}

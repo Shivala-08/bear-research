@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:07:24+00:00",
+  "url": "https://pypi.org/pypi/anyio/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "anyio",
+      "project_urls": {
+        "Changelog": "https://anyio.readthedocs.io/en/stable/versionhistory.html",
+        "Documentation": "https://anyio.readthedocs.io/en/latest/",
+        "Issue tracker": "https://github.com/agronholm/anyio/issues",
+        "Source code": "https://github.com/agronholm/anyio"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

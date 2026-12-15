@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:27+00:00",
+  "url": "https://registry.npmjs.org/cheerio/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "cheerio",
+    "repository": {
+      "url": "git://github.com/cheeriojs/cheerio.git",
+      "type": "git"
+    },
+    "homepage": "https://cheerio.js.org/"
+  },
+  "note": "network"
+}

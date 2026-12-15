@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:27:40+00:00",
+  "url": "https://pypi.org/pypi/pyodide-lock/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pyodide-lock",
+      "project_urls": {
+        "Bug Tracker": "https://github.com/pyodide/pyodide-lock/issues",
+        "Homepage": "https://github.com/pyodide/pyodide-lock"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

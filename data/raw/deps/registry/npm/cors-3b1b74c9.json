@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:30+00:00",
+  "url": "https://registry.npmjs.org/cors/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "cors",
+    "repository": {
+      "url": "git+https://github.com/expressjs/cors.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/expressjs/cors#readme"
+  },
+  "note": "network"
+}

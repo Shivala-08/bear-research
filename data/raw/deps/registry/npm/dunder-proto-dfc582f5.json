@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:37+00:00",
+  "url": "https://registry.npmjs.org/dunder-proto/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "dunder-proto",
+    "repository": {
+      "url": "git+https://github.com/es-shims/dunder-proto.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/es-shims/dunder-proto#readme"
+  },
+  "note": "network"
+}

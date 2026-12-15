@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:50+00:00",
+  "url": "https://pypi.org/pypi/textual/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "textual",
+      "project_urls": {
+        "Bug Tracker": "https://github.com/Textualize/textual/issues",
+        "Documentation": "https://textual.textualize.io/",
+        "Homepage": "https://github.com/Textualize/textual",
+        "Repository": "https://github.com/Textualize/textual"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

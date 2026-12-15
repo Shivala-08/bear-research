@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:04+00:00",
+  "url": "https://registry.npmjs.org/%40bcoe%2Fv8-coverage/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@bcoe/v8-coverage",
+    "repository": {
+      "url": "git://github.com/bcoe/v8-coverage.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/bcoe/v8-coverage#readme"
+  },
+  "note": "network"
+}

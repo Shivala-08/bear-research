@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:31+00:00",
+  "url": "https://registry.npmjs.org/ast-v8-to-istanbul/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "ast-v8-to-istanbul",
+    "repository": {
+      "url": "git+https://github.com/AriPerkkio/ast-v8-to-istanbul.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/AriPerkkio/ast-v8-to-istanbul"
+  },
+  "note": "network"
+}

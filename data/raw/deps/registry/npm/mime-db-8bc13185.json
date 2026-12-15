@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:57+00:00",
+  "url": "https://registry.npmjs.org/mime-db/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "mime-db",
+    "repository": {
+      "url": "git+https://github.com/jshttp/mime-db.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jshttp/mime-db#readme"
+  },
+  "note": "network"
+}

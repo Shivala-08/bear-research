@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:15+00:00",
+  "url": "https://registry.npmjs.org/three-stdlib/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "three-stdlib",
+    "repository": {
+      "url": "git+https://github.com/pmndrs/three-stdlib.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/pmndrs/three-stdlib"
+  },
+  "note": "network"
+}

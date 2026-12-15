@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:01+00:00",
+  "url": "https://registry.npmjs.org/oniguruma-to-es/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "oniguruma-to-es",
+    "repository": {
+      "url": "git+https://github.com/slevithan/oniguruma-to-es.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/slevithan/oniguruma-to-es#readme"
+  },
+  "note": "network"
+}

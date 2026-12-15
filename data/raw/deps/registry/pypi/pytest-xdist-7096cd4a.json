@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:27:42+00:00",
+  "url": "https://pypi.org/pypi/pytest-xdist/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pytest-xdist",
+      "project_urls": {
+        "Changelog": "https://pytest-xdist.readthedocs.io/en/latest/changelog.html",
+        "Documentation": "https://pytest-xdist.readthedocs.io/en/latest",
+        "Homepage": "https://github.com/pytest-dev/pytest-xdist",
+        "Source": "https://github.com/pytest-dev/pytest-xdist",
+        "Tracker": "https://github.com/pytest-dev/pytest-xdist/issues"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

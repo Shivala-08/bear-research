@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:57+00:00",
+  "url": "https://registry.npmjs.org/qified/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "qified",
+    "repository": {
+      "url": "git+https://github.com/jaredwray/qified.git",
+      "type": "git",
+      "directory": "packages/qified"
+    },
+    "homepage": "https://github.com/jaredwray/qified#readme"
+  },
+  "note": "network"
+}

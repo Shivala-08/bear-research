@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:26+00:00",
+  "url": "https://pypi.org/pypi/linkify-it-py/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "linkify-it-py",
+      "project_urls": {
+        "Homepage": "https://github.com/tsutsu3/linkify-it-py"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

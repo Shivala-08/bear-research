@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:26+00:00",
+  "url": "https://registry.npmjs.org/castable-video/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "castable-video",
+    "repository": {
+      "url": "git+https://github.com/muxinc/media-elements.git",
+      "type": "git",
+      "directory": "packages/castable-video"
+    },
+    "homepage": "https://github.com/muxinc/media-elements#readme"
+  },
+  "note": "network"
+}

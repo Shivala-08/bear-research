@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:11+00:00",
+  "url": "https://pypi.org/pypi/black/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "black",
+      "project_urls": {
+        "Changelog": "https://github.com/psf/black/blob/main/CHANGES.md",
+        "Documentation": "https://black.readthedocs.io/",
+        "Issues": "https://github.com/psf/black/issues",
+        "Repository": "https://github.com/psf/black"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

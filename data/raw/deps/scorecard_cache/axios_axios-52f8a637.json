@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:05:42+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/axios/axios",
+  "http_status": 200,
+  "score": 7.4,
+  "status": "found",
+  "date": "2026-11-30",
+  "scorecard_version": "v5.7.0",
+  "error": ""
+}

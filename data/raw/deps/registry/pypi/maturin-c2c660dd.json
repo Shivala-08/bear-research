@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:27:29+00:00",
+  "url": "https://pypi.org/pypi/maturin/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "maturin",
+      "project_urls": {
+        "Changelog": "https://maturin.rs/changelog.html",
+        "Documentation": "https://maturin.rs",
+        "Homepage": "https://github.com/pyo3/maturin",
+        "Issues": "https://github.com/PyO3/maturin/issues",
+        "Source Code": "https://github.com/PyO3/maturin"
+      },
+      "home_page": "https://github.com/pyo3/maturin"
+    }
+  },
+  "note": "network"
+}

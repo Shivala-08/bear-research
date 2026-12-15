@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:48+00:00",
+  "url": "https://registry.npmjs.org/lilconfig/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "lilconfig",
+    "repository": {
+      "url": "git+https://github.com/antonk52/lilconfig.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/antonk52/lilconfig#readme"
+  },
+  "note": "network"
+}

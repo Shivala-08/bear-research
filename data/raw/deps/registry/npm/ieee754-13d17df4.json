@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:48+00:00",
+  "url": "https://registry.npmjs.org/ieee754/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "ieee754",
+    "repository": {
+      "url": "git://github.com/feross/ieee754.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/feross/ieee754#readme"
+  },
+  "note": "network"
+}

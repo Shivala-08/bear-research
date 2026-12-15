@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:10+00:00",
+  "url": "https://pypi.org/pypi/auditwheel-emscripten/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "auditwheel-emscripten",
+      "project_urls": {
+        "Home": "https://github.com/pyodide/auditwheel-emscripten"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

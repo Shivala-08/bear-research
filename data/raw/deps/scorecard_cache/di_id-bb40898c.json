@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:28:08+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/di/id",
+  "http_status": 200,
+  "score": 7.1,
+  "status": "found",
+  "date": "2026-12-13T04:36:03Z",
+  "scorecard_version": "v5.5.0",
+  "error": ""
+}

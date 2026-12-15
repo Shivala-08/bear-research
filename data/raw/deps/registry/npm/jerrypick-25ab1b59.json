@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:52+00:00",
+  "url": "https://registry.npmjs.org/jerrypick/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "jerrypick",
+    "repository": {
+      "url": "git+https://github.com/vasturiano/jerrypick.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/vasturiano/jerrypick"
+  },
+  "note": "network"
+}

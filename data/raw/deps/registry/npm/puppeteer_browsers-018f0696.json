@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:15+00:00",
+  "url": "https://registry.npmjs.org/%40puppeteer%2Fbrowsers/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@puppeteer/browsers",
+    "repository": {
+      "url": "git+https://github.com/puppeteer/puppeteer.git#main",
+      "type": "git"
+    },
+    "homepage": "https://github.com/puppeteer/puppeteer/tree/main#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:05:53+00:00",
+  "url": "https://registry.npmjs.org/%40docsearch%2Freact/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@docsearch/react",
+    "repository": {
+      "url": "git+https://github.com/algolia/docsearch.git",
+      "type": "git",
+      "directory": "packages/docsearch-react"
+    },
+    "homepage": "https://docsearch.algolia.com"
+  },
+  "note": "network"
+}

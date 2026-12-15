@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:19+00:00",
+  "url": "https://registry.npmjs.org/%40use-gesture%2Freact/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@use-gesture/react",
+    "repository": {
+      "url": "git+https://github.com/pmndrs/use-gesture.git",
+      "type": "git",
+      "directory": "packages/react"
+    },
+    "homepage": "https://use-gesture.netlify.app"
+  },
+  "note": "network"
+}

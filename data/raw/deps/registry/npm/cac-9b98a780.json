@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:32+00:00",
+  "url": "https://registry.npmjs.org/cac/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "cac",
+    "repository": {
+      "url": "git+https://github.com/cacjs/cac.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/cacjs/cac#readme"
+  },
+  "note": "network"
+}

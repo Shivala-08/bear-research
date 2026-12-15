@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:08+00:00",
+  "url": "https://registry.npmjs.org/%40eslint-community%2Feslint-utils/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@eslint-community/eslint-utils",
+    "repository": {
+      "url": "git+https://github.com/eslint-community/eslint-utils.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/eslint-community/eslint-utils#readme"
+  },
+  "note": "network"
+}

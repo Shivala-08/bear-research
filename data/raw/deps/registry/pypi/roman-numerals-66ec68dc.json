@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:07:44+00:00",
+  "url": "https://pypi.org/pypi/roman-numerals/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "roman-numerals",
+      "project_urls": {
+        "Changelog": "https://github.com/AA-Turner/roman-numerals/blob/master/CHANGES.rst",
+        "Code": "https://github.com/AA-Turner/roman-numerals/",
+        "Download": "https://pypi.org/project/roman-numerals/",
+        "Issue tracker": "https://github.com/AA-Turner/roman-numerals/issues"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

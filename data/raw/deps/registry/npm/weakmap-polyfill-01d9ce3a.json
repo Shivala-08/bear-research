@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:21+00:00",
+  "url": "https://registry.npmjs.org/weakmap-polyfill/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "weakmap-polyfill",
+    "repository": {
+      "url": "git+https://github.com/polygonplanet/weakmap-polyfill.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/polygonplanet/weakmap-polyfill"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:44+00:00",
+  "url": "https://registry.npmjs.org/is-reference/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-reference",
+    "repository": {
+      "url": "git+https://github.com/Rich-Harris/is-reference.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/Rich-Harris/is-reference#readme"
+  },
+  "note": "network"
+}

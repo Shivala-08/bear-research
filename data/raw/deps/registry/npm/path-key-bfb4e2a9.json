@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:02+00:00",
+  "url": "https://registry.npmjs.org/path-key/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "path-key",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/path-key.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/path-key#readme"
+  },
+  "note": "network"
+}

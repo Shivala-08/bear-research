@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:54+00:00",
+  "url": "https://registry.npmjs.org/loose-envify/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "loose-envify",
+    "repository": {
+      "url": "git://github.com/zertosh/loose-envify.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/zertosh/loose-envify"
+  },
+  "note": "network"
+}

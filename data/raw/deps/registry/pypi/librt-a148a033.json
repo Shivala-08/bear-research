@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:07:34+00:00",
+  "url": "https://pypi.org/pypi/librt/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "librt",
+      "project_urls": {
+        "Homepage": "https://github.com/mypyc/librt",
+        "Issues": "https://github.com/mypyc/mypyc/issues"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:14+00:00",
+  "url": "https://registry.npmjs.org/tagged-tag/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "tagged-tag",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/tagged-tag.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/tagged-tag#readme"
+  },
+  "note": "network"
+}

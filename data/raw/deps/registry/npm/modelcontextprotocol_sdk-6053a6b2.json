@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:02+00:00",
+  "url": "https://registry.npmjs.org/%40modelcontextprotocol%2Fsdk/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@modelcontextprotocol/sdk",
+    "repository": {
+      "url": "git+https://github.com/modelcontextprotocol/typescript-sdk.git",
+      "type": "git"
+    },
+    "homepage": "https://modelcontextprotocol.io"
+  },
+  "note": "network"
+}

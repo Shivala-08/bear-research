@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:09+00:00",
+  "url": "https://registry.npmjs.org/%40eslint%2Fconfig-helpers/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@eslint/config-helpers",
+    "repository": {
+      "url": "git+https://github.com/eslint/rewrite.git",
+      "type": "git",
+      "directory": "packages/config-helpers"
+    },
+    "homepage": "https://github.com/eslint/rewrite/tree/main/packages/config-helpers#readme"
+  },
+  "note": "network"
+}

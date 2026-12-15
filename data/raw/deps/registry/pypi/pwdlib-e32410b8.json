@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:27:37+00:00",
+  "url": "https://pypi.org/pypi/pwdlib/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pwdlib",
+      "project_urls": {
+        "Documentation": "https://frankie567.github.io/pwdlib/",
+        "Source": "https://github.com/frankie567/pwdlib"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

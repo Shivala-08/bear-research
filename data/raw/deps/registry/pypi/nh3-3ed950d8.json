@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:32+00:00",
+  "url": "https://pypi.org/pypi/nh3/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "nh3",
+      "project_urls": {
+        "Source Code": "https://github.com/messense/nh3"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

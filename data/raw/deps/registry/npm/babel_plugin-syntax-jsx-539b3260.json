@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:05:51+00:00",
+  "url": "https://registry.npmjs.org/%40babel%2Fplugin-syntax-jsx/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@babel/plugin-syntax-jsx",
+    "repository": {
+      "url": "git+https://github.com/babel/babel.git",
+      "type": "git",
+      "directory": "packages/babel-plugin-syntax-jsx"
+    },
+    "homepage": "https://babel.dev/docs/en/next/babel-plugin-syntax-jsx"
+  },
+  "note": "network"
+}

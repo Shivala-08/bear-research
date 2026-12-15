@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:06+00:00",
+  "url": "https://registry.npmjs.org/react-player/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "react-player",
+    "repository": {
+      "url": "git+https://github.com/cookpete/react-player.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/cookpete/react-player"
+  },
+  "note": "network"
+}

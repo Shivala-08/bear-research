@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:46+00:00",
+  "url": "https://registry.npmjs.org/launch-editor/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "launch-editor",
+    "repository": {
+      "url": "git+https://github.com/vitejs/launch-editor.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/vitejs/launch-editor#readme"
+  },
+  "note": "network"
+}

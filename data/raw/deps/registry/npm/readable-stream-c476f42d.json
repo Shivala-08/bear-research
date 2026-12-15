@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:58+00:00",
+  "url": "https://registry.npmjs.org/readable-stream/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "readable-stream",
+    "repository": {
+      "url": "git+https://github.com/nodejs/readable-stream.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/nodejs/readable-stream"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:44+00:00",
+  "url": "https://registry.npmjs.org/is-potential-custom-element-name/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-potential-custom-element-name",
+    "repository": {
+      "url": "git+https://github.com/mathiasbynens/is-potential-custom-element-name.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/mathiasbynens/is-potential-custom-element-name"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:15+00:00",
+  "url": "https://registry.npmjs.org/three/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "three",
+    "repository": {
+      "url": "git+https://github.com/mrdoob/three.js.git",
+      "type": "git"
+    },
+    "homepage": "https://threejs.org/"
+  },
+  "note": "network"
+}

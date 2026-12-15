@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:09+00:00",
+  "url": "https://registry.npmjs.org/sax/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "sax",
+    "repository": {
+      "url": "git+ssh://git@github.com/isaacs/sax-js.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/isaacs/sax-js#readme"
+  },
+  "note": "network"
+}

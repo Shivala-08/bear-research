@@ -1,0 +1,22 @@
+{
+  "fetched_at": "2026-12-15T10:07:59+00:00",
+  "url": "https://pypi.org/pypi/virtualenv/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "virtualenv",
+      "project_urls": {
+        "Changelog": "https://virtualenv.pypa.io/en/latest/changelog.html",
+        "Documentation": "https://virtualenv.pypa.io",
+        "Funding": "https://github.com/sponsors/gaborbernat",
+        "Homepage": "https://github.com/pypa/virtualenv",
+        "Source": "https://github.com/pypa/virtualenv",
+        "Tidelift": "https://tidelift.com/funding/github/pypi/virtualenv",
+        "Tracker": "https://github.com/pypa/virtualenv/issues",
+        "thanks.dev": "https://thanks.dev/u/gh/gaborbernat"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

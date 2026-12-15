@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:59+00:00",
+  "url": "https://registry.npmjs.org/resolve-pkg-maps/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "resolve-pkg-maps",
+    "repository": {
+      "url": "git+https://github.com/privatenumber/resolve-pkg-maps.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/privatenumber/resolve-pkg-maps#readme"
+  },
+  "note": "network"
+}

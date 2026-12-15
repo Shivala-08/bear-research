@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:23+00:00",
+  "url": "https://pypi.org/pypi/importlib-metadata/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "importlib-metadata",
+      "project_urls": {
+        "Source": "https://github.com/python/importlib_metadata"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

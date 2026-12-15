@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:01+00:00",
+  "url": "https://registry.npmjs.org/sirv/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "sirv",
+    "repository": {
+      "url": "git+https://github.com/lukeed/sirv.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/lukeed/sirv#readme"
+  },
+  "note": "network"
+}

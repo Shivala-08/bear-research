@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:01+00:00",
+  "url": "https://registry.npmjs.org/siginfo/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "siginfo",
+    "repository": {
+      "url": "git+https://github.com/emilbayes/siginfo.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/emilbayes/siginfo#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,21 @@
+{
+  "fetched_at": "2026-12-15T10:27:24+00:00",
+  "url": "https://pypi.org/pypi/inline-snapshot/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "inline-snapshot",
+      "project_urls": {
+        "Changelog": "https://15r10nk.github.io/inline-snapshot/latest/changelog/",
+        "Discussions": "https://github.com/15r10nk/inline-snapshots/discussions",
+        "Documentation": "https://15r10nk.github.io/inline-snapshot/latest",
+        "Funding": "https://github.com/sponsors/15r10nk",
+        "Homepage": "https://15r10nk.github.io/inline-snapshot/latest",
+        "Issues": "https://github.com/15r10nk/inline-snapshots/issues",
+        "Repository": "https://github.com/15r10nk/inline-snapshot/"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

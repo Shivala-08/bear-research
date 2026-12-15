@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:41+00:00",
+  "url": "https://registry.npmjs.org/fast-string-truncated-width/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "fast-string-truncated-width",
+    "repository": {
+      "url": "git+https://github.com/fabiospampinato/fast-string-truncated-width.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/fabiospampinato/fast-string-truncated-width#readme"
+  },
+  "note": "network"
+}

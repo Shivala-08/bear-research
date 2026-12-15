@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:27:17+00:00",
+  "url": "https://pypi.org/pypi/cython/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "Cython",
+      "project_urls": {
+        "Bug Tracker": "https://github.com/cython/cython/issues/",
+        "Documentation": "https://cython.readthedocs.io/",
+        "Donate": "https://cython.readthedocs.io/en/latest/src/donating.html",
+        "Homepage": "https://cython.org/",
+        "Source Code": "https://github.com/cython/cython",
+        "User Group": "https://groups.google.com/g/cython-users"
+      },
+      "home_page": "https://cython.org/"
+    }
+  },
+  "note": "network"
+}

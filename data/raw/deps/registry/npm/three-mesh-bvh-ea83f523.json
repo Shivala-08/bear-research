@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:15+00:00",
+  "url": "https://registry.npmjs.org/three-mesh-bvh/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "three-mesh-bvh",
+    "repository": {
+      "url": "git+https://github.com/gkjohnson/three-mesh-bvh.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/gkjohnson/three-mesh-bvh#readme"
+  },
+  "note": "network"
+}

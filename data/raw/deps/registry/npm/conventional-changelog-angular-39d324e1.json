@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:34+00:00",
+  "url": "https://registry.npmjs.org/conventional-changelog-angular/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "conventional-changelog-angular",
+    "repository": {
+      "url": "https://github.com/conventional-changelog/conventional-changelog.git",
+      "type": "git",
+      "directory": "packages/conventional-changelog-angular"
+    },
+    "homepage": "https://conventional-changelog.js.org/presets/angular/"
+  },
+  "note": "network"
+}

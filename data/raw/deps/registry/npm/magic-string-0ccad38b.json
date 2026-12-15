@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:54+00:00",
+  "url": "https://registry.npmjs.org/magic-string/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "magic-string",
+    "repository": {
+      "url": "git+https://github.com/Rich-Harris/magic-string.git",
+      "type": "git"
+    },
+    "homepage": null
+  },
+  "note": "network"
+}

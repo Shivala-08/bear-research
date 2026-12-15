@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:45+00:00",
+  "url": "https://registry.npmjs.org/get-stream/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "get-stream",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/get-stream.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/get-stream#readme"
+  },
+  "note": "network"
+}

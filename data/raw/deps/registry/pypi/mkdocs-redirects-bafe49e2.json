@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:49+00:00",
+  "url": "https://pypi.org/pypi/mkdocs-redirects/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "mkdocs-redirects",
+      "project_urls": {
+        "Documentation": "https://github.com/ProperDocs/properdocs-redirects#readme",
+        "History": "https://github.com/ProperDocs/properdocs-redirects/releases",
+        "Issues": "https://github.com/ProperDocs/properdocs-redirects/issues",
+        "Source": "https://github.com/ProperDocs/properdocs-redirects"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

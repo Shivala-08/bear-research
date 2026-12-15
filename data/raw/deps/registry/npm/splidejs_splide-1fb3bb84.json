@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:13+00:00",
+  "url": "https://registry.npmjs.org/%40splidejs%2Fsplide/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@splidejs/splide",
+    "repository": {
+      "url": "git+https://github.com/Splidejs/splide.git",
+      "type": "git"
+    },
+    "homepage": "https://splidejs.com/"
+  },
+  "note": "network"
+}

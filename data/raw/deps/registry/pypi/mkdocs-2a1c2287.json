@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:29+00:00",
+  "url": "https://pypi.org/pypi/mkdocs/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "mkdocs",
+      "project_urls": {
+        "Documentation": "https://www.mkdocs.org/",
+        "History": "https://www.mkdocs.org/about/release-notes/",
+        "Issues": "https://github.com/mkdocs/mkdocs/issues",
+        "Source": "https://github.com/mkdocs/mkdocs"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

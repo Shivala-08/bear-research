@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:12+00:00",
+  "url": "https://registry.npmjs.org/%40shikijs%2Fengine-oniguruma/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@shikijs/engine-oniguruma",
+    "repository": {
+      "url": "git+https://github.com/shikijs/shiki.git",
+      "type": "git",
+      "directory": "packages/engine-oniguruma"
+    },
+    "homepage": "https://github.com/shikijs/shiki#readme"
+  },
+  "note": "network"
+}

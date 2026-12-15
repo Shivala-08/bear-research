@@ -1,0 +1,9 @@
+$ syft scan dir:/Users/pallav/Downloads/bear/bear-mini-research/.cache/repos/Shivala-08__context-shifter -o spdx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__context-shifter.spdx.json -o cyclonedx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__context-shifter.cdx.json
+started: 2026-12-15T10:19:03+00:00
+finished: 2026-12-15T10:19:04+00:00
+exit_code: 0
+
+--- stdout ---
+
+--- stderr ---
+[0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the given path (which is not ideal)

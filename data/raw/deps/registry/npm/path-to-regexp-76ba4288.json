@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:02+00:00",
+  "url": "https://registry.npmjs.org/path-to-regexp/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "path-to-regexp",
+    "repository": {
+      "url": "git+https://github.com/pillarjs/path-to-regexp.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/pillarjs/path-to-regexp#readme"
+  },
+  "note": "network"
+}

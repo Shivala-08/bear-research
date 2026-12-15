@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:35+00:00",
+  "url": "https://registry.npmjs.org/default-browser/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "default-browser",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/default-browser.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/default-browser#readme"
+  },
+  "note": "network"
+}

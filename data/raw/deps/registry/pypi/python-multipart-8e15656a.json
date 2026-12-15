@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:42+00:00",
+  "url": "https://pypi.org/pypi/python-multipart/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "python-multipart",
+      "project_urls": {
+        "Changelog": "https://github.com/Kludex/python-multipart/blob/master/CHANGELOG.md",
+        "Documentation": "https://kludex.github.io/python-multipart/",
+        "Homepage": "https://github.com/Kludex/python-multipart",
+        "Source": "https://github.com/Kludex/python-multipart"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:08:22+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/faisalman/ua-parser-js",
+  "http_status": 200,
+  "score": 7.8,
+  "status": "found",
+  "date": "2026-12-12T04:58:16Z",
+  "scorecard_version": "v5.1.1",
+  "error": ""
+}

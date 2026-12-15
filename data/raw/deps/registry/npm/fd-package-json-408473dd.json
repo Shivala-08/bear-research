@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:40+00:00",
+  "url": "https://registry.npmjs.org/fd-package-json/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "fd-package-json",
+    "repository": {
+      "url": "git+https://github.com/es-tooling/fd-package-json.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/es-tooling/fd-package-json#readme"
+  },
+  "note": "network"
+}

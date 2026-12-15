@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:07:58+00:00",
+  "url": "https://pypi.org/pypi/typing-extensions/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "typing-extensions",
+      "project_urls": {
+        "Bug Tracker": "https://github.com/python/typing_extensions/issues",
+        "Changes": "https://github.com/python/typing_extensions/blob/main/CHANGELOG.md",
+        "Documentation": "https://typing-extensions.readthedocs.io/",
+        "Home": "https://github.com/python/typing_extensions",
+        "Q & A": "https://github.com/python/typing/discussions",
+        "Repository": "https://github.com/python/typing_extensions"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

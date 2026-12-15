@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:27:41+00:00",
+  "url": "https://pypi.org/pypi/pytest-mock/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pytest-mock",
+      "project_urls": {
+        "Changelog": "https://pytest-mock.readthedocs.io/en/latest/changelog.html",
+        "Documentation": "https://pytest-mock.readthedocs.io/en/latest/",
+        "Homepage": "https://github.com/pytest-dev/pytest-mock/",
+        "Source": "https://github.com/pytest-dev/pytest-mock/",
+        "Tracker": "https://github.com/pytest-dev/pytest-mock/issues"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

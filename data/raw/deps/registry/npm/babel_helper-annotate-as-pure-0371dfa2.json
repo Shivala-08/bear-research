@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:05:49+00:00",
+  "url": "https://registry.npmjs.org/%40babel%2Fhelper-annotate-as-pure/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@babel/helper-annotate-as-pure",
+    "repository": {
+      "url": "git+https://github.com/babel/babel.git",
+      "type": "git",
+      "directory": "packages/babel-helper-annotate-as-pure"
+    },
+    "homepage": "https://babel.dev/docs/en/next/babel-helper-annotate-as-pure"
+  },
+  "note": "network"
+}

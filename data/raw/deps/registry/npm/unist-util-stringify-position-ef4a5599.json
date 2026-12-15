@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:19+00:00",
+  "url": "https://registry.npmjs.org/unist-util-stringify-position/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "unist-util-stringify-position",
+    "repository": {
+      "url": "git+https://github.com/syntax-tree/unist-util-stringify-position.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/syntax-tree/unist-util-stringify-position#readme"
+  },
+  "note": "network"
+}

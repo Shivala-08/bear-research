@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:05+00:00",
+  "url": "https://registry.npmjs.org/%40octokit%2Fgraphql/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@octokit/graphql",
+    "repository": {
+      "url": "git+https://github.com/octokit/graphql.js.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/octokit/graphql.js#readme"
+  },
+  "note": "network"
+}

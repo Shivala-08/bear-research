@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:35+00:00",
+  "url": "https://registry.npmjs.org/decimal.js/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "decimal.js",
+    "repository": {
+      "url": "git+https://github.com/MikeMcl/decimal.js.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/MikeMcl/decimal.js#readme"
+  },
+  "note": "network"
+}

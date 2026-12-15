@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:37+00:00",
+  "url": "https://registry.npmjs.org/emoji-regex-xs/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "emoji-regex-xs",
+    "repository": {
+      "url": "git+https://github.com/slevithan/emoji-regex-xs.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/slevithan/emoji-regex-xs#readme"
+  },
+  "note": "network"
+}

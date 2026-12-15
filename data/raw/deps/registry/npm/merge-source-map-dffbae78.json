@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:50+00:00",
+  "url": "https://registry.npmjs.org/merge-source-map/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "merge-source-map",
+    "repository": {
+      "url": "git+https://github.com/keik/merge-source-map.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/keik/merge-source-map#readme"
+  },
+  "note": "network"
+}

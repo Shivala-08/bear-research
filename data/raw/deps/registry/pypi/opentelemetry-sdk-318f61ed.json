@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:27:34+00:00",
+  "url": "https://pypi.org/pypi/opentelemetry-sdk/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "opentelemetry-sdk",
+      "project_urls": {
+        "Homepage": "https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-sdk",
+        "Repository": "https://github.com/open-telemetry/opentelemetry-python"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

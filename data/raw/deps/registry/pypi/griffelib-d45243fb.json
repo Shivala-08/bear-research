@@ -1,0 +1,22 @@
+{
+  "fetched_at": "2026-12-15T10:27:22+00:00",
+  "url": "https://pypi.org/pypi/griffelib/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "griffelib",
+      "project_urls": {
+        "Changelog": "https://mkdocstrings.github.io/griffe/changelog",
+        "Discussions": "https://github.com/mkdocstrings/griffe/discussions",
+        "Documentation": "https://mkdocstrings.github.io/griffe",
+        "Funding": "https://github.com/sponsors/pawamoy",
+        "Gitter": "https://gitter.im/mkdocstrings/griffe",
+        "Homepage": "https://mkdocstrings.github.io/griffe",
+        "Issues": "https://github.com/mkdocstrings/griffe/issues",
+        "Repository": "https://github.com/mkdocstrings/griffe"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

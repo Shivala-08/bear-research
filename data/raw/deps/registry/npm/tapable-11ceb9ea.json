@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:03+00:00",
+  "url": "https://registry.npmjs.org/tapable/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "tapable",
+    "repository": {
+      "url": "git+https://github.com/webpack/tapable.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/webpack/tapable"
+  },
+  "note": "network"
+}

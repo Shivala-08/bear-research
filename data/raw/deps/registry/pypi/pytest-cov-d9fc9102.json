@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:41+00:00",
+  "url": "https://pypi.org/pypi/pytest-cov/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pytest-cov",
+      "project_urls": {
+        "Changelog": "https://pytest-cov.readthedocs.io/en/latest/changelog.html",
+        "Documentation": "https://pytest-cov.readthedocs.io/",
+        "Issue Tracker": "https://github.com/pytest-dev/pytest-cov/issues",
+        "Sources": "https://github.com/pytest-dev/pytest-cov"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

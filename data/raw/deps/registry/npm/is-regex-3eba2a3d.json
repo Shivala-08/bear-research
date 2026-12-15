@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:44+00:00",
+  "url": "https://registry.npmjs.org/is-regex/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-regex",
+    "repository": {
+      "url": "git://github.com/inspect-js/is-regex.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/inspect-js/is-regex"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:59+00:00",
+  "url": "https://registry.npmjs.org/negotiator/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "negotiator",
+    "repository": {
+      "url": "git+https://github.com/jshttp/negotiator.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jshttp/negotiator#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:52+00:00",
+  "url": "https://registry.npmjs.org/json-parse-even-better-errors/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "json-parse-even-better-errors",
+    "repository": {
+      "url": "git+https://github.com/npm/json-parse-even-better-errors.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/npm/json-parse-even-better-errors#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:38+00:00",
+  "url": "https://registry.npmjs.org/es-define-property/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "es-define-property",
+    "repository": {
+      "url": "git+https://github.com/ljharb/es-define-property.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/ljharb/es-define-property#readme"
+  },
+  "note": "network"
+}

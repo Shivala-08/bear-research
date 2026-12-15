@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:07+00:00",
+  "url": "https://registry.npmjs.org/%40prisma%2Fclient/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@prisma/client",
+    "repository": {
+      "url": "https://github.com/prisma/orm.git",
+      "type": "git",
+      "directory": "packages/client"
+    },
+    "homepage": "https://www.prisma.io"
+  },
+  "note": "network"
+}

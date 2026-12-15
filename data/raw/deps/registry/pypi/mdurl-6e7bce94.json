@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:32+00:00",
+  "url": "https://pypi.org/pypi/mdurl/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "mdurl",
+      "project_urls": {
+        "Homepage": "https://github.com/executablebooks/mdurl"
+      },
+      "home_page": ""
+    }
+  },
+  "note": "network"
+}

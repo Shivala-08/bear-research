@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:39+00:00",
+  "url": "https://registry.npmjs.org/eventsource/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "eventsource",
+    "repository": {
+      "url": "git://git@github.com/EventSource/eventsource.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/EventSource/eventsource#readme"
+  },
+  "note": "network"
+}

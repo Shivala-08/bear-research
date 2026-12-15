@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:07:30+00:00",
+  "url": "https://pypi.org/pypi/idna/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "idna",
+      "project_urls": {
+        "Changelog": "https://github.com/kjd/idna/blob/master/HISTORY.md",
+        "Issue tracker": "https://github.com/kjd/idna/issues",
+        "Source": "https://github.com/kjd/idna"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

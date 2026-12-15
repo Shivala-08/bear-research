@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:45+00:00",
+  "url": "https://registry.npmjs.org/graphql/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "graphql",
+    "repository": {
+      "url": "git+https://github.com/graphql/graphql-js.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/graphql/graphql-js"
+  },
+  "note": "network"
+}

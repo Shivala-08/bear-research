@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:40+00:00",
+  "url": "https://pypi.org/pypi/pyparsing/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pyparsing",
+      "project_urls": {
+        "Documentation": "https://pyparsing-docs.readthedocs.io/en/latest/",
+        "Homepage": "https://github.com/pyparsing/pyparsing/",
+        "Source": "https://github.com/pyparsing/pyparsing.git"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

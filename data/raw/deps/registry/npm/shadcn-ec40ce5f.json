@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:10+00:00",
+  "url": "https://registry.npmjs.org/shadcn/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "shadcn",
+    "repository": {
+      "url": "git+https://github.com/shadcn-ui/ui.git",
+      "type": "git",
+      "directory": "packages/shadcn"
+    },
+    "homepage": "https://ui.shadcn.com"
+  },
+  "note": "network"
+}

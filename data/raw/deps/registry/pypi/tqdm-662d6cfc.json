@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:07:58+00:00",
+  "url": "https://pypi.org/pypi/tqdm/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "tqdm",
+      "project_urls": {
+        "changelog": "https://tqdm.github.io/releases",
+        "homepage": "https://tqdm.github.io",
+        "repository": "https://github.com/tqdm/tqdm",
+        "wiki": "https://github.com/tqdm/tqdm/wiki"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

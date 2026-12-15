@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:59+00:00",
+  "url": "https://registry.npmjs.org/nanoid/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "nanoid",
+    "repository": {
+      "url": "git+https://github.com/ai/nanoid.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/ai/nanoid#readme"
+  },
+  "note": "network"
+}

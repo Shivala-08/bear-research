@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:25+00:00",
+  "url": "https://registry.npmjs.org/%40typescript-eslint%2Ftypescript-estree/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@typescript-eslint/typescript-estree",
+    "repository": {
+      "url": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "type": "git",
+      "directory": "packages/typescript-estree"
+    },
+    "homepage": "https://typescript-eslint.io/packages/typescript-estree/"
+  },
+  "note": "network"
+}

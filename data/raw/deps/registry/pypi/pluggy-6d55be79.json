@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:07:37+00:00",
+  "url": "https://pypi.org/pypi/pluggy/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pluggy",
+      "project_urls": {
+        "Changelog": "https://pluggy.readthedocs.io/en/latest/changelog.html",
+        "Documentation": "https://pluggy.readthedocs.io/",
+        "Funding": "https://tidelift.com/subscription/pkg/pypi-pluggy",
+        "Homepage": "https://github.com/pytest-dev/pluggy",
+        "Issues": "https://github.com/pytest-dev/pluggy/issues",
+        "Repository": "https://github.com/pytest-dev/pluggy"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

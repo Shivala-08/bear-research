@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:51+00:00",
+  "url": "https://registry.npmjs.org/is-regexp/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-regexp",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/is-regexp.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/is-regexp#readme"
+  },
+  "note": "network"
+}

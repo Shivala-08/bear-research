@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:38+00:00",
+  "url": "https://pypi.org/pypi/psutil/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "psutil",
+      "project_urls": {
+        "Homepage": "https://github.com/giampaolo/psutil"
+      },
+      "home_page": "https://github.com/giampaolo/psutil"
+    }
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:00+00:00",
+  "url": "https://registry.npmjs.org/on-finished/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "on-finished",
+    "repository": {
+      "url": "git+https://github.com/jshttp/on-finished.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jshttp/on-finished#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:30+00:00",
+  "url": "https://pypi.org/pypi/mkdocs-material-extensions/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "mkdocs-material-extensions",
+      "project_urls": {
+        "Homepage": "https://github.com/facelessuser/mkdocs-material-extensions"
+      },
+      "home_page": ""
+    }
+  },
+  "note": "network"
+}

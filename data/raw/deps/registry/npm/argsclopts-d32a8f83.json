@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:31+00:00",
+  "url": "https://registry.npmjs.org/argsclopts/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "argsclopts",
+    "repository": {
+      "url": "git+https://github.com/bcomnes/argsclopts.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/bcomnes/argsclopts"
+  },
+  "note": "network"
+}

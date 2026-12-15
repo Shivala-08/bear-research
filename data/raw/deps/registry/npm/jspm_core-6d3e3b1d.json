@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:10+00:00",
+  "url": "https://registry.npmjs.org/%40jspm%2Fcore/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@jspm/core",
+    "repository": {
+      "url": "git+https://github.com/jspm/jspm-core.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jspm/jspm-core#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:10+00:00",
+  "url": "https://registry.npmjs.org/%40isaacs%2Fbalanced-match/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@isaacs/balanced-match",
+    "repository": {
+      "url": "git://github.com/isaacs/balanced-match.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/isaacs/balanced-match#readme"
+  },
+  "note": "network"
+}

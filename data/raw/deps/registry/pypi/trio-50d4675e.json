@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:52+00:00",
+  "url": "https://pypi.org/pypi/trio/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "trio",
+      "project_urls": {
+        "Changelog": "https://trio.readthedocs.io/en/latest/history.html",
+        "Documentation": "https://trio.readthedocs.io/",
+        "Homepage": "https://github.com/python-trio/trio"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

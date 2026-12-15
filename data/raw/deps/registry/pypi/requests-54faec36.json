@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:07:43+00:00",
+  "url": "https://pypi.org/pypi/requests/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "requests",
+      "project_urls": {
+        "Documentation": "https://requests.readthedocs.io",
+        "Source": "https://github.com/psf/requests"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

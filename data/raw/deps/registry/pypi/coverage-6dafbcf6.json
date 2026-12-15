@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:27:21+00:00",
+  "url": "https://pypi.org/pypi/coverage/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "coverage",
+      "project_urls": {
+        "Documentation": "https://coverage.readthedocs.io/en/7.18.0",
+        "Funding": "https://tidelift.com/subscription/pkg/pypi-coverage?utm_source=pypi-coverage&utm_medium=referral&utm_campaign=pypi",
+        "Homepage": "https://github.com/coveragepy/coveragepy",
+        "Issues": "https://github.com/coveragepy/coveragepy/issues",
+        "Mastodon": "https://hachyderm.io/@coveragepy",
+        "Mastodon (nedbat)": "https://hachyderm.io/@nedbat"
+      },
+      "home_page": "https://github.com/coveragepy/coveragepy"
+    }
+  },
+  "note": "network"
+}

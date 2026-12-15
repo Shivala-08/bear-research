@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:55+00:00",
+  "url": "https://registry.npmjs.org/prelude-ls/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "prelude-ls",
+    "repository": {
+      "url": "git://github.com/gkz/prelude-ls.git",
+      "type": "git"
+    },
+    "homepage": "http://preludels.com"
+  },
+  "note": "network"
+}

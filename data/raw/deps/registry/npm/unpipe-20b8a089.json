@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:19+00:00",
+  "url": "https://registry.npmjs.org/unpipe/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "unpipe",
+    "repository": {
+      "url": "https://github.com/stream-utils/unpipe",
+      "type": "git"
+    },
+    "homepage": "https://github.com/stream-utils/unpipe"
+  },
+  "note": "network"
+}

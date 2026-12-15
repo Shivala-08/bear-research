@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:07:25+00:00",
+  "url": "https://pypi.org/pypi/celery/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "celery",
+      "project_urls": {
+        "Changelog": "https://docs.celeryq.dev/en/stable/changelog.html",
+        "Code": "https://github.com/celery/celery",
+        "Documentation": "https://docs.celeryq.dev/en/stable/",
+        "Funding": "https://opencollective.com/celery",
+        "Homepage": "https://docs.celeryq.dev/",
+        "Tracker": "https://github.com/celery/celery/issues"
+      },
+      "home_page": "https://docs.celeryq.dev/"
+    }
+  },
+  "note": "network"
+}

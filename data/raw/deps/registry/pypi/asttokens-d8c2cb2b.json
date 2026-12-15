@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:10+00:00",
+  "url": "https://pypi.org/pypi/asttokens/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "asttokens",
+      "project_urls": {
+        "Documentation": "https://asttokens.readthedocs.io/en/latest/index.html",
+        "Homepage": "https://github.com/gristlabs/asttokens",
+        "Issue Tracker": "https://github.com/gristlabs/asttokens/issues"
+      },
+      "home_page": "https://github.com/gristlabs/asttokens"
+    }
+  },
+  "note": "network"
+}

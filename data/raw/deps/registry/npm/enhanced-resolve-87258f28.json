@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:38+00:00",
+  "url": "https://registry.npmjs.org/enhanced-resolve/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "enhanced-resolve",
+    "repository": {
+      "url": "git+https://github.com/webpack/enhanced-resolve.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/webpack/enhanced-resolve#readme"
+  },
+  "note": "network"
+}

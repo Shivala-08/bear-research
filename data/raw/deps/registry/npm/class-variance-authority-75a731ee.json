@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:27+00:00",
+  "url": "https://registry.npmjs.org/class-variance-authority/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "class-variance-authority",
+    "repository": {
+      "url": "git+https://github.com/joe-bell/cva.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/joe-bell/cva#readme"
+  },
+  "note": "network"
+}

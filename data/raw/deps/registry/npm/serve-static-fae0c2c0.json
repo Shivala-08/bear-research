@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:10+00:00",
+  "url": "https://registry.npmjs.org/serve-static/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "serve-static",
+    "repository": {
+      "url": "git+https://github.com/expressjs/serve-static.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/expressjs/serve-static#readme"
+  },
+  "note": "network"
+}

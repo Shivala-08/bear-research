@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:08+00:00",
+  "url": "https://registry.npmjs.org/%40eslint-community%2Fregexpp/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@eslint-community/regexpp",
+    "repository": {
+      "url": "git+https://github.com/eslint-community/regexpp.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/eslint-community/regexpp#readme"
+  },
+  "note": "network"
+}

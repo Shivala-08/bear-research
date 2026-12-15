@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:57+00:00",
+  "url": "https://registry.npmjs.org/minimist/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "minimist",
+    "repository": {
+      "url": "git://github.com/minimistjs/minimist.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/minimistjs/minimist"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:09+00:00",
+  "url": "https://registry.npmjs.org/rollup/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "rollup",
+    "repository": {
+      "url": "git+https://github.com/rollup/rollup.git",
+      "type": "git"
+    },
+    "homepage": "https://rollupjs.org/"
+  },
+  "note": "network"
+}

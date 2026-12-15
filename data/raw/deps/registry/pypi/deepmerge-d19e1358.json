@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:27:13+00:00",
+  "url": "https://pypi.org/pypi/deepmerge/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "deepmerge",
+      "project_urls": {
+        "GitHub": "https://github.com/toumorokoshi/deepmerge",
+        "Homepage": "http://deepmerge.readthedocs.io/en/latest/"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:27:27+00:00",
+  "url": "https://pypi.org/pypi/markdownify/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "markdownify",
+      "project_urls": {
+        "Download": "http://github.com/matthewwithanm/python-markdownify/tarball/master",
+        "Homepage": "http://github.com/matthewwithanm/python-markdownify"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

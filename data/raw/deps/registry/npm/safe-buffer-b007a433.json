@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:00+00:00",
+  "url": "https://registry.npmjs.org/safe-buffer/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "safe-buffer",
+    "repository": {
+      "url": "git://github.com/feross/safe-buffer.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/feross/safe-buffer"
+  },
+  "note": "network"
+}

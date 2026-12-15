@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:20+00:00",
+  "url": "https://registry.npmjs.org/%40sveltejs%2Fvite-plugin-svelte/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@sveltejs/vite-plugin-svelte",
+    "repository": {
+      "url": "git+https://github.com/sveltejs/vite-plugin-svelte.git",
+      "type": "git",
+      "directory": "packages/vite-plugin-svelte"
+    },
+    "homepage": "https://github.com/sveltejs/vite-plugin-svelte#readme"
+  },
+  "note": "network"
+}

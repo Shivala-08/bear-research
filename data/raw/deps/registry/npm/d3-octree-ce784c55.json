@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:33+00:00",
+  "url": "https://registry.npmjs.org/d3-octree/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "d3-octree",
+    "repository": {
+      "url": "git+https://github.com/vasturiano/d3-octree.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/vasturiano/d3-octree"
+  },
+  "note": "network"
+}

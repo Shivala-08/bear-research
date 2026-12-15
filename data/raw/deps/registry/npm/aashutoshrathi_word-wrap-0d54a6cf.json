@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:04+00:00",
+  "url": "https://registry.npmjs.org/%40aashutoshrathi%2Fword-wrap/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@aashutoshrathi/word-wrap",
+    "repository": {
+      "url": "git+https://github.com/aashutoshrathi/word-wrap.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/aashutoshrathi/word-wrap"
+  },
+  "note": "network"
+}

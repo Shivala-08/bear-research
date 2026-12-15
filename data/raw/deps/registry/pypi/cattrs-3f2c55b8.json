@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:27:12+00:00",
+  "url": "https://pypi.org/pypi/cattrs/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "cattrs",
+      "project_urls": {
+        "Bug Tracker": "https://github.com/python-attrs/cattrs/issues",
+        "Changelog": "https://catt.rs/en/latest/history.html",
+        "Documentation": "https://catt.rs/en/stable/",
+        "Homepage": "https://catt.rs",
+        "Repository": "https://github.com/python-attrs/cattrs"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

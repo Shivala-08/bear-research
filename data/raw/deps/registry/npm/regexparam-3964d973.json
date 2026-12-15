@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:58+00:00",
+  "url": "https://registry.npmjs.org/regexparam/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "regexparam",
+    "repository": {
+      "url": "git+https://github.com/lukeed/regexparam.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/lukeed/regexparam#readme"
+  },
+  "note": "network"
+}

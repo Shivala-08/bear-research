@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:38+00:00",
+  "url": "https://registry.npmjs.org/escape-string-regexp/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "escape-string-regexp",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/escape-string-regexp.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/escape-string-regexp#readme"
+  },
+  "note": "network"
+}

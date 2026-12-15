@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:27+00:00",
+  "url": "https://pypi.org/pypi/mdformat/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "mdformat",
+      "project_urls": {
+        "Changelog": "https://mdformat.readthedocs.io/en/stable/users/changelog.html",
+        "Documentation": "https://mdformat.readthedocs.io",
+        "Homepage": "https://github.com/hukkin/mdformat",
+        "Style guide": "https://mdformat.readthedocs.io/en/stable/users/style.html"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:04+00:00",
+  "url": "https://registry.npmjs.org/todomvc-app-css/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "todomvc-app-css",
+    "repository": {
+      "url": "git+https://github.com/tastejs/todomvc-app-css.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/tastejs/todomvc-app-css#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:39+00:00",
+  "url": "https://registry.npmjs.org/es-set-tostringtag/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "es-set-tostringtag",
+    "repository": {
+      "url": "git+https://github.com/es-shims/es-set-tostringtag.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/es-shims/es-set-tostringtag#readme"
+  },
+  "note": "network"
+}

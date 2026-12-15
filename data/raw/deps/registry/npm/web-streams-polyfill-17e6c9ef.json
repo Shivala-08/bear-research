@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:22+00:00",
+  "url": "https://registry.npmjs.org/web-streams-polyfill/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "web-streams-polyfill",
+    "repository": {
+      "url": "git+https://github.com/MattiasBuelens/web-streams-polyfill.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/MattiasBuelens/web-streams-polyfill#readme"
+  },
+  "note": "network"
+}

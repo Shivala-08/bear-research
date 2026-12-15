@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:39+00:00",
+  "url": "https://pypi.org/pypi/pymdown-extensions/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pymdown-extensions",
+      "project_urls": {
+        "Homepage": "https://github.com/facelessuser/pymdown-extensions"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

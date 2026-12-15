@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:59+00:00",
+  "url": "https://registry.npmjs.org/next-auth/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "next-auth",
+    "repository": {
+      "url": "git+https://github.com/nextauthjs/next-auth.git",
+      "type": "git"
+    },
+    "homepage": "https://authjs.dev"
+  },
+  "note": "network"
+}

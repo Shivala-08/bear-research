@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:44+00:00",
+  "url": "https://registry.npmjs.org/is-expression/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-expression",
+    "repository": {
+      "url": "git+https://github.com/pugjs/is-expression.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/pugjs/is-expression#readme"
+  },
+  "note": "network"
+}

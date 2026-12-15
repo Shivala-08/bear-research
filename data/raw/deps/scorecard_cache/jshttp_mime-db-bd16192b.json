@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:08:31+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/jshttp/mime-db",
+  "http_status": 200,
+  "score": 6.6,
+  "status": "found",
+  "date": "2026-08-24T21:42:25Z",
+  "scorecard_version": "v5.0.0-rc2",
+  "error": ""
+}

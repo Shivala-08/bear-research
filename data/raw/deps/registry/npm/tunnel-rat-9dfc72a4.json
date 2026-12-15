@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:17+00:00",
+  "url": "https://registry.npmjs.org/tunnel-rat/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "tunnel-rat",
+    "repository": {
+      "url": "git+https://github.com/pmndrs/tunnel-rat.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/pmndrs/tunnel-rat#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:31+00:00",
+  "url": "https://registry.npmjs.org/assertion-error/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "assertion-error",
+    "repository": {
+      "url": "git+ssh://git@github.com/chaijs/assertion-error.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/chaijs/assertion-error#readme"
+  },
+  "note": "network"
+}

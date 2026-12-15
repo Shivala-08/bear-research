@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:27:30+00:00",
+  "url": "https://pypi.org/pypi/mkdocs-material/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "mkdocs-material",
+      "project_urls": {
+        "Changelog": "https://squidfunk.github.io/mkdocs-material/changelog/",
+        "Documentation": "https://squidfunk.github.io/mkdocs-material/",
+        "Issues": "https://github.com/squidfunk/mkdocs-material/issues",
+        "Maintenance": "https://zensical.org/upcoming-changes/#material-for-mkdocs",
+        "Migration": "https://zensical.org/docs/compatibility/mkdocs/migration/",
+        "Source": "https://github.com/squidfunk/mkdocs-material"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

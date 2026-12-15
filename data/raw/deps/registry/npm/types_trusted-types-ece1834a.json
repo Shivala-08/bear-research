@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:24+00:00",
+  "url": "https://registry.npmjs.org/%40types%2Ftrusted-types/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@types/trusted-types",
+    "repository": {
+      "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "type": "git",
+      "directory": "types/trusted-types"
+    },
+    "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/trusted-types"
+  },
+  "note": "network"
+}

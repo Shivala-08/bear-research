@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:02+00:00",
+  "url": "https://registry.npmjs.org/stable-hash-x/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "stable-hash-x",
+    "repository": {
+      "url": "git+https://github.com/un-ts/stable-hash-x.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/un-ts/stable-hash-x#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:27+00:00",
+  "url": "https://pypi.org/pypi/colorama/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "colorama",
+      "project_urls": {
+        "Homepage": "https://github.com/tartley/colorama"
+      },
+      "home_page": ""
+    }
+  },
+  "note": "network"
+}

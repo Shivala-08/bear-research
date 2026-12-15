@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:27:12+00:00",
+  "url": "https://pypi.org/pypi/cssselect2/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "cssselect2",
+      "project_urls": {
+        "Changelog": "https://github.com/Kozea/cssselect2/releases",
+        "Code": "https://github.com/Kozea/cssselect2/",
+        "Documentation": "https://doc.courtbouillon.org/cssselect2/",
+        "Donation": "https://opencollective.com/courtbouillon",
+        "Homepage": "https://doc.courtbouillon.org/cssselect2/",
+        "Issues": "https://github.com/Kozea/cssselect2/issues"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

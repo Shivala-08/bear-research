@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:15+00:00",
+  "url": "https://registry.npmjs.org/%40tanstack%2Freact-query/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@tanstack/react-query",
+    "repository": {
+      "url": "git+https://github.com/TanStack/query.git",
+      "type": "git",
+      "directory": "packages/react-query"
+    },
+    "homepage": "https://tanstack.com/query"
+  },
+  "note": "network"
+}

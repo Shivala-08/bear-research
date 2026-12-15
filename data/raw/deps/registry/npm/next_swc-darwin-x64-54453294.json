@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:03+00:00",
+  "url": "https://registry.npmjs.org/%40next%2Fswc-darwin-x64/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@next/swc-darwin-x64",
+    "repository": {
+      "url": "https://github.com/vercel/next.js",
+      "type": "git",
+      "directory": "crates/next-napi-bindings/npm/darwin-x64"
+    },
+    "homepage": null
+  },
+  "note": "network"
+}

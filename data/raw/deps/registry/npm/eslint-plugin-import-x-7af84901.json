@@ -1,0 +1,11 @@
+{
+  "fetched_at": "2026-12-15T10:26:39+00:00",
+  "url": "https://registry.npmjs.org/eslint-plugin-import-x/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "eslint-plugin-import-x",
+    "repository": "https://github.com/un-ts/eslint-plugin-import-x",
+    "homepage": "https://github.com/un-ts/eslint-plugin-import-x#readme"
+  },
+  "note": "network"
+}

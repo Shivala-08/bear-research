@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:58+00:00",
+  "url": "https://registry.npmjs.org/msw/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "msw",
+    "repository": {
+      "url": "git+https://github.com/mswjs/msw.git",
+      "type": "git"
+    },
+    "homepage": "https://mswjs.io"
+  },
+  "note": "network"
+}

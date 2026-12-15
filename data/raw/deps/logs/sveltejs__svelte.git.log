@@ -1,0 +1,8 @@
+$ git init -q -> 0
+
+$ git remote add origin https://github.com/sveltejs/svelte.git -> 0
+
+$ git fetch --depth 1 -q origin 9aa1a82c3c3264611b8fa366ebd593a0d113cb93 -> 0
+
+$ git checkout -q --detach FETCH_HEAD -> 0
+

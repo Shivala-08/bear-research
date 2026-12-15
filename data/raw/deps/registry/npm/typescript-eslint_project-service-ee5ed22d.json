@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:24+00:00",
+  "url": "https://registry.npmjs.org/%40typescript-eslint%2Fproject-service/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@typescript-eslint/project-service",
+    "repository": {
+      "url": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "type": "git",
+      "directory": "packages/project-service"
+    },
+    "homepage": "https://typescript-eslint.io"
+  },
+  "note": "network"
+}

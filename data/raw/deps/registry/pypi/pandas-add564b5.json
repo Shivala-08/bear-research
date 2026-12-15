@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:27:35+00:00",
+  "url": "https://pypi.org/pypi/pandas/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pandas",
+      "project_urls": {
+        "changelog": "https://pandas.pydata.org/docs/whatsnew/index.html",
+        "documentation": "https://pandas.pydata.org/docs/",
+        "funding": "https://opencollective.com/pandas",
+        "homepage": "https://pandas.pydata.org",
+        "issues": "https://github.com/pandas-dev/pandas/issues",
+        "source": "https://github.com/pandas-dev/pandas"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

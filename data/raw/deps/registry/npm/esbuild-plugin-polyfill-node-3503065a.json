@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:38+00:00",
+  "url": "https://registry.npmjs.org/esbuild-plugin-polyfill-node/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "esbuild-plugin-polyfill-node",
+    "repository": {
+      "url": "git+https://github.com/cyco130/esbuild-plugin-polyfill-node.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/cyco130/esbuild-plugin-polyfill-node#readme"
+  },
+  "note": "network"
+}

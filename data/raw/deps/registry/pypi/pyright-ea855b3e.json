@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:07:41+00:00",
+  "url": "https://pypi.org/pypi/pyright/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pyright",
+      "project_urls": {
+        "Homepage": "https://github.com/RobertCraigie/pyright-python",
+        "Source": "https://github.com/RobertCraigie/pyright-python",
+        "Tracker": "https://github.com/RobertCraigie/pyright-python/issues"
+      },
+      "home_page": "https://github.com/RobertCraigie/pyright-python"
+    }
+  },
+  "note": "network"
+}

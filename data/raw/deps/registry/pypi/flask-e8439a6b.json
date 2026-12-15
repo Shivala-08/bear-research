@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:07:29+00:00",
+  "url": "https://pypi.org/pypi/flask/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "Flask",
+      "project_urls": {
+        "Changes": "https://flask.palletsprojects.com/page/changes/",
+        "Chat": "https://discord.gg/pallets",
+        "Documentation": "https://flask.palletsprojects.com/",
+        "Donate": "https://palletsprojects.com/donate",
+        "Source": "https://github.com/pallets/flask/"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

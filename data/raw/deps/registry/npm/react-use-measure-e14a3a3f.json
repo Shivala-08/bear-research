@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:07+00:00",
+  "url": "https://registry.npmjs.org/react-use-measure/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "react-use-measure",
+    "repository": {
+      "url": "https://github.com/pmndrs/react-use-measure",
+      "type": "git"
+    },
+    "homepage": "https://github.com/pmndrs/react-use-measure"
+  },
+  "note": "network"
+}

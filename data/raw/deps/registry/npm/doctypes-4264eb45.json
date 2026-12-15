@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:36+00:00",
+  "url": "https://registry.npmjs.org/doctypes/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "doctypes",
+    "repository": {
+      "url": "git+https://github.com/pugjs/doctypes.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/pugjs/doctypes#readme"
+  },
+  "note": "network"
+}

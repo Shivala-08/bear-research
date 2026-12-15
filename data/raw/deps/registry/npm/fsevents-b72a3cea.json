@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:43+00:00",
+  "url": "https://registry.npmjs.org/fsevents/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "fsevents",
+    "repository": {
+      "url": "git+https://github.com/fsevents/fsevents.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/fsevents/fsevents"
+  },
+  "note": "network"
+}

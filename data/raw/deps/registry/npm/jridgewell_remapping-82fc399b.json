@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:02+00:00",
+  "url": "https://registry.npmjs.org/%40jridgewell%2Fremapping/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@jridgewell/remapping",
+    "repository": {
+      "url": "git+https://github.com/jridgewell/sourcemaps.git",
+      "type": "git",
+      "directory": "packages/remapping"
+    },
+    "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/remapping"
+  },
+  "note": "network"
+}

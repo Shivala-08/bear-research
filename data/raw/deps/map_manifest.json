@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-15T10:29:43+00:00",
+  "offline": true,
+  "unique_purls": 2210,
+  "map_status_counts": {
+    "mapped_no_score": 642,
+    "mapped_scored": 1519,
+    "unmapped": 49
+  },
+  "registry_cache": "data/raw/deps/registry",
+  "scorecard_cache": "data/raw/deps/scorecard_cache",
+  "data_sources": [
+    "https://registry.npmjs.org/<name>/latest",
+    "https://pypi.org/pypi/<name>/json",
+    "https://api.securityscorecards.dev/projects/github.com/<owner>/<repo>"
+  ]
+}

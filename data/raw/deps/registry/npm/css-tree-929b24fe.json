@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:35+00:00",
+  "url": "https://registry.npmjs.org/css-tree/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "css-tree",
+    "repository": {
+      "url": "git+https://github.com/csstree/csstree.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/csstree/csstree#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:08:56+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/sindresorhus/is-wsl",
+  "http_status": 200,
+  "score": 3.6,
+  "status": "found",
+  "date": "2026-11-16",
+  "scorecard_version": "v5.6.0",
+  "error": ""
+}

@@ -1,0 +1,13 @@
+{
+  "fetched_at": "2026-12-15T10:27:23+00:00",
+  "url": "https://pypi.org/pypi/httpx2-jsfetch/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "httpx2-jsfetch",
+      "project_urls": null,
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:23+00:00",
+  "url": "https://registry.npmjs.org/%40types%2Faria-query/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@types/aria-query",
+    "repository": {
+      "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "type": "git",
+      "directory": "types/aria-query"
+    },
+    "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/aria-query"
+  },
+  "note": "network"
+}

@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:37+00:00",
+  "url": "https://pypi.org/pypi/prek/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "prek",
+      "project_urls": {
+        "Changelog": "https://github.com/j178/prek/blob/main/CHANGELOG.md",
+        "Homepage": "https://prek.j178.dev/",
+        "Releases": "https://github.com/j178/prek/releases",
+        "Repository": "https://github.com/j178/prek"
+      },
+      "home_page": "https://prek.j178.dev/"
+    }
+  },
+  "note": "network"
+}

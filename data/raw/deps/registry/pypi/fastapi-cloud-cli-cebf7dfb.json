@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:27:18+00:00",
+  "url": "https://pypi.org/pypi/fastapi-cloud-cli/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "fastapi-cloud-cli",
+      "project_urls": {
+        "Changelog": "https://github.com/fastapilabs/fastapi-cloud-cli/blob/main/release-notes.md",
+        "Documentation": "https://fastapi.tiangolo.com/fastapi-cloud-cli/",
+        "Homepage": "https://github.com/fastapilabs/fastapi-cloud-cli",
+        "Issues": "https://github.com/fastapilabs/fastapi-cloud-cli/issues",
+        "Repository": "https://github.com/fastapilabs/fastapi-cloud-cli"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

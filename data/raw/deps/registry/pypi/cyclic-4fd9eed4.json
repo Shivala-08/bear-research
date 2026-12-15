@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:12+00:00",
+  "url": "https://pypi.org/pypi/cyclic/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "cyclic",
+      "project_urls": {
+        "Homepage": "https://github.com/neurobin/cyclic"
+      },
+      "home_page": "https://github.com/neurobin/cyclic"
+    }
+  },
+  "note": "network"
+}

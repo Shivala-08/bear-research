@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:05+00:00",
+  "url": "https://registry.npmjs.org/queue-microtask/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "queue-microtask",
+    "repository": {
+      "url": "git://github.com/feross/queue-microtask.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/feross/queue-microtask"
+  },
+  "note": "network"
+}

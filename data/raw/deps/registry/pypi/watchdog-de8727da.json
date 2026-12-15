@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:27:54+00:00",
+  "url": "https://pypi.org/pypi/watchdog/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "watchdog",
+      "project_urls": {
+        "Changelog": "https://github.com/gorakhargosh/watchdog/blob/master/changelog.rst",
+        "Documentation": "https://python-watchdog.readthedocs.io/en/stable/",
+        "Homepage": "https://github.com/gorakhargosh/watchdog",
+        "Issues": "https://github.com/gorakhargosh/watchdog/issues",
+        "Source": "https://github.com/gorakhargosh/watchdog/"
+      },
+      "home_page": "https://github.com/gorakhargosh/watchdog"
+    }
+  },
+  "note": "network"
+}

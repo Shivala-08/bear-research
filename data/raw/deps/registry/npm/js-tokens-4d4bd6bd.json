@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:52+00:00",
+  "url": "https://registry.npmjs.org/js-tokens/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "js-tokens",
+    "repository": {
+      "url": "git+https://github.com/lydell/js-tokens.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/lydell/js-tokens#readme"
+  },
+  "note": "network"
+}

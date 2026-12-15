@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:38+00:00",
+  "url": "https://pypi.org/pypi/pycparser/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pycparser",
+      "project_urls": {
+        "Homepage": "https://github.com/eliben/pycparser"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:24+00:00",
+  "url": "https://pypi.org/pypi/id/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "id",
+      "project_urls": {
+        "Homepage": "https://pypi.org/project/id/",
+        "Issues": "https://github.com/di/id/issues",
+        "Source": "https://github.com/di/id"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

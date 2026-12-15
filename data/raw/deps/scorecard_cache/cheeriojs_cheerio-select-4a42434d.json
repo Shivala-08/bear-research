@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:08:15+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/cheeriojs/cheerio-select",
+  "http_status": 200,
+  "score": 5.3,
+  "status": "found",
+  "date": "2026-12-14",
+  "scorecard_version": "v5.7.0",
+  "error": ""
+}

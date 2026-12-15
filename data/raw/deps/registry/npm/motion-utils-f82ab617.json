@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:58+00:00",
+  "url": "https://registry.npmjs.org/motion-utils/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "motion-utils",
+    "repository": {
+      "url": "git+https://github.com/motiondivision/motion.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/motiondivision/motion#readme"
+  },
+  "note": "network"
+}

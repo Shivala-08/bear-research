@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:04+00:00",
+  "url": "https://registry.npmjs.org/preact/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "preact",
+    "repository": {
+      "url": "git+https://github.com/preactjs/preact.git",
+      "type": "git"
+    },
+    "homepage": "https://preactjs.com"
+  },
+  "note": "network"
+}

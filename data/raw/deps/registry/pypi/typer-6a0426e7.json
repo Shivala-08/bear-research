@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:07:58+00:00",
+  "url": "https://pypi.org/pypi/typer/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "typer",
+      "project_urls": {
+        "Changelog": "https://typer.tiangolo.com/release-notes/",
+        "Documentation": "https://typer.tiangolo.com",
+        "Homepage": "https://github.com/fastapi/typer",
+        "Issues": "https://github.com/fastapi/typer/issues",
+        "Repository": "https://github.com/fastapi/typer"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

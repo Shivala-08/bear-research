@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:07:26+00:00",
+  "url": "https://pypi.org/pypi/cffi/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "cffi",
+      "project_urls": {
+        "Changelog": "https://cffi.readthedocs.io/en/latest/whatsnew.html",
+        "Contact": "https://groups.google.com/forum/#!forum/python-cffi",
+        "Documentation": "https://cffi.readthedocs.io/",
+        "Download": "https://github.com/python-cffi/cffi/releases",
+        "Issue Tracker": "https://github.com/python-cffi/cffi/issues",
+        "Source Code": "https://github.com/python-cffi/cffi"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

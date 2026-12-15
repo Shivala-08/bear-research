@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:24+00:00",
+  "url": "https://pypi.org/pypi/jieba/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "jieba",
+      "project_urls": {
+        "Homepage": "https://github.com/fxsjy/jieba"
+      },
+      "home_page": "https://github.com/fxsjy/jieba"
+    }
+  },
+  "note": "network"
+}

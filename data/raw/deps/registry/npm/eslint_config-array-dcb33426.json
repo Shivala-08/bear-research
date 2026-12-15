@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:08+00:00",
+  "url": "https://registry.npmjs.org/%40eslint%2Fconfig-array/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@eslint/config-array",
+    "repository": {
+      "url": "git+https://github.com/eslint/rewrite.git",
+      "type": "git",
+      "directory": "packages/config-array"
+    },
+    "homepage": "https://github.com/eslint/rewrite/tree/main/packages/config-array#readme"
+  },
+  "note": "network"
+}

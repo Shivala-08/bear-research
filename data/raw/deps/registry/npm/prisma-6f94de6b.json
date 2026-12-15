@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:04+00:00",
+  "url": "https://registry.npmjs.org/prisma/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "prisma",
+    "repository": {
+      "url": "https://github.com/prisma/prisma-cli.git",
+      "type": "git",
+      "directory": "packages/prisma"
+    },
+    "homepage": "https://github.com/prisma/prisma-cli#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,850 @@
+{
+  "pilot": "bear-mini-research",
+  "generated_at": "2026-12-15T10:25:42+00:00",
+  "sample_file": "sample.csv",
+  "tool_versions": {
+    "scorecard": "v5.7.0",
+    "syft": "1.57.2",
+    "osv-scanner": "2.7.1"
+  },
+  "token_note": "GITHUB_AUTH_TOKEN was read from the environment and is not recorded.",
+  "security_data_changes_over_time": "Scorecard and OSV results are snapshots. Re-running collect.py later can produce different numbers.",
+  "runs": [
+    {
+      "repo": "Shivala-08/deploy-forge",
+      "step": "clone",
+      "tool": "git",
+      "tool_version": "git version 2.51.0",
+      "command": "git fetch --depth 1 origin f221d9e0b63ba8cff3f3fd4990414c3ce3b5d75c && git checkout FETCH_HEAD",
+      "pinned_commit_sha": "f221d9e0b63ba8cff3f3fd4990414c3ce3b5d75c",
+      "scanned_commit_sha": "f221d9e0b63ba8cff3f3fd4990414c3ce3b5d75c",
+      "started_at": "2026-12-15T10:18:25+00:00",
+      "finished_at": "2026-12-15T10:18:25+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "data_source": "https://github.com/Shivala-08/deploy-forge.git (public GitHub repository)",
+      "outputs": [
+        ".cache/repos/Shivala-08__deploy-forge"
+      ],
+      "log": "data/raw/deps/logs/Shivala-08__deploy-forge.git.log"
+    },
+    {
+      "repo": "Shivala-08/deploy-forge",
+      "step": "scorecard",
+      "tool": "scorecard",
+      "tool_version": "v5.7.0",
+      "command": "scorecard --repo github.com/Shivala-08/deploy-forge --format json --show-details",
+      "pinned_commit_sha": "f221d9e0b63ba8cff3f3fd4990414c3ce3b5d75c",
+      "scanned_commit_sha": "f221d9e0b63ba8cff3f3fd4990414c3ce3b5d75c",
+      "started_at": "2026-12-15T10:18:25+00:00",
+      "finished_at": "2026-12-15T10:18:36+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "OpenSSF Scorecard (GitHub API); scans the remote default branch",
+      "outputs": [
+        "data/raw/scorecard/Shivala-08__deploy-forge.json"
+      ],
+      "log": "data/raw/scorecard/Shivala-08__deploy-forge.log"
+    },
+    {
+      "repo": "Shivala-08/deploy-forge",
+      "step": "syft",
+      "tool": "syft",
+      "tool_version": "1.57.2",
+      "command": "syft scan dir:/Users/pallav/Downloads/bear/bear-mini-research/.cache/repos/Shivala-08__deploy-forge -o spdx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__deploy-forge.spdx.json -o cyclonedx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__deploy-forge.cdx.json",
+      "pinned_commit_sha": "f221d9e0b63ba8cff3f3fd4990414c3ce3b5d75c",
+      "scanned_commit_sha": "f221d9e0b63ba8cff3f3fd4990414c3ce3b5d75c",
+      "started_at": "2026-12-15T10:18:36+00:00",
+      "finished_at": "2026-12-15T10:18:37+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "Local files at the pinned commit (Syft SBOM)",
+      "outputs": [
+        "data/raw/sboms/Shivala-08__deploy-forge.spdx.json",
+        "data/raw/sboms/Shivala-08__deploy-forge.cdx.json"
+      ],
+      "log": "data/raw/sboms/Shivala-08__deploy-forge.log"
+    },
+    {
+      "repo": "Shivala-08/deploy-forge",
+      "step": "osv",
+      "tool": "osv-scanner",
+      "tool_version": "2.7.1",
+      "command": "osv-scanner scan source -L /Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__deploy-forge.cdx.json --all-packages --format json --output-file /Users/pallav/Downloads/bear/bear-mini-research/data/raw/osv/Shivala-08__deploy-forge.osv.json",
+      "pinned_commit_sha": "f221d9e0b63ba8cff3f3fd4990414c3ce3b5d75c",
+      "scanned_commit_sha": "f221d9e0b63ba8cff3f3fd4990414c3ce3b5d75c",
+      "started_at": "2026-12-15T10:18:37+00:00",
+      "finished_at": "2026-12-15T10:18:39+00:00",
+      "exit_code": 1,
+      "status": "ok",
+      "notes": "exit code 1: osv-scanner found one or more vulnerabilities",
+      "data_source": "OSV.dev public vulnerability database; package PURLs from the CycloneDX SBOM",
+      "outputs": [
+        "data/raw/osv/Shivala-08__deploy-forge.osv.json"
+      ],
+      "log": "data/raw/osv/Shivala-08__deploy-forge.log"
+    },
+    {
+      "repo": "Shivala-08/cinevault",
+      "step": "clone",
+      "tool": "git",
+      "tool_version": "git version 2.51.0",
+      "command": "git fetch --depth 1 origin 276364f85cab63df35bc4a4f9efdd3629f8dafa0 && git checkout FETCH_HEAD",
+      "pinned_commit_sha": "276364f85cab63df35bc4a4f9efdd3629f8dafa0",
+      "scanned_commit_sha": "276364f85cab63df35bc4a4f9efdd3629f8dafa0",
+      "started_at": "2026-12-15T10:18:39+00:00",
+      "finished_at": "2026-12-15T10:18:39+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "data_source": "https://github.com/Shivala-08/cinevault.git (public GitHub repository)",
+      "outputs": [
+        ".cache/repos/Shivala-08__cinevault"
+      ],
+      "log": "data/raw/deps/logs/Shivala-08__cinevault.git.log"
+    },
+    {
+      "repo": "Shivala-08/cinevault",
+      "step": "scorecard",
+      "tool": "scorecard",
+      "tool_version": "v5.7.0",
+      "command": "scorecard --repo github.com/Shivala-08/cinevault --format json --show-details",
+      "pinned_commit_sha": "276364f85cab63df35bc4a4f9efdd3629f8dafa0",
+      "scanned_commit_sha": "276364f85cab63df35bc4a4f9efdd3629f8dafa0",
+      "started_at": "2026-12-15T10:18:39+00:00",
+      "finished_at": "2026-12-15T10:18:49+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "OpenSSF Scorecard (GitHub API); scans the remote default branch",
+      "outputs": [
+        "data/raw/scorecard/Shivala-08__cinevault.json"
+      ],
+      "log": "data/raw/scorecard/Shivala-08__cinevault.log"
+    },
+    {
+      "repo": "Shivala-08/cinevault",
+      "step": "syft",
+      "tool": "syft",
+      "tool_version": "1.57.2",
+      "command": "syft scan dir:/Users/pallav/Downloads/bear/bear-mini-research/.cache/repos/Shivala-08__cinevault -o spdx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__cinevault.spdx.json -o cyclonedx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__cinevault.cdx.json",
+      "pinned_commit_sha": "276364f85cab63df35bc4a4f9efdd3629f8dafa0",
+      "scanned_commit_sha": "276364f85cab63df35bc4a4f9efdd3629f8dafa0",
+      "started_at": "2026-12-15T10:18:49+00:00",
+      "finished_at": "2026-12-15T10:18:49+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "Local files at the pinned commit (Syft SBOM)",
+      "outputs": [
+        "data/raw/sboms/Shivala-08__cinevault.spdx.json",
+        "data/raw/sboms/Shivala-08__cinevault.cdx.json"
+      ],
+      "log": "data/raw/sboms/Shivala-08__cinevault.log"
+    },
+    {
+      "repo": "Shivala-08/cinevault",
+      "step": "osv",
+      "tool": "osv-scanner",
+      "tool_version": "2.7.1",
+      "command": "osv-scanner scan source -L /Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__cinevault.cdx.json --all-packages --format json --output-file /Users/pallav/Downloads/bear/bear-mini-research/data/raw/osv/Shivala-08__cinevault.osv.json",
+      "pinned_commit_sha": "276364f85cab63df35bc4a4f9efdd3629f8dafa0",
+      "scanned_commit_sha": "276364f85cab63df35bc4a4f9efdd3629f8dafa0",
+      "started_at": "2026-12-15T10:18:49+00:00",
+      "finished_at": "2026-12-15T10:18:53+00:00",
+      "exit_code": 1,
+      "status": "ok",
+      "notes": "exit code 1: osv-scanner found one or more vulnerabilities",
+      "data_source": "OSV.dev public vulnerability database; package PURLs from the CycloneDX SBOM",
+      "outputs": [
+        "data/raw/osv/Shivala-08__cinevault.osv.json"
+      ],
+      "log": "data/raw/osv/Shivala-08__cinevault.log"
+    },
+    {
+      "repo": "Shivala-08/context-shifter",
+      "step": "clone",
+      "tool": "git",
+      "tool_version": "git version 2.51.0",
+      "command": "git fetch --depth 1 origin cc78f2bfaeb84732cc9932fb176785d29651180b && git checkout FETCH_HEAD",
+      "pinned_commit_sha": "cc78f2bfaeb84732cc9932fb176785d29651180b",
+      "scanned_commit_sha": "cc78f2bfaeb84732cc9932fb176785d29651180b",
+      "started_at": "2026-12-15T10:18:53+00:00",
+      "finished_at": "2026-12-15T10:18:53+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "data_source": "https://github.com/Shivala-08/context-shifter.git (public GitHub repository)",
+      "outputs": [
+        ".cache/repos/Shivala-08__context-shifter"
+      ],
+      "log": "data/raw/deps/logs/Shivala-08__context-shifter.git.log"
+    },
+    {
+      "repo": "Shivala-08/context-shifter",
+      "step": "scorecard",
+      "tool": "scorecard",
+      "tool_version": "v5.7.0",
+      "command": "scorecard --repo github.com/Shivala-08/context-shifter --format json --show-details",
+      "pinned_commit_sha": "cc78f2bfaeb84732cc9932fb176785d29651180b",
+      "scanned_commit_sha": "cc78f2bfaeb84732cc9932fb176785d29651180b",
+      "started_at": "2026-12-15T10:18:53+00:00",
+      "finished_at": "2026-12-15T10:19:03+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "OpenSSF Scorecard (GitHub API); scans the remote default branch",
+      "outputs": [
+        "data/raw/scorecard/Shivala-08__context-shifter.json"
+      ],
+      "log": "data/raw/scorecard/Shivala-08__context-shifter.log"
+    },
+    {
+      "repo": "Shivala-08/context-shifter",
+      "step": "syft",
+      "tool": "syft",
+      "tool_version": "1.57.2",
+      "command": "syft scan dir:/Users/pallav/Downloads/bear/bear-mini-research/.cache/repos/Shivala-08__context-shifter -o spdx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__context-shifter.spdx.json -o cyclonedx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__context-shifter.cdx.json",
+      "pinned_commit_sha": "cc78f2bfaeb84732cc9932fb176785d29651180b",
+      "scanned_commit_sha": "cc78f2bfaeb84732cc9932fb176785d29651180b",
+      "started_at": "2026-12-15T10:19:03+00:00",
+      "finished_at": "2026-12-15T10:19:04+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "Local files at the pinned commit (Syft SBOM)",
+      "outputs": [
+        "data/raw/sboms/Shivala-08__context-shifter.spdx.json",
+        "data/raw/sboms/Shivala-08__context-shifter.cdx.json"
+      ],
+      "log": "data/raw/sboms/Shivala-08__context-shifter.log"
+    },
+    {
+      "repo": "Shivala-08/context-shifter",
+      "step": "osv",
+      "tool": "osv-scanner",
+      "tool_version": "2.7.1",
+      "command": "osv-scanner scan source -L /Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__context-shifter.cdx.json --all-packages --format json --output-file /Users/pallav/Downloads/bear/bear-mini-research/data/raw/osv/Shivala-08__context-shifter.osv.json",
+      "pinned_commit_sha": "cc78f2bfaeb84732cc9932fb176785d29651180b",
+      "scanned_commit_sha": "cc78f2bfaeb84732cc9932fb176785d29651180b",
+      "started_at": "2026-12-15T10:19:04+00:00",
+      "finished_at": "2026-12-15T10:19:05+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "OSV.dev public vulnerability database; package PURLs from the CycloneDX SBOM",
+      "outputs": [
+        "data/raw/osv/Shivala-08__context-shifter.osv.json"
+      ],
+      "log": "data/raw/osv/Shivala-08__context-shifter.log"
+    },
+    {
+      "repo": "Shivala-08/codebase-chunker",
+      "step": "clone",
+      "tool": "git",
+      "tool_version": "git version 2.51.0",
+      "command": "git fetch --depth 1 origin 768a7346369afacf681c0dd72e43e169f7b886c9 && git checkout FETCH_HEAD",
+      "pinned_commit_sha": "768a7346369afacf681c0dd72e43e169f7b886c9",
+      "scanned_commit_sha": "768a7346369afacf681c0dd72e43e169f7b886c9",
+      "started_at": "2026-12-15T10:19:05+00:00",
+      "finished_at": "2026-12-15T10:19:05+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "data_source": "https://github.com/Shivala-08/codebase-chunker.git (public GitHub repository)",
+      "outputs": [
+        ".cache/repos/Shivala-08__codebase-chunker"
+      ],
+      "log": "data/raw/deps/logs/Shivala-08__codebase-chunker.git.log"
+    },
+    {
+      "repo": "Shivala-08/codebase-chunker",
+      "step": "scorecard",
+      "tool": "scorecard",
+      "tool_version": "v5.7.0",
+      "command": "scorecard --repo github.com/Shivala-08/codebase-chunker --format json --show-details",
+      "pinned_commit_sha": "768a7346369afacf681c0dd72e43e169f7b886c9",
+      "scanned_commit_sha": "768a7346369afacf681c0dd72e43e169f7b886c9",
+      "started_at": "2026-12-15T10:19:05+00:00",
+      "finished_at": "2026-12-15T10:19:12+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "OpenSSF Scorecard (GitHub API); scans the remote default branch",
+      "outputs": [
+        "data/raw/scorecard/Shivala-08__codebase-chunker.json"
+      ],
+      "log": "data/raw/scorecard/Shivala-08__codebase-chunker.log"
+    },
+    {
+      "repo": "Shivala-08/codebase-chunker",
+      "step": "syft",
+      "tool": "syft",
+      "tool_version": "1.57.2",
+      "command": "syft scan dir:/Users/pallav/Downloads/bear/bear-mini-research/.cache/repos/Shivala-08__codebase-chunker -o spdx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__codebase-chunker.spdx.json -o cyclonedx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__codebase-chunker.cdx.json",
+      "pinned_commit_sha": "768a7346369afacf681c0dd72e43e169f7b886c9",
+      "scanned_commit_sha": "768a7346369afacf681c0dd72e43e169f7b886c9",
+      "started_at": "2026-12-15T10:19:12+00:00",
+      "finished_at": "2026-12-15T10:19:13+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "Local files at the pinned commit (Syft SBOM)",
+      "outputs": [
+        "data/raw/sboms/Shivala-08__codebase-chunker.spdx.json",
+        "data/raw/sboms/Shivala-08__codebase-chunker.cdx.json"
+      ],
+      "log": "data/raw/sboms/Shivala-08__codebase-chunker.log"
+    },
+    {
+      "repo": "Shivala-08/codebase-chunker",
+      "step": "osv",
+      "tool": "osv-scanner",
+      "tool_version": "2.7.1",
+      "command": "osv-scanner scan source -L /Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__codebase-chunker.cdx.json --all-packages --format json --output-file /Users/pallav/Downloads/bear/bear-mini-research/data/raw/osv/Shivala-08__codebase-chunker.osv.json",
+      "pinned_commit_sha": "768a7346369afacf681c0dd72e43e169f7b886c9",
+      "scanned_commit_sha": "768a7346369afacf681c0dd72e43e169f7b886c9",
+      "started_at": "2026-12-15T10:19:13+00:00",
+      "finished_at": "2026-12-15T10:19:14+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "OSV.dev public vulnerability database; package PURLs from the CycloneDX SBOM",
+      "outputs": [
+        "data/raw/osv/Shivala-08__codebase-chunker.osv.json"
+      ],
+      "log": "data/raw/osv/Shivala-08__codebase-chunker.log"
+    },
+    {
+      "repo": "Shivala-08/viswarupam-slm",
+      "step": "clone",
+      "tool": "git",
+      "tool_version": "git version 2.51.0",
+      "command": "git fetch --depth 1 origin 293706f8d3b83282dc54a3beed0f3e51f0403c0d && git checkout FETCH_HEAD",
+      "pinned_commit_sha": "293706f8d3b83282dc54a3beed0f3e51f0403c0d",
+      "scanned_commit_sha": "293706f8d3b83282dc54a3beed0f3e51f0403c0d",
+      "started_at": "2026-12-15T10:19:14+00:00",
+      "finished_at": "2026-12-15T10:19:14+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "data_source": "https://github.com/Shivala-08/viswarupam-slm.git (public GitHub repository)",
+      "outputs": [
+        ".cache/repos/Shivala-08__viswarupam-slm"
+      ],
+      "log": "data/raw/deps/logs/Shivala-08__viswarupam-slm.git.log"
+    },
+    {
+      "repo": "Shivala-08/viswarupam-slm",
+      "step": "scorecard",
+      "tool": "scorecard",
+      "tool_version": "v5.7.0",
+      "command": "scorecard --repo github.com/Shivala-08/viswarupam-slm --format json --show-details",
+      "pinned_commit_sha": "293706f8d3b83282dc54a3beed0f3e51f0403c0d",
+      "scanned_commit_sha": "293706f8d3b83282dc54a3beed0f3e51f0403c0d",
+      "started_at": "2026-12-15T10:19:14+00:00",
+      "finished_at": "2026-12-15T10:19:30+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "OpenSSF Scorecard (GitHub API); scans the remote default branch",
+      "outputs": [
+        "data/raw/scorecard/Shivala-08__viswarupam-slm.json"
+      ],
+      "log": "data/raw/scorecard/Shivala-08__viswarupam-slm.log"
+    },
+    {
+      "repo": "Shivala-08/viswarupam-slm",
+      "step": "syft",
+      "tool": "syft",
+      "tool_version": "1.57.2",
+      "command": "syft scan dir:/Users/pallav/Downloads/bear/bear-mini-research/.cache/repos/Shivala-08__viswarupam-slm -o spdx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__viswarupam-slm.spdx.json -o cyclonedx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__viswarupam-slm.cdx.json",
+      "pinned_commit_sha": "293706f8d3b83282dc54a3beed0f3e51f0403c0d",
+      "scanned_commit_sha": "293706f8d3b83282dc54a3beed0f3e51f0403c0d",
+      "started_at": "2026-12-15T10:19:30+00:00",
+      "finished_at": "2026-12-15T10:19:31+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "Local files at the pinned commit (Syft SBOM)",
+      "outputs": [
+        "data/raw/sboms/Shivala-08__viswarupam-slm.spdx.json",
+        "data/raw/sboms/Shivala-08__viswarupam-slm.cdx.json"
+      ],
+      "log": "data/raw/sboms/Shivala-08__viswarupam-slm.log"
+    },
+    {
+      "repo": "Shivala-08/viswarupam-slm",
+      "step": "osv",
+      "tool": "osv-scanner",
+      "tool_version": "2.7.1",
+      "command": "osv-scanner scan source -L /Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__viswarupam-slm.cdx.json --all-packages --format json --output-file /Users/pallav/Downloads/bear/bear-mini-research/data/raw/osv/Shivala-08__viswarupam-slm.osv.json",
+      "pinned_commit_sha": "293706f8d3b83282dc54a3beed0f3e51f0403c0d",
+      "scanned_commit_sha": "293706f8d3b83282dc54a3beed0f3e51f0403c0d",
+      "started_at": "2026-12-15T10:19:31+00:00",
+      "finished_at": "2026-12-15T10:19:32+00:00",
+      "exit_code": 1,
+      "status": "ok",
+      "notes": "exit code 1: osv-scanner found one or more vulnerabilities",
+      "data_source": "OSV.dev public vulnerability database; package PURLs from the CycloneDX SBOM",
+      "outputs": [
+        "data/raw/osv/Shivala-08__viswarupam-slm.osv.json"
+      ],
+      "log": "data/raw/osv/Shivala-08__viswarupam-slm.log"
+    },
+    {
+      "repo": "axios/axios",
+      "step": "clone",
+      "tool": "git",
+      "tool_version": "git version 2.51.0",
+      "command": "git fetch --depth 1 origin 26fd9fd43a0c8690341a4254abcd60649c27e9c2 && git checkout FETCH_HEAD",
+      "pinned_commit_sha": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+      "scanned_commit_sha": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+      "started_at": "2026-12-15T10:19:32+00:00",
+      "finished_at": "2026-12-15T10:19:32+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "data_source": "https://github.com/axios/axios.git (public GitHub repository)",
+      "outputs": [
+        ".cache/repos/axios__axios"
+      ],
+      "log": "data/raw/deps/logs/axios__axios.git.log"
+    },
+    {
+      "repo": "axios/axios",
+      "step": "scorecard",
+      "tool": "scorecard",
+      "tool_version": "v5.7.0",
+      "command": "scorecard --repo github.com/axios/axios --format json --show-details",
+      "pinned_commit_sha": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+      "scanned_commit_sha": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+      "started_at": "2026-12-15T10:19:32+00:00",
+      "finished_at": "2026-12-15T10:20:18+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "OpenSSF Scorecard (GitHub API); scans the remote default branch",
+      "outputs": [
+        "data/raw/scorecard/axios__axios.json"
+      ],
+      "log": "data/raw/scorecard/axios__axios.log"
+    },
+    {
+      "repo": "axios/axios",
+      "step": "syft",
+      "tool": "syft",
+      "tool_version": "1.57.2",
+      "command": "syft scan dir:/Users/pallav/Downloads/bear/bear-mini-research/.cache/repos/axios__axios -o spdx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/axios__axios.spdx.json -o cyclonedx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/axios__axios.cdx.json",
+      "pinned_commit_sha": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+      "scanned_commit_sha": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+      "started_at": "2026-12-15T10:20:18+00:00",
+      "finished_at": "2026-12-15T10:20:19+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "Local files at the pinned commit (Syft SBOM)",
+      "outputs": [
+        "data/raw/sboms/axios__axios.spdx.json",
+        "data/raw/sboms/axios__axios.cdx.json"
+      ],
+      "log": "data/raw/sboms/axios__axios.log"
+    },
+    {
+      "repo": "axios/axios",
+      "step": "osv",
+      "tool": "osv-scanner",
+      "tool_version": "2.7.1",
+      "command": "osv-scanner scan source -L /Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/axios__axios.cdx.json --all-packages --format json --output-file /Users/pallav/Downloads/bear/bear-mini-research/data/raw/osv/axios__axios.osv.json",
+      "pinned_commit_sha": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+      "scanned_commit_sha": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+      "started_at": "2026-12-15T10:20:19+00:00",
+      "finished_at": "2026-12-15T10:20:21+00:00",
+      "exit_code": 1,
+      "status": "ok",
+      "notes": "exit code 1: osv-scanner found one or more vulnerabilities",
+      "data_source": "OSV.dev public vulnerability database; package PURLs from the CycloneDX SBOM",
+      "outputs": [
+        "data/raw/osv/axios__axios.osv.json"
+      ],
+      "log": "data/raw/osv/axios__axios.log"
+    },
+    {
+      "repo": "pallets/flask",
+      "step": "clone",
+      "tool": "git",
+      "tool_version": "git version 2.51.0",
+      "command": "git fetch --depth 1 origin 49943b5a94413a530761350f04e896f76e8d620e && git checkout FETCH_HEAD",
+      "pinned_commit_sha": "49943b5a94413a530761350f04e896f76e8d620e",
+      "scanned_commit_sha": "49943b5a94413a530761350f04e896f76e8d620e",
+      "started_at": "2026-12-15T10:20:21+00:00",
+      "finished_at": "2026-12-15T10:20:21+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "data_source": "https://github.com/pallets/flask.git (public GitHub repository)",
+      "outputs": [
+        ".cache/repos/pallets__flask"
+      ],
+      "log": "data/raw/deps/logs/pallets__flask.git.log"
+    },
+    {
+      "repo": "pallets/flask",
+      "step": "scorecard",
+      "tool": "scorecard",
+      "tool_version": "v5.7.0",
+      "command": "scorecard --repo github.com/pallets/flask --format json --show-details",
+      "pinned_commit_sha": "49943b5a94413a530761350f04e896f76e8d620e",
+      "scanned_commit_sha": "49943b5a94413a530761350f04e896f76e8d620e",
+      "started_at": "2026-12-15T10:20:21+00:00",
+      "finished_at": "2026-12-15T10:21:00+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "OpenSSF Scorecard (GitHub API); scans the remote default branch",
+      "outputs": [
+        "data/raw/scorecard/pallets__flask.json"
+      ],
+      "log": "data/raw/scorecard/pallets__flask.log"
+    },
+    {
+      "repo": "pallets/flask",
+      "step": "syft",
+      "tool": "syft",
+      "tool_version": "1.57.2",
+      "command": "syft scan dir:/Users/pallav/Downloads/bear/bear-mini-research/.cache/repos/pallets__flask -o spdx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/pallets__flask.spdx.json -o cyclonedx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/pallets__flask.cdx.json",
+      "pinned_commit_sha": "49943b5a94413a530761350f04e896f76e8d620e",
+      "scanned_commit_sha": "49943b5a94413a530761350f04e896f76e8d620e",
+      "started_at": "2026-12-15T10:21:00+00:00",
+      "finished_at": "2026-12-15T10:21:01+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "Local files at the pinned commit (Syft SBOM)",
+      "outputs": [
+        "data/raw/sboms/pallets__flask.spdx.json",
+        "data/raw/sboms/pallets__flask.cdx.json"
+      ],
+      "log": "data/raw/sboms/pallets__flask.log"
+    },
+    {
+      "repo": "pallets/flask",
+      "step": "osv",
+      "tool": "osv-scanner",
+      "tool_version": "2.7.1",
+      "command": "osv-scanner scan source -L /Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/pallets__flask.cdx.json --all-packages --format json --output-file /Users/pallav/Downloads/bear/bear-mini-research/data/raw/osv/pallets__flask.osv.json",
+      "pinned_commit_sha": "49943b5a94413a530761350f04e896f76e8d620e",
+      "scanned_commit_sha": "49943b5a94413a530761350f04e896f76e8d620e",
+      "started_at": "2026-12-15T10:21:01+00:00",
+      "finished_at": "2026-12-15T10:21:07+00:00",
+      "exit_code": 1,
+      "status": "ok",
+      "notes": "exit code 1: osv-scanner found one or more vulnerabilities",
+      "data_source": "OSV.dev public vulnerability database; package PURLs from the CycloneDX SBOM",
+      "outputs": [
+        "data/raw/osv/pallets__flask.osv.json"
+      ],
+      "log": "data/raw/osv/pallets__flask.log"
+    },
+    {
+      "repo": "vuejs/core",
+      "step": "clone",
+      "tool": "git",
+      "tool_version": "git version 2.51.0",
+      "command": "git fetch --depth 1 origin c38f697f17840716c2ce6cdaba26ed7853b1c1e3 && git checkout FETCH_HEAD",
+      "pinned_commit_sha": "c38f697f17840716c2ce6cdaba26ed7853b1c1e3",
+      "scanned_commit_sha": "c38f697f17840716c2ce6cdaba26ed7853b1c1e3",
+      "started_at": "2026-12-15T10:21:07+00:00",
+      "finished_at": "2026-12-15T10:21:09+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "data_source": "https://github.com/vuejs/core.git (public GitHub repository)",
+      "outputs": [
+        ".cache/repos/vuejs__core"
+      ],
+      "log": "data/raw/deps/logs/vuejs__core.git.log"
+    },
+    {
+      "repo": "vuejs/core",
+      "step": "scorecard",
+      "tool": "scorecard",
+      "tool_version": "v5.7.0",
+      "command": "scorecard --repo github.com/vuejs/core --format json --show-details",
+      "pinned_commit_sha": "c38f697f17840716c2ce6cdaba26ed7853b1c1e3",
+      "scanned_commit_sha": "c38f697f17840716c2ce6cdaba26ed7853b1c1e3",
+      "started_at": "2026-12-15T10:21:09+00:00",
+      "finished_at": "2026-12-15T10:21:57+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "OpenSSF Scorecard (GitHub API); scans the remote default branch",
+      "outputs": [
+        "data/raw/scorecard/vuejs__core.json"
+      ],
+      "log": "data/raw/scorecard/vuejs__core.log"
+    },
+    {
+      "repo": "vuejs/core",
+      "step": "syft",
+      "tool": "syft",
+      "tool_version": "1.57.2",
+      "command": "syft scan dir:/Users/pallav/Downloads/bear/bear-mini-research/.cache/repos/vuejs__core -o spdx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/vuejs__core.spdx.json -o cyclonedx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/vuejs__core.cdx.json",
+      "pinned_commit_sha": "c38f697f17840716c2ce6cdaba26ed7853b1c1e3",
+      "scanned_commit_sha": "c38f697f17840716c2ce6cdaba26ed7853b1c1e3",
+      "started_at": "2026-12-15T10:21:57+00:00",
+      "finished_at": "2026-12-15T10:21:58+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "Local files at the pinned commit (Syft SBOM)",
+      "outputs": [
+        "data/raw/sboms/vuejs__core.spdx.json",
+        "data/raw/sboms/vuejs__core.cdx.json"
+      ],
+      "log": "data/raw/sboms/vuejs__core.log"
+    },
+    {
+      "repo": "vuejs/core",
+      "step": "osv",
+      "tool": "osv-scanner",
+      "tool_version": "2.7.1",
+      "command": "osv-scanner scan source -L /Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/vuejs__core.cdx.json --all-packages --format json --output-file /Users/pallav/Downloads/bear/bear-mini-research/data/raw/osv/vuejs__core.osv.json",
+      "pinned_commit_sha": "c38f697f17840716c2ce6cdaba26ed7853b1c1e3",
+      "scanned_commit_sha": "c38f697f17840716c2ce6cdaba26ed7853b1c1e3",
+      "started_at": "2026-12-15T10:21:58+00:00",
+      "finished_at": "2026-12-15T10:22:00+00:00",
+      "exit_code": 1,
+      "status": "ok",
+      "notes": "exit code 1: osv-scanner found one or more vulnerabilities",
+      "data_source": "OSV.dev public vulnerability database; package PURLs from the CycloneDX SBOM",
+      "outputs": [
+        "data/raw/osv/vuejs__core.osv.json"
+      ],
+      "log": "data/raw/osv/vuejs__core.log"
+    },
+    {
+      "repo": "sveltejs/svelte",
+      "step": "clone",
+      "tool": "git",
+      "tool_version": "git version 2.51.0",
+      "command": "git fetch --depth 1 origin 9aa1a82c3c3264611b8fa366ebd593a0d113cb93 && git checkout FETCH_HEAD",
+      "pinned_commit_sha": "9aa1a82c3c3264611b8fa366ebd593a0d113cb93",
+      "scanned_commit_sha": "9aa1a82c3c3264611b8fa366ebd593a0d113cb93",
+      "started_at": "2026-12-15T10:22:00+00:00",
+      "finished_at": "2026-12-15T10:22:04+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "data_source": "https://github.com/sveltejs/svelte.git (public GitHub repository)",
+      "outputs": [
+        ".cache/repos/sveltejs__svelte"
+      ],
+      "log": "data/raw/deps/logs/sveltejs__svelte.git.log"
+    },
+    {
+      "repo": "sveltejs/svelte",
+      "step": "scorecard",
+      "tool": "scorecard",
+      "tool_version": "v5.7.0",
+      "command": "scorecard --repo github.com/sveltejs/svelte --format json --show-details",
+      "pinned_commit_sha": "9aa1a82c3c3264611b8fa366ebd593a0d113cb93",
+      "scanned_commit_sha": "9aa1a82c3c3264611b8fa366ebd593a0d113cb93",
+      "started_at": "2026-12-15T10:22:04+00:00",
+      "finished_at": "2026-12-15T10:22:54+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "OpenSSF Scorecard (GitHub API); scans the remote default branch",
+      "outputs": [
+        "data/raw/scorecard/sveltejs__svelte.json"
+      ],
+      "log": "data/raw/scorecard/sveltejs__svelte.log"
+    },
+    {
+      "repo": "sveltejs/svelte",
+      "step": "syft",
+      "tool": "syft",
+      "tool_version": "1.57.2",
+      "command": "syft scan dir:/Users/pallav/Downloads/bear/bear-mini-research/.cache/repos/sveltejs__svelte -o spdx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/sveltejs__svelte.spdx.json -o cyclonedx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/sveltejs__svelte.cdx.json",
+      "pinned_commit_sha": "9aa1a82c3c3264611b8fa366ebd593a0d113cb93",
+      "scanned_commit_sha": "9aa1a82c3c3264611b8fa366ebd593a0d113cb93",
+      "started_at": "2026-12-15T10:22:54+00:00",
+      "finished_at": "2026-12-15T10:22:57+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "Local files at the pinned commit (Syft SBOM)",
+      "outputs": [
+        "data/raw/sboms/sveltejs__svelte.spdx.json",
+        "data/raw/sboms/sveltejs__svelte.cdx.json"
+      ],
+      "log": "data/raw/sboms/sveltejs__svelte.log"
+    },
+    {
+      "repo": "sveltejs/svelte",
+      "step": "osv",
+      "tool": "osv-scanner",
+      "tool_version": "2.7.1",
+      "command": "osv-scanner scan source -L /Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/sveltejs__svelte.cdx.json --all-packages --format json --output-file /Users/pallav/Downloads/bear/bear-mini-research/data/raw/osv/sveltejs__svelte.osv.json",
+      "pinned_commit_sha": "9aa1a82c3c3264611b8fa366ebd593a0d113cb93",
+      "scanned_commit_sha": "9aa1a82c3c3264611b8fa366ebd593a0d113cb93",
+      "started_at": "2026-12-15T10:22:57+00:00",
+      "finished_at": "2026-12-15T10:23:01+00:00",
+      "exit_code": 1,
+      "status": "ok",
+      "notes": "exit code 1: osv-scanner found one or more vulnerabilities",
+      "data_source": "OSV.dev public vulnerability database; package PURLs from the CycloneDX SBOM",
+      "outputs": [
+        "data/raw/osv/sveltejs__svelte.osv.json"
+      ],
+      "log": "data/raw/osv/sveltejs__svelte.log"
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "step": "clone",
+      "tool": "git",
+      "tool_version": "git version 2.51.0",
+      "command": "git fetch --depth 1 origin 96e1f9f35bb940b5ad94d107c924403e29ff1553 && git checkout FETCH_HEAD",
+      "pinned_commit_sha": "96e1f9f35bb940b5ad94d107c924403e29ff1553",
+      "scanned_commit_sha": "96e1f9f35bb940b5ad94d107c924403e29ff1553",
+      "started_at": "2026-12-15T10:23:01+00:00",
+      "finished_at": "2026-12-15T10:23:17+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "data_source": "https://github.com/fastapi/fastapi.git (public GitHub repository)",
+      "outputs": [
+        ".cache/repos/fastapi__fastapi"
+      ],
+      "log": "data/raw/deps/logs/fastapi__fastapi.git.log"
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "step": "scorecard",
+      "tool": "scorecard",
+      "tool_version": "v5.7.0",
+      "command": "scorecard --repo github.com/fastapi/fastapi --format json --show-details",
+      "pinned_commit_sha": "96e1f9f35bb940b5ad94d107c924403e29ff1553",
+      "scanned_commit_sha": "96e1f9f35bb940b5ad94d107c924403e29ff1553",
+      "started_at": "2026-12-15T10:23:17+00:00",
+      "finished_at": "2026-12-15T10:24:29+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "OpenSSF Scorecard (GitHub API); scans the remote default branch",
+      "outputs": [
+        "data/raw/scorecard/fastapi__fastapi.json"
+      ],
+      "log": "data/raw/scorecard/fastapi__fastapi.log"
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "step": "syft",
+      "tool": "syft",
+      "tool_version": "1.57.2",
+      "command": "syft scan dir:/Users/pallav/Downloads/bear/bear-mini-research/.cache/repos/fastapi__fastapi -o spdx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/fastapi__fastapi.spdx.json -o cyclonedx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/fastapi__fastapi.cdx.json",
+      "pinned_commit_sha": "96e1f9f35bb940b5ad94d107c924403e29ff1553",
+      "scanned_commit_sha": "96e1f9f35bb940b5ad94d107c924403e29ff1553",
+      "started_at": "2026-12-15T10:24:29+00:00",
+      "finished_at": "2026-12-15T10:24:30+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "Local files at the pinned commit (Syft SBOM)",
+      "outputs": [
+        "data/raw/sboms/fastapi__fastapi.spdx.json",
+        "data/raw/sboms/fastapi__fastapi.cdx.json"
+      ],
+      "log": "data/raw/sboms/fastapi__fastapi.log"
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "step": "osv",
+      "tool": "osv-scanner",
+      "tool_version": "2.7.1",
+      "command": "osv-scanner scan source -L /Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/fastapi__fastapi.cdx.json --all-packages --format json --output-file /Users/pallav/Downloads/bear/bear-mini-research/data/raw/osv/fastapi__fastapi.osv.json",
+      "pinned_commit_sha": "96e1f9f35bb940b5ad94d107c924403e29ff1553",
+      "scanned_commit_sha": "96e1f9f35bb940b5ad94d107c924403e29ff1553",
+      "started_at": "2026-12-15T10:24:30+00:00",
+      "finished_at": "2026-12-15T10:24:31+00:00",
+      "exit_code": 1,
+      "status": "ok",
+      "notes": "exit code 1: osv-scanner found one or more vulnerabilities",
+      "data_source": "OSV.dev public vulnerability database; package PURLs from the CycloneDX SBOM",
+      "outputs": [
+        "data/raw/osv/fastapi__fastapi.osv.json"
+      ],
+      "log": "data/raw/osv/fastapi__fastapi.log"
+    },
+    {
+      "repo": "pydantic/pydantic",
+      "step": "clone",
+      "tool": "git",
+      "tool_version": "git version 2.51.0",
+      "command": "git fetch --depth 1 origin 42b926def1c5980216035d0144c5f365fbd8791b && git checkout FETCH_HEAD",
+      "pinned_commit_sha": "42b926def1c5980216035d0144c5f365fbd8791b",
+      "scanned_commit_sha": "42b926def1c5980216035d0144c5f365fbd8791b",
+      "started_at": "2026-12-15T10:24:31+00:00",
+      "finished_at": "2026-12-15T10:24:35+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "data_source": "https://github.com/pydantic/pydantic.git (public GitHub repository)",
+      "outputs": [
+        ".cache/repos/pydantic__pydantic"
+      ],
+      "log": "data/raw/deps/logs/pydantic__pydantic.git.log"
+    },
+    {
+      "repo": "pydantic/pydantic",
+      "step": "scorecard",
+      "tool": "scorecard",
+      "tool_version": "v5.7.0",
+      "command": "scorecard --repo github.com/pydantic/pydantic --format json --show-details",
+      "pinned_commit_sha": "42b926def1c5980216035d0144c5f365fbd8791b",
+      "scanned_commit_sha": "42b926def1c5980216035d0144c5f365fbd8791b",
+      "started_at": "2026-12-15T10:24:35+00:00",
+      "finished_at": "2026-12-15T10:25:34+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "OpenSSF Scorecard (GitHub API); scans the remote default branch",
+      "outputs": [
+        "data/raw/scorecard/pydantic__pydantic.json"
+      ],
+      "log": "data/raw/scorecard/pydantic__pydantic.log"
+    },
+    {
+      "repo": "pydantic/pydantic",
+      "step": "syft",
+      "tool": "syft",
+      "tool_version": "1.57.2",
+      "command": "syft scan dir:/Users/pallav/Downloads/bear/bear-mini-research/.cache/repos/pydantic__pydantic -o spdx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/pydantic__pydantic.spdx.json -o cyclonedx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/pydantic__pydantic.cdx.json",
+      "pinned_commit_sha": "42b926def1c5980216035d0144c5f365fbd8791b",
+      "scanned_commit_sha": "42b926def1c5980216035d0144c5f365fbd8791b",
+      "started_at": "2026-12-15T10:25:34+00:00",
+      "finished_at": "2026-12-15T10:25:35+00:00",
+      "exit_code": 0,
+      "status": "ok",
+      "notes": "",
+      "data_source": "Local files at the pinned commit (Syft SBOM)",
+      "outputs": [
+        "data/raw/sboms/pydantic__pydantic.spdx.json",
+        "data/raw/sboms/pydantic__pydantic.cdx.json"
+      ],
+      "log": "data/raw/sboms/pydantic__pydantic.log"
+    },
+    {
+      "repo": "pydantic/pydantic",
+      "step": "osv",
+      "tool": "osv-scanner",
+      "tool_version": "2.7.1",
+      "command": "osv-scanner scan source -L /Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/pydantic__pydantic.cdx.json --all-packages --format json --output-file /Users/pallav/Downloads/bear/bear-mini-research/data/raw/osv/pydantic__pydantic.osv.json",
+      "pinned_commit_sha": "42b926def1c5980216035d0144c5f365fbd8791b",
+      "scanned_commit_sha": "42b926def1c5980216035d0144c5f365fbd8791b",
+      "started_at": "2026-12-15T10:25:35+00:00",
+      "finished_at": "2026-12-15T10:25:42+00:00",
+      "exit_code": 1,
+      "status": "ok",
+      "notes": "exit code 1: osv-scanner found one or more vulnerabilities",
+      "data_source": "OSV.dev public vulnerability database; package PURLs from the CycloneDX SBOM",
+      "outputs": [
+        "data/raw/osv/pydantic__pydantic.osv.json"
+      ],
+      "log": "data/raw/osv/pydantic__pydantic.log"
+    }
+  ]
+}

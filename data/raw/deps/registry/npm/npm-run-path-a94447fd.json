@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:00+00:00",
+  "url": "https://registry.npmjs.org/npm-run-path/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "npm-run-path",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/npm-run-path.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/npm-run-path#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:08:01+00:00",
+  "url": "https://pypi.org/pypi/websockets/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "websockets",
+      "project_urls": {
+        "Changelog": "https://websockets.readthedocs.io/en/stable/project/changelog.html",
+        "Documentation": "https://websockets.readthedocs.io/",
+        "Funding": "https://tidelift.com/subscription/pkg/pypi-websockets?utm_source=pypi-websockets&utm_medium=referral&utm_campaign=readme",
+        "Homepage": "https://github.com/python-websockets/websockets",
+        "Tracker": "https://github.com/python-websockets/websockets/issues"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

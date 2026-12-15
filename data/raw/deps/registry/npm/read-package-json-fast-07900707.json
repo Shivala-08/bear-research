@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:58+00:00",
+  "url": "https://registry.npmjs.org/read-package-json-fast/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "read-package-json-fast",
+    "repository": {
+      "url": "git+https://github.com/npm/read-package-json-fast.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/npm/read-package-json-fast#readme"
+  },
+  "note": "network"
+}

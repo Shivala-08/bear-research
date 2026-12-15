@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:28+00:00",
+  "url": "https://pypi.org/pypi/mdx-include/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "mdx-include",
+      "project_urls": {
+        "Homepage": "https://github.com/neurobin/mdx_include"
+      },
+      "home_page": "https://github.com/neurobin/mdx_include"
+    }
+  },
+  "note": "network"
+}

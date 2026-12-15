@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:25+00:00",
+  "url": "https://registry.npmjs.org/bundle-name/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "bundle-name",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/bundle-name.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/bundle-name#readme"
+  },
+  "note": "network"
+}

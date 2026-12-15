@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:27+00:00",
+  "url": "https://pypi.org/pypi/markdown-include-variants/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "markdown-include-variants",
+      "project_urls": {
+        "Changelog": "https://github.com/tiangolo/markdown-include-variants/release-notes.md",
+        "Homepage": "https://github.com/tiangolo/markdown-include-variants",
+        "Issues": "https://github.com/tiangolo/markdown-include-variants/issues",
+        "Repository": "https://github.com/tiangolo/markdown-include-variants"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

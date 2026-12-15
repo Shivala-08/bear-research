@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:20+00:00",
+  "url": "https://registry.npmjs.org/%40standard-schema%2Fspec/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@standard-schema/spec",
+    "repository": {
+      "url": "git+https://github.com/standard-schema/standard-schema.git",
+      "type": "git"
+    },
+    "homepage": "https://standardschema.dev"
+  },
+  "note": "network"
+}

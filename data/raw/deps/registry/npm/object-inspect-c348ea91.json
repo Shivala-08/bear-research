@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:00+00:00",
+  "url": "https://registry.npmjs.org/object-inspect/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "object-inspect",
+    "repository": {
+      "url": "git+ssh://git@github.com/inspect-js/object-inspect.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/inspect-js/object-inspect"
+  },
+  "note": "network"
+}

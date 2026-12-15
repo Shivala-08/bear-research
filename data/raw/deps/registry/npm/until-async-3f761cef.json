@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:19+00:00",
+  "url": "https://registry.npmjs.org/until-async/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "until-async",
+    "repository": {
+      "url": "git+https://github.com/kettanaito/until-async.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/kettanaito/until-async"
+  },
+  "note": "network"
+}

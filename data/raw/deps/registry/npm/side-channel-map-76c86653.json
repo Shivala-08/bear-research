@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:11+00:00",
+  "url": "https://registry.npmjs.org/side-channel-map/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "side-channel-map",
+    "repository": {
+      "url": "git+https://github.com/ljharb/side-channel-map.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/ljharb/side-channel-map#readme"
+  },
+  "note": "network"
+}

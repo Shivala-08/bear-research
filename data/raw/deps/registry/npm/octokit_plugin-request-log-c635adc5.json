@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:06+00:00",
+  "url": "https://registry.npmjs.org/%40octokit%2Fplugin-request-log/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@octokit/plugin-request-log",
+    "repository": {
+      "url": "git+https://github.com/octokit/plugin-request-log.js.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/octokit/plugin-request-log.js#readme"
+  },
+  "note": "network"
+}

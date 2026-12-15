@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:07:43+00:00",
+  "url": "https://pypi.org/pypi/rich/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "rich",
+      "project_urls": {
+        "Documentation": "https://rich.readthedocs.io/en/latest/",
+        "Homepage": "https://github.com/Textualize/rich"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

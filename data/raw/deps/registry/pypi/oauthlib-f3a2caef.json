@@ -1,0 +1,21 @@
+{
+  "fetched_at": "2026-12-15T10:27:32+00:00",
+  "url": "https://pypi.org/pypi/oauthlib/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "oauthlib",
+      "project_urls": {
+        "Changelog": "https://github.com/oauthlib/oauthlib/blob/master/CHANGELOG.rst",
+        "Documentation": "https://oauthlib.readthedocs.io/",
+        "Gitter": "https://gitter.im/oauthlib/Lobby",
+        "Homepage": "https://github.com/oauthlib/oauthlib",
+        "Issues": "https://github.com/oauthlib/oauthlib/issues",
+        "Source": "https://github.com/oauthlib/oauthlib",
+        "Sponsor": "https://github.com/sponsors/JonathanHuot"
+      },
+      "home_page": "https://github.com/oauthlib/oauthlib"
+    }
+  },
+  "note": "network"
+}

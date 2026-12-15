@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:12+00:00",
+  "url": "https://registry.npmjs.org/statuses/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "statuses",
+    "repository": {
+      "url": "git+https://github.com/jshttp/statuses.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jshttp/statuses#readme"
+  },
+  "note": "network"
+}

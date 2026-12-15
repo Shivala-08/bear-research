@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:28+00:00",
+  "url": "https://registry.npmjs.org/%40vitest%2Fpretty-format/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@vitest/pretty-format",
+    "repository": {
+      "url": "git+https://github.com/vitest-dev/vitest.git",
+      "type": "git",
+      "directory": "packages/pretty-format"
+    },
+    "homepage": "https://github.com/vitest-dev/vitest/tree/main/packages/pretty-format"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:22+00:00",
+  "url": "https://registry.npmjs.org/%40swc%2Fcounter/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@swc/counter",
+    "repository": {
+      "url": "git+https://github.com/swc-project/pkgs.git",
+      "type": "git"
+    },
+    "homepage": "https://swc.rs"
+  },
+  "note": "network"
+}

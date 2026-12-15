@@ -1,0 +1,1952 @@
+{
+  "results": [
+    {
+      "source": {
+        "path": "/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__viswarupam-slm.cdx.json",
+        "type": "sbom"
+      },
+      "packages": [
+        {
+          "package": {
+            "name": "@babel/code-frame",
+            "version": "7.29.7",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/code-frame@7.29.7"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/compat-data",
+            "version": "7.29.7",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/compat-data@7.29.7"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/core",
+            "version": "7.29.13",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/core@7.29.13"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/generator",
+            "version": "7.29.15",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/generator@7.29.15"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/helper-compilation-targets",
+            "version": "7.29.13",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/helper-compilation-targets@7.29.13"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/helper-globals",
+            "version": "7.29.7",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/helper-globals@7.29.7"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/helper-module-imports",
+            "version": "7.29.7",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/helper-module-imports@7.29.7"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/helper-module-transforms",
+            "version": "7.29.14",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/helper-module-transforms@7.29.14"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/helper-plugin-utils",
+            "version": "7.29.7",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/helper-plugin-utils@7.29.7"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/helper-string-parser",
+            "version": "7.29.15",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/helper-string-parser@7.29.15"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/helper-validator-identifier",
+            "version": "7.29.7",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/helper-validator-identifier@7.29.7"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/helper-validator-option",
+            "version": "7.29.7",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/helper-validator-option@7.29.7"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/helpers",
+            "version": "7.29.15",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/helpers@7.29.15"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/parser",
+            "version": "7.29.15",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/parser@7.29.15"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/plugin-transform-react-jsx-self",
+            "version": "7.29.7",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/plugin-transform-react-jsx-self@7.29.7"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/plugin-transform-react-jsx-source",
+            "version": "7.29.7",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/plugin-transform-react-jsx-source@7.29.7"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/template",
+            "version": "7.29.7",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/template@7.29.7"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/traverse",
+            "version": "7.29.15",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/traverse@7.29.15"
+          }
+        },
+        {
+          "package": {
+            "name": "@babel/types",
+            "version": "7.29.15",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40babel/types@7.29.15"
+          }
+        },
+        {
+          "package": {
+            "name": "@dimforge/rapier3d-compat",
+            "version": "0.12.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40dimforge/rapier3d-compat@0.12.0"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/aix-ppc64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/aix-ppc64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/android-arm",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/android-arm@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/android-arm64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/android-arm64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/android-x64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/android-x64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/darwin-arm64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/darwin-arm64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/darwin-x64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/darwin-x64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/freebsd-arm64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/freebsd-arm64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/freebsd-x64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/freebsd-x64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/linux-arm",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/linux-arm@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/linux-arm64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/linux-arm64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/linux-ia32",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/linux-ia32@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/linux-loong64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/linux-loong64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/linux-mips64el",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/linux-mips64el@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/linux-ppc64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/linux-ppc64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/linux-riscv64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/linux-riscv64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/linux-s390x",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/linux-s390x@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/linux-x64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/linux-x64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/netbsd-arm64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/netbsd-arm64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/netbsd-x64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/netbsd-x64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/openbsd-arm64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/openbsd-arm64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/openbsd-x64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/openbsd-x64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/openharmony-arm64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/openharmony-arm64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/sunos-x64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/sunos-x64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/win32-arm64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/win32-arm64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/win32-ia32",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/win32-ia32@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@esbuild/win32-x64",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40esbuild/win32-x64@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "@jridgewell/gen-mapping",
+            "version": "0.3.13",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40jridgewell/gen-mapping@0.3.13"
+          }
+        },
+        {
+          "package": {
+            "name": "@jridgewell/remapping",
+            "version": "2.3.5",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40jridgewell/remapping@2.3.5"
+          }
+        },
+        {
+          "package": {
+            "name": "@jridgewell/resolve-uri",
+            "version": "3.1.3",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40jridgewell/resolve-uri@3.1.3"
+          }
+        },
+        {
+          "package": {
+            "name": "@jridgewell/sourcemap-codec",
+            "version": "1.6.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40jridgewell/sourcemap-codec@1.6.0"
+          }
+        },
+        {
+          "package": {
+            "name": "@jridgewell/trace-mapping",
+            "version": "0.3.31",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40jridgewell/trace-mapping@0.3.31"
+          }
+        },
+        {
+          "package": {
+            "name": "@resvg/resvg-wasm",
+            "version": "2.6.2",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40resvg/resvg-wasm@2.6.2"
+          }
+        },
+        {
+          "package": {
+            "name": "@rolldown/pluginutils",
+            "version": "1.0.0-beta.27",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rolldown/pluginutils@1.0.0-beta.27"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-android-arm-eabi",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-android-arm-eabi@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-android-arm64",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-android-arm64@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-android-x64",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-android-x64@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-darwin-arm64",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-darwin-arm64@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-darwin-x64",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-darwin-x64@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-freebsd-arm64",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-freebsd-arm64@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-freebsd-x64",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-freebsd-x64@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-linux-arm-gnueabihf",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-linux-arm-gnueabihf@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-linux-arm-musleabihf",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-linux-arm-musleabihf@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-linux-arm64-gnu",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-linux-arm64-gnu@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-linux-arm64-musl",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-linux-arm64-musl@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-linux-loong64-gnu",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-linux-loong64-gnu@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-linux-loong64-musl",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-linux-loong64-musl@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-linux-ppc64-gnu",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-linux-ppc64-gnu@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-linux-ppc64-musl",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-linux-ppc64-musl@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-linux-riscv64-gnu",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-linux-riscv64-gnu@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-linux-riscv64-musl",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-linux-riscv64-musl@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-linux-s390x-gnu",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-linux-s390x-gnu@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-linux-x64-gnu",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-linux-x64-musl",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-linux-x64-musl@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-openbsd-x64",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-openbsd-x64@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-openharmony-arm64",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-openharmony-arm64@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-win32-arm64-msvc",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-win32-arm64-msvc@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-win32-ia32-msvc",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-win32-x64-gnu",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-win32-x64-gnu@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@rollup/rollup-win32-x64-msvc",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@tweenjs/tween.js",
+            "version": "23.1.3",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40tweenjs/tween.js@23.1.3"
+          }
+        },
+        {
+          "package": {
+            "name": "@types/babel__core",
+            "version": "7.20.5",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40types/babel__core@7.20.5"
+          }
+        },
+        {
+          "package": {
+            "name": "@types/babel__generator",
+            "version": "7.27.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40types/babel__generator@7.27.0"
+          }
+        },
+        {
+          "package": {
+            "name": "@types/babel__template",
+            "version": "7.4.4",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40types/babel__template@7.4.4"
+          }
+        },
+        {
+          "package": {
+            "name": "@types/babel__traverse",
+            "version": "7.28.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40types/babel__traverse@7.28.0"
+          }
+        },
+        {
+          "package": {
+            "name": "@types/estree",
+            "version": "1.0.10",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40types/estree@1.0.10"
+          }
+        },
+        {
+          "package": {
+            "name": "@types/react",
+            "version": "19.3.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40types/react@19.3.0"
+          }
+        },
+        {
+          "package": {
+            "name": "@types/react-dom",
+            "version": "19.3.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40types/react-dom@19.3.0"
+          }
+        },
+        {
+          "package": {
+            "name": "@types/stats.js",
+            "version": "0.17.4",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40types/stats.js@0.17.4"
+          }
+        },
+        {
+          "package": {
+            "name": "@types/three",
+            "version": "0.187.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40types/three@0.187.0"
+          }
+        },
+        {
+          "package": {
+            "name": "@types/webxr",
+            "version": "0.5.24",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40types/webxr@0.5.24"
+          }
+        },
+        {
+          "package": {
+            "name": "@vercel/analytics",
+            "version": "2.0.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40vercel/analytics@2.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "@vitejs/plugin-react",
+            "version": "4.7.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40vitejs/plugin-react@4.7.0"
+          }
+        },
+        {
+          "package": {
+            "name": "annotated-doc",
+            "version": "0.0.7",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/annotated-doc@0.0.7"
+          }
+        },
+        {
+          "package": {
+            "name": "annotated-types",
+            "version": "0.8.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/annotated-types@0.8.0"
+          }
+        },
+        {
+          "package": {
+            "name": "backports-functools-lru-cache",
+            "version": "2.0.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/backports-functools-lru-cache@2.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "baseline-browser-mapping",
+            "version": "2.11.39",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/baseline-browser-mapping@2.11.39"
+          }
+        },
+        {
+          "package": {
+            "name": "browserslist",
+            "version": "4.29.6",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/browserslist@4.29.6"
+          }
+        },
+        {
+          "package": {
+            "name": "caniuse-lite",
+            "version": "1.0.30001827",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/caniuse-lite@1.0.30001827"
+          }
+        },
+        {
+          "package": {
+            "name": "colorama",
+            "version": "0.4.6",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/colorama@0.4.6"
+          }
+        },
+        {
+          "package": {
+            "name": "convert-source-map",
+            "version": "2.0.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/convert-source-map@2.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "csstype",
+            "version": "3.2.4",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/csstype@3.2.4"
+          }
+        },
+        {
+          "package": {
+            "name": "debug",
+            "version": "4.4.3",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/debug@4.4.3"
+          }
+        },
+        {
+          "package": {
+            "name": "duckdb",
+            "version": "2.0.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/duckdb@2.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "electron-to-chromium",
+            "version": "1.5.492",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/electron-to-chromium@1.5.492"
+          }
+        },
+        {
+          "package": {
+            "name": "esbuild",
+            "version": "0.25.12",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/esbuild@0.25.12"
+          }
+        },
+        {
+          "package": {
+            "name": "escalade",
+            "version": "3.2.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/escalade@3.2.0"
+          }
+        },
+        {
+          "package": {
+            "name": "fdir",
+            "version": "6.5.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/fdir@6.5.0"
+          }
+        },
+        {
+          "package": {
+            "name": "fflate",
+            "version": "0.8.3",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/fflate@0.8.3"
+          }
+        },
+        {
+          "package": {
+            "name": "fsevents",
+            "version": "2.3.3",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/fsevents@2.3.3"
+          }
+        },
+        {
+          "package": {
+            "name": "gensync",
+            "version": "1.0.0-beta.2",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/gensync@1.0.0-beta.2"
+          }
+        },
+        {
+          "package": {
+            "name": "harfbuzzjs",
+            "version": "1.6.4",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/harfbuzzjs@1.6.4"
+          }
+        },
+        {
+          "package": {
+            "name": "indic-transliteration",
+            "version": "2.3.82",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/indic-transliteration@2.3.82"
+          }
+        },
+        {
+          "package": {
+            "name": "iniconfig",
+            "version": "2.3.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/iniconfig@2.3.1"
+          }
+        },
+        {
+          "package": {
+            "name": "js-tokens",
+            "version": "4.0.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/js-tokens@4.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "jsesc",
+            "version": "3.1.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/jsesc@3.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "json5",
+            "version": "2.2.3",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/json5@2.2.3"
+          }
+        },
+        {
+          "package": {
+            "name": "lru-cache",
+            "version": "5.1.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/lru-cache@5.1.1"
+          }
+        },
+        {
+          "package": {
+            "name": "markdown-it-py",
+            "version": "4.3.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/markdown-it-py@4.3.0"
+          }
+        },
+        {
+          "package": {
+            "name": "mdurl",
+            "version": "0.1.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/mdurl@0.1.2"
+          }
+        },
+        {
+          "package": {
+            "name": "meshoptimizer",
+            "version": "1.1.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/meshoptimizer@1.1.1"
+          }
+        },
+        {
+          "package": {
+            "name": "ms",
+            "version": "2.1.3",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/ms@2.1.3"
+          }
+        },
+        {
+          "package": {
+            "name": "nanoid",
+            "version": "3.3.20",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/nanoid@3.3.20"
+          }
+        },
+        {
+          "package": {
+            "name": "networkx",
+            "version": "3.7",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/networkx@3.7"
+          }
+        },
+        {
+          "package": {
+            "name": "node-releases",
+            "version": "2.0.65",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/node-releases@2.0.65"
+          }
+        },
+        {
+          "package": {
+            "name": "numpy",
+            "version": "2.5.5",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/numpy@2.5.5"
+          }
+        },
+        {
+          "package": {
+            "name": "orjson",
+            "version": "3.13.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/orjson@3.13.0"
+          },
+          "groups": [
+            {
+              "ids": [
+                "PYSEC-2026-4403"
+              ],
+              "aliases": [
+                "CVE-2026-111182",
+                "GHSA-8w9h-qcf8-jg86",
+                "PYSEC-2026-4403"
+              ],
+              "max_severity": ""
+            },
+            {
+              "ids": [
+                "PYSEC-2026-4404"
+              ],
+              "aliases": [
+                "CVE-2026-111186",
+                "GHSA-gxwc-9pfr-x84p",
+                "PYSEC-2026-4404"
+              ],
+              "max_severity": ""
+            },
+            {
+              "ids": [
+                "PYSEC-2026-4405"
+              ],
+              "aliases": [
+                "CVE-2026-111189",
+                "GHSA-xx49-6mph-j9xm",
+                "PYSEC-2026-4405"
+              ],
+              "max_severity": ""
+            },
+            {
+              "ids": [
+                "PYSEC-2026-4406"
+              ],
+              "aliases": [
+                "CVE-2026-120506",
+                "GHSA-x24x-6cph-g679",
+                "PYSEC-2026-4406"
+              ],
+              "max_severity": ""
+            }
+          ],
+          "vulnerabilities": [
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/pypa/advisory-database/blob/main/vulns/orjson/PYSEC-2026-4403.yaml"
+                  },
+                  "ecosystem_specific": {
+                    "imports": [
+                      {
+                        "attribute": "loads",
+                        "modules": [
+                          "orjson"
+                        ]
+                      }
+                    ]
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "orjson",
+                    "purl": "pkg:pypi/orjson"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0c281a0625c91cb7fe53561ce782940483b04f96"
+                        }
+                      ],
+                      "repo": "https://github.com/ijl/orjson",
+                      "type": "GIT"
+                    },
+                    {
+                      "events": [
+                        {
+                          "introduced": "2.0.10"
+                        },
+                        {
+                          "last_affected": "3.13.0"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "2.0.10",
+                    "2.0.11",
+                    "2.1.0",
+                    "2.1.1",
+                    "2.1.2",
+                    "2.1.3",
+                    "2.1.4",
+                    "2.2.0",
+                    "2.2.1",
+                    "2.2.2",
+                    "2.3.0",
+                    "2.4.0",
+                    "2.5.0",
+                    "2.5.1",
+                    "2.5.2",
+                    "2.6.0",
+                    "2.6.1",
+                    "2.6.2",
+                    "2.6.3",
+                    "2.6.4",
+                    "2.6.5",
+                    "2.6.6",
+                    "2.6.7",
+                    "2.6.8",
+                    "3.0.0",
+                    "3.0.1",
+                    "3.0.2",
+                    "3.1.0",
+                    "3.1.1",
+                    "3.1.2",
+                    "3.10.0",
+                    "3.10.1",
+                    "3.10.10",
+                    "3.10.11",
+                    "3.10.12",
+                    "3.10.13",
+                    "3.10.14",
+                    "3.10.15",
+                    "3.10.16",
+                    "3.10.17",
+                    "3.10.18",
+                    "3.10.2",
+                    "3.10.3",
+                    "3.10.4",
+                    "3.10.5",
+                    "3.10.6",
+                    "3.10.7",
+                    "3.10.8",
+                    "3.10.9",
+                    "3.11.0",
+                    "3.11.1",
+                    "3.11.2",
+                    "3.11.3",
+                    "3.11.4",
+                    "3.11.5",
+                    "3.11.6",
+                    "3.11.7",
+                    "3.11.8",
+                    "3.11.9",
+                    "3.12.0",
+                    "3.13.0",
+                    "3.2.0",
+                    "3.2.1",
+                    "3.2.2",
+                    "3.3.0",
+                    "3.3.1",
+                    "3.4.0",
+                    "3.4.1",
+                    "3.4.2",
+                    "3.4.3",
+                    "3.4.4",
+                    "3.4.5",
+                    "3.4.6",
+                    "3.4.7",
+                    "3.4.8",
+                    "3.5.0",
+                    "3.5.1",
+                    "3.5.2",
+                    "3.5.3",
+                    "3.5.4",
+                    "3.6.0",
+                    "3.6.1",
+                    "3.6.2",
+                    "3.6.3",
+                    "3.6.4",
+                    "3.6.5",
+                    "3.6.6",
+                    "3.6.7",
+                    "3.6.8",
+                    "3.6.9",
+                    "3.7.0",
+                    "3.7.1",
+                    "3.7.10",
+                    "3.7.11",
+                    "3.7.12",
+                    "3.7.2",
+                    "3.7.3",
+                    "3.7.4",
+                    "3.7.5",
+                    "3.7.6",
+                    "3.7.7",
+                    "3.7.8",
+                    "3.7.9",
+                    "3.8.0",
+                    "3.8.1",
+                    "3.8.10",
+                    "3.8.11",
+                    "3.8.12",
+                    "3.8.13",
+                    "3.8.14",
+                    "3.8.2",
+                    "3.8.3",
+                    "3.8.4",
+                    "3.8.5",
+                    "3.8.6",
+                    "3.8.7",
+                    "3.8.8",
+                    "3.8.9",
+                    "3.9.0",
+                    "3.9.1",
+                    "3.9.10",
+                    "3.9.11",
+                    "3.9.12",
+                    "3.9.13",
+                    "3.9.14",
+                    "3.9.15",
+                    "3.9.2",
+                    "3.9.3",
+                    "3.9.4",
+                    "3.9.5",
+                    "3.9.6",
+                    "3.9.7",
+                    "3.9.8",
+                    "3.9.9"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2026-111182",
+                "GHSA-8w9h-qcf8-jg86"
+              ],
+              "credits": [
+                {
+                  "name": "OpenAI",
+                  "type": "FINDER"
+                }
+              ],
+              "details": "`orjson.loads()` caches JSON object keys by a 64-bit hash. When two\nkeys have the same hash, the decoder reuses the cached key without\ncomparing the strings.\n\nAn attacker can supply a colliding key to make the decoder assign a\nvalue to the wrong field in the same document or in a later request\nhandled by the same process. This can hide or overwrite a field used\nfor authorization and bypass access controls, even if the application\nverifies a signature over the original JSON bytes.\n",
+              "id": "PYSEC-2026-4403",
+              "modified": "2026-12-14T22:30:03.313073692Z",
+              "published": "2026-12-10T12:00:01.002Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://osv.dev/vulnerability/CVE-2026-111182"
+                },
+                {
+                  "type": "ARTICLE",
+                  "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/ijl/orjson/blob/8cc10c8689e862ad7c17bd22c3879127094c7cdd/src/decode.rs#L195-L216"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/ijl/orjson/blob/bd00937c5c46ab20eb5d7fe1cfc034b906c4578f/src/deserialize/pyobject.rs#L6-L36"
+                }
+              ],
+              "schema_version": "1.9.3",
+              "summary": "Hash collisions in orjson.loads() can substitute one JSON object key for another"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/pypa/advisory-database/blob/main/vulns/orjson/PYSEC-2026-4404.yaml"
+                  },
+                  "ecosystem_specific": {
+                    "imports": [
+                      {
+                        "attribute": "dumps",
+                        "modules": [
+                          "orjson"
+                        ]
+                      }
+                    ]
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "orjson",
+                    "purl": "pkg:pypi/orjson"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "c2a6e8ff7b898635fb68a85bd5a62df1edf61cfc"
+                        }
+                      ],
+                      "repo": "https://github.com/ijl/orjson",
+                      "type": "GIT"
+                    }
+                  ],
+                  "versions": [
+                    "3.12.0",
+                    "3.13.0"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2026-111186",
+                "GHSA-gxwc-9pfr-x84p"
+              ],
+              "credits": [
+                {
+                  "name": "OpenAI",
+                  "type": "FINDER"
+                }
+              ],
+              "details": "When `orjson.dumps()` serializes a list or tuple in its default compact\nformat, strings can consume the space reserved for subsequent numbers.\nIn release builds, the serializer writes those numbers without checking\nhow much space remains in the output buffer.\n\nAn attacker who controls the contents of the list or tuple can trigger\na heap buffer overflow that crashes the process or exposes data from an\nearlier request in the returned JSON. Depending on the heap layout,\nsubsequent use of a corrupted object can allow arbitrary code execution.\n",
+              "id": "PYSEC-2026-4404",
+              "modified": "2026-12-14T22:30:03.312305877Z",
+              "published": "2026-12-10T12:00:01.918Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://osv.dev/vulnerability/CVE-2026-111186"
+                },
+                {
+                  "type": "ARTICLE",
+                  "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/ijl/orjson/blob/6737895a1a4e3e26df0569a40147893a786f9a58/src/serialize/writer/container.rs#L150-L170"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/ijl/orjson/blob/bd00937c5c46ab20eb5d7fe1cfc034b906c4578f/src/serialize/writer/num.rs#L76-L86"
+                }
+              ],
+              "schema_version": "1.9.3",
+              "summary": "Heap buffer overflow in orjson.dumps() when serializing strings followed by numbers"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/pypa/advisory-database/blob/main/vulns/orjson/PYSEC-2026-4405.yaml"
+                  },
+                  "ecosystem_specific": {
+                    "imports": [
+                      {
+                        "attribute": "loads",
+                        "modules": [
+                          "orjson"
+                        ]
+                      }
+                    ]
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "orjson",
+                    "purl": "pkg:pypi/orjson"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "eb12818af9a71164632ef438c3f2519778966720"
+                        }
+                      ],
+                      "repo": "https://github.com/ijl/orjson",
+                      "type": "GIT"
+                    },
+                    {
+                      "events": [
+                        {
+                          "introduced": "3.5.0"
+                        },
+                        {
+                          "last_affected": "3.13.0"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "3.10.0",
+                    "3.10.1",
+                    "3.10.10",
+                    "3.10.11",
+                    "3.10.12",
+                    "3.10.13",
+                    "3.10.14",
+                    "3.10.15",
+                    "3.10.16",
+                    "3.10.17",
+                    "3.10.18",
+                    "3.10.2",
+                    "3.10.3",
+                    "3.10.4",
+                    "3.10.5",
+                    "3.10.6",
+                    "3.10.7",
+                    "3.10.8",
+                    "3.10.9",
+                    "3.11.0",
+                    "3.11.1",
+                    "3.11.2",
+                    "3.11.3",
+                    "3.11.4",
+                    "3.11.5",
+                    "3.11.6",
+                    "3.11.7",
+                    "3.11.8",
+                    "3.11.9",
+                    "3.12.0",
+                    "3.13.0",
+                    "3.5.0",
+                    "3.5.1",
+                    "3.5.2",
+                    "3.5.3",
+                    "3.5.4",
+                    "3.6.0",
+                    "3.6.1",
+                    "3.6.2",
+                    "3.6.3",
+                    "3.6.4",
+                    "3.6.5",
+                    "3.6.6",
+                    "3.6.7",
+                    "3.6.8",
+                    "3.6.9",
+                    "3.7.0",
+                    "3.7.1",
+                    "3.7.10",
+                    "3.7.11",
+                    "3.7.12",
+                    "3.7.2",
+                    "3.7.3",
+                    "3.7.4",
+                    "3.7.5",
+                    "3.7.6",
+                    "3.7.7",
+                    "3.7.8",
+                    "3.7.9",
+                    "3.8.0",
+                    "3.8.1",
+                    "3.8.10",
+                    "3.8.11",
+                    "3.8.12",
+                    "3.8.13",
+                    "3.8.14",
+                    "3.8.2",
+                    "3.8.3",
+                    "3.8.4",
+                    "3.8.5",
+                    "3.8.6",
+                    "3.8.7",
+                    "3.8.8",
+                    "3.8.9",
+                    "3.9.0",
+                    "3.9.1",
+                    "3.9.10",
+                    "3.9.11",
+                    "3.9.12",
+                    "3.9.13",
+                    "3.9.14",
+                    "3.9.15",
+                    "3.9.2",
+                    "3.9.3",
+                    "3.9.4",
+                    "3.9.5",
+                    "3.9.6",
+                    "3.9.7",
+                    "3.9.8",
+                    "3.9.9"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2026-111189",
+                "GHSA-xx49-6mph-j9xm"
+              ],
+              "credits": [
+                {
+                  "name": "OpenAI",
+                  "type": "FINDER"
+                }
+              ],
+              "details": "`orjson.loads()` reads the buffer address and length of a C-contiguous\n`memoryview` without checking whether the view has been released.\nIf an application passes a released view after its backing storage has\nbeen freed, the decoder reads from freed memory. This can crash the\nprocess or expose data from another request if the allocator has reused\nthe memory for that request.\n",
+              "id": "PYSEC-2026-4405",
+              "modified": "2026-12-14T22:30:03.312698069Z",
+              "published": "2026-12-10T12:00:02.881Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://osv.dev/vulnerability/CVE-2026-111189"
+                },
+                {
+                  "type": "ARTICLE",
+                  "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/ijl/orjson/blob/1d9ee1c3f98c2391561595aba1a4f66e5c453e91/src/deserialize/deserializer.rs#L34-L47"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/ijl/orjson/blob/bd00937c5c46ab20eb5d7fe1cfc034b906c4578f/src/ffi/pymemoryview.rs#L73-L94"
+                }
+              ],
+              "schema_version": "1.9.3",
+              "summary": "Use-after-free in orjson.loads() when decoding a released memoryview"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/pypa/advisory-database/blob/main/vulns/orjson/PYSEC-2026-4406.yaml"
+                  },
+                  "ecosystem_specific": {
+                    "imports": [
+                      {
+                        "attribute": "dumps",
+                        "modules": [
+                          "orjson"
+                        ]
+                      }
+                    ]
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "orjson",
+                    "purl": "pkg:pypi/orjson"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "728c464fa594dd868ac3449df601292fb1d7ca89"
+                        },
+                        {
+                          "fixed": "506b3fa44aee9c6e2eb09255270a7d40a5fd5e45"
+                        },
+                        {
+                          "introduced": "c369ea44820e2e0798f17f99a0dff65bec2186a9"
+                        }
+                      ],
+                      "repo": "https://github.com/ijl/orjson",
+                      "type": "GIT"
+                    },
+                    {
+                      "events": [
+                        {
+                          "introduced": "3.8.4"
+                        },
+                        {
+                          "last_affected": "3.8.9"
+                        },
+                        {
+                          "introduced": "3.10.6"
+                        },
+                        {
+                          "last_affected": "3.13.0"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "3.10.10",
+                    "3.10.11",
+                    "3.10.12",
+                    "3.10.13",
+                    "3.10.14",
+                    "3.10.15",
+                    "3.10.16",
+                    "3.10.17",
+                    "3.10.18",
+                    "3.10.6",
+                    "3.10.7",
+                    "3.10.8",
+                    "3.10.9",
+                    "3.11.0",
+                    "3.11.1",
+                    "3.11.2",
+                    "3.11.3",
+                    "3.11.4",
+                    "3.11.5",
+                    "3.11.6",
+                    "3.11.7",
+                    "3.11.8",
+                    "3.11.9",
+                    "3.12.0",
+                    "3.13.0",
+                    "3.8.4",
+                    "3.8.5",
+                    "3.8.6",
+                    "3.8.7",
+                    "3.8.8",
+                    "3.8.9"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2026-120506",
+                "GHSA-x24x-6cph-g679"
+              ],
+              "credits": [
+                {
+                  "name": "Alexis Challande (Trail of Bits)",
+                  "type": "FINDER"
+                },
+                {
+                  "name": "OpenAI",
+                  "type": "FINDER"
+                }
+              ],
+              "details": "When `orjson.dumps()` serializes nested arrays in its default compact\nformat, the array contents can exhaust the space reserved for the closing\nbrackets. In release builds, the serializer can then write `]` past the\nend of the output buffer and corrupt the heap.\n\nVersions 3.10.6 through 3.13.0 are affected on all platforms. In the\n3.8.x series, only the following PyPI wheels are affected.\n\n- macOS and glibc-based Linux (manylinux), 3.8.4 through 3.8.9\n- musl-based Linux (musllinux), 3.8.4 through 3.8.6\n- Windows, 3.8.4 and 3.8.6\n",
+              "id": "PYSEC-2026-4406",
+              "modified": "2026-12-14T22:30:03.312195049Z",
+              "published": "2026-12-08T17:17:03.635Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://osv.dev/vulnerability/CVE-2026-120506"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://www.cve.org/CVERecord?id=CVE-2026-120506"
+                },
+                {
+                  "type": "ARTICLE",
+                  "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/ijl/orjson/blob/bd00937c5c46ab20eb5d7fe1cfc034b906c4578f/src/serialize/writer/byteswriter.rs#L300-L303"
+                }
+              ],
+              "schema_version": "1.9.3",
+              "summary": "Heap buffer overflow in orjson.dumps() when closing nested arrays"
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "packaging",
+            "version": "26.3",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/packaging@26.3"
+          }
+        },
+        {
+          "package": {
+            "name": "picocolors",
+            "version": "1.1.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/picocolors@1.1.1"
+          }
+        },
+        {
+          "package": {
+            "name": "picomatch",
+            "version": "4.0.7",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/picomatch@4.0.7"
+          }
+        },
+        {
+          "package": {
+            "name": "pillow",
+            "version": "13.0.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pillow@13.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "pluggy",
+            "version": "1.7.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pluggy@1.7.0"
+          }
+        },
+        {
+          "package": {
+            "name": "postcss",
+            "version": "8.5.33",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/postcss@8.5.33"
+          }
+        },
+        {
+          "package": {
+            "name": "pydantic",
+            "version": "2.14.4",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pydantic@2.14.4"
+          }
+        },
+        {
+          "package": {
+            "name": "pydantic-core",
+            "version": "2.50.5",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pydantic-core@2.50.5"
+          }
+        },
+        {
+          "package": {
+            "name": "pygments",
+            "version": "2.21.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pygments@2.21.0"
+          }
+        },
+        {
+          "package": {
+            "name": "pytest",
+            "version": "9.2.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pytest@9.2.0"
+          }
+        },
+        {
+          "package": {
+            "name": "rapidfuzz",
+            "version": "3.14.6",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/rapidfuzz@3.14.6"
+          }
+        },
+        {
+          "package": {
+            "name": "react",
+            "version": "19.3.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/react@19.3.1"
+          }
+        },
+        {
+          "package": {
+            "name": "react-dom",
+            "version": "19.3.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/react-dom@19.3.1"
+          }
+        },
+        {
+          "package": {
+            "name": "react-refresh",
+            "version": "0.17.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/react-refresh@0.17.0"
+          }
+        },
+        {
+          "package": {
+            "name": "regex",
+            "version": "2026.11.19",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/regex@2026.11.19"
+          }
+        },
+        {
+          "package": {
+            "name": "rich",
+            "version": "15.0.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/rich@15.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "rollup",
+            "version": "4.68.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/rollup@4.68.8"
+          }
+        },
+        {
+          "package": {
+            "name": "roman",
+            "version": "5.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/roman@5.2"
+          }
+        },
+        {
+          "package": {
+            "name": "ruff",
+            "version": "0.17.6",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/ruff@0.17.6"
+          }
+        },
+        {
+          "package": {
+            "name": "scheduler",
+            "version": "0.28.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/scheduler@0.28.0"
+          }
+        },
+        {
+          "package": {
+            "name": "semver",
+            "version": "6.3.2",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/semver@6.3.2"
+          }
+        },
+        {
+          "package": {
+            "name": "shellingham",
+            "version": "1.5.4",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/shellingham@1.5.4"
+          }
+        },
+        {
+          "package": {
+            "name": "source-map-js",
+            "version": "1.2.4",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/source-map-js@1.2.4"
+          }
+        },
+        {
+          "package": {
+            "name": "three",
+            "version": "0.187.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/three@0.187.0"
+          }
+        },
+        {
+          "package": {
+            "name": "tinyglobby",
+            "version": "0.2.17",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/tinyglobby@0.2.17"
+          }
+        },
+        {
+          "package": {
+            "name": "toml",
+            "version": "0.10.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/toml@0.10.2"
+          }
+        },
+        {
+          "package": {
+            "name": "tqdm",
+            "version": "4.70.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/tqdm@4.70.1"
+          }
+        },
+        {
+          "package": {
+            "name": "typer",
+            "version": "0.29.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/typer@0.29.2"
+          }
+        },
+        {
+          "package": {
+            "name": "typescript",
+            "version": "5.9.3",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/typescript@5.9.3"
+          }
+        },
+        {
+          "package": {
+            "name": "typing-extensions",
+            "version": "4.16.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/typing-extensions@4.16.0"
+          }
+        },
+        {
+          "package": {
+            "name": "typing-inspection",
+            "version": "0.4.5",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/typing-inspection@0.4.5"
+          }
+        },
+        {
+          "package": {
+            "name": "update-browserslist-db",
+            "version": "1.4.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/update-browserslist-db@1.4.0"
+          }
+        },
+        {
+          "package": {
+            "name": "visvarupa",
+            "version": "0.1.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/visvarupa@0.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "visvarupa-api",
+            "version": "0.1.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/visvarupa-api@0.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "vite",
+            "version": "6.4.6",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/vite@6.4.6"
+          }
+        },
+        {
+          "package": {
+            "name": "yallist",
+            "version": "3.1.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/yallist@3.1.1"
+          }
+        }
+      ]
+    }
+  ],
+  "experimental_config": {
+    "licenses": {
+      "summary": false,
+      "allowlist": null
+    }
+  }
+}

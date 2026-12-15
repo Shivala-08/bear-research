@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:03+00:00",
+  "url": "https://registry.npmjs.org/postcss-selector-parser/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "postcss-selector-parser",
+    "repository": {
+      "url": "git+https://github.com/postcss/postcss-selector-parser.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/postcss/postcss-selector-parser"
+  },
+  "note": "network"
+}

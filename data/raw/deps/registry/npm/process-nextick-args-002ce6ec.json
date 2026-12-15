@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:55+00:00",
+  "url": "https://registry.npmjs.org/process-nextick-args/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "process-nextick-args",
+    "repository": {
+      "url": "git+https://github.com/calvinmetcalf/process-nextick-args.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/calvinmetcalf/process-nextick-args"
+  },
+  "note": "network"
+}

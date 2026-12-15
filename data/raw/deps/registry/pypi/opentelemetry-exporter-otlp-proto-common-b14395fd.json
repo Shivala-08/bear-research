@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:27:33+00:00",
+  "url": "https://pypi.org/pypi/opentelemetry-exporter-otlp-proto-common/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "opentelemetry-exporter-otlp-proto-common",
+      "project_urls": {
+        "Homepage": "https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-otlp-proto-common",
+        "Repository": "https://github.com/open-telemetry/opentelemetry-python"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

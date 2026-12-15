@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:09+00:00",
+  "url": "https://registry.npmjs.org/%40eslint%2Fplugin-kit/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@eslint/plugin-kit",
+    "repository": {
+      "url": "git+https://github.com/eslint/rewrite.git",
+      "type": "git",
+      "directory": "packages/plugin-kit"
+    },
+    "homepage": "https://github.com/eslint/rewrite/tree/main/packages/plugin-kit#readme"
+  },
+  "note": "network"
+}

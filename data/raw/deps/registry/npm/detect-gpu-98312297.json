@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:35+00:00",
+  "url": "https://registry.npmjs.org/detect-gpu/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "detect-gpu",
+    "repository": {
+      "url": "git+https://github.com/pmndrs/detect-gpu.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/pmndrs/detect-gpu#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:07+00:00",
+  "url": "https://registry.npmjs.org/%40conventional-changelog%2Fgit-client/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@conventional-changelog/git-client",
+    "repository": {
+      "url": "https://github.com/conventional-changelog/conventional-changelog.git",
+      "type": "git",
+      "directory": "packages/git-client"
+    },
+    "homepage": "https://conventional-changelog.js.org/git-client/"
+  },
+  "note": "network"
+}

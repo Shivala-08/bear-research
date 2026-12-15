@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:04+00:00",
+  "url": "https://registry.npmjs.org/%40next%2Fswc-linux-arm64-gnu/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@next/swc-linux-arm64-gnu",
+    "repository": {
+      "url": "https://github.com/vercel/next.js",
+      "type": "git",
+      "directory": "crates/next-napi-bindings/npm/linux-arm64-gnu"
+    },
+    "homepage": null
+  },
+  "note": "network"
+}

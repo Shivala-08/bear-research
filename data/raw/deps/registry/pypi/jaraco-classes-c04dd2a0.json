@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:24+00:00",
+  "url": "https://pypi.org/pypi/jaraco-classes/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "jaraco.classes",
+      "project_urls": {
+        "Homepage": "https://github.com/jaraco/jaraco.classes"
+      },
+      "home_page": "https://github.com/jaraco/jaraco.classes"
+    }
+  },
+  "note": "network"
+}

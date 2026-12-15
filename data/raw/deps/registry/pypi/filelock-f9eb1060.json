@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:07:28+00:00",
+  "url": "https://pypi.org/pypi/filelock/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "filelock",
+      "project_urls": {
+        "Changelog": "https://py-filelock.readthedocs.io/en/latest/changelog.html",
+        "Documentation": "https://py-filelock.readthedocs.io",
+        "Homepage": "https://github.com/tox-dev/filelock",
+        "Source": "https://github.com/tox-dev/filelock",
+        "Tracker": "https://github.com/tox-dev/filelock/issues"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

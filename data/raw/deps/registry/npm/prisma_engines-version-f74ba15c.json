@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:08+00:00",
+  "url": "https://registry.npmjs.org/%40prisma%2Fengines-version/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@prisma/engines-version",
+    "repository": {
+      "url": "git+https://github.com/prisma/engines-wrapper.git",
+      "type": "git",
+      "directory": "packages/engines-version"
+    },
+    "homepage": "https://github.com/prisma/engines-wrapper#readme"
+  },
+  "note": "network"
+}

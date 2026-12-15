@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:46+00:00",
+  "url": "https://registry.npmjs.org/headers-polyfill/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "headers-polyfill",
+    "repository": {
+      "url": "git+https://github.com/mswjs/headers-polyfill.git",
+      "type": "http"
+    },
+    "homepage": "https://github.com/mswjs/headers-polyfill#readme"
+  },
+  "note": "network"
+}

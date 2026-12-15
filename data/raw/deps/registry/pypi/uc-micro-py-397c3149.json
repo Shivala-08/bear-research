@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:53+00:00",
+  "url": "https://pypi.org/pypi/uc-micro-py/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "uc-micro-py",
+      "project_urls": {
+        "Homepage": "https://github.com/tsutsu3/uc.micro-py"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

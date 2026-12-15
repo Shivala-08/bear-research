@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:33+00:00",
+  "url": "https://registry.npmjs.org/cli-boxes/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "cli-boxes",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/cli-boxes.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/cli-boxes#readme"
+  },
+  "note": "network"
+}

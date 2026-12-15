@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:48+00:00",
+  "url": "https://registry.npmjs.org/iconv-lite/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "iconv-lite",
+    "repository": {
+      "url": "git+https://github.com/pillarjs/iconv-lite.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/pillarjs/iconv-lite"
+  },
+  "note": "network"
+}

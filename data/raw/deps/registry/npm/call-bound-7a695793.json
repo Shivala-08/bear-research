@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:26+00:00",
+  "url": "https://registry.npmjs.org/call-bound/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "call-bound",
+    "repository": {
+      "url": "git+https://github.com/ljharb/call-bound.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/ljharb/call-bound#readme"
+  },
+  "note": "network"
+}

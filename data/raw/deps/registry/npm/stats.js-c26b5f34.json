@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:12+00:00",
+  "url": "https://registry.npmjs.org/stats.js/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "stats.js",
+    "repository": {
+      "url": "git+https://github.com/mrdoob/stats.js.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/mrdoob/stats.js"
+  },
+  "note": "network"
+}

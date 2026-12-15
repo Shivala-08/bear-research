@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:36+00:00",
+  "url": "https://registry.npmjs.org/eastasianwidth/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "eastasianwidth",
+    "repository": {
+      "url": "git://github.com/komagata/eastasianwidth.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/komagata/eastasianwidth#readme"
+  },
+  "note": "network"
+}

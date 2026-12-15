@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:07:25+00:00",
+  "url": "https://pypi.org/pypi/certifi/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "certifi",
+      "project_urls": {
+        "Homepage": "https://github.com/certifi/python-certifi",
+        "Source": "https://github.com/certifi/python-certifi"
+      },
+      "home_page": "https://github.com/certifi/python-certifi"
+    }
+  },
+  "note": "network"
+}

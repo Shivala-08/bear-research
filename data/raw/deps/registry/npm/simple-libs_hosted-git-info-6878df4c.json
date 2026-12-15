@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:20+00:00",
+  "url": "https://registry.npmjs.org/%40simple-libs%2Fhosted-git-info/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@simple-libs/hosted-git-info",
+    "repository": {
+      "url": "https://github.com/TrigenSoftware/simple-libs.git",
+      "type": "git",
+      "directory": "packages/hosted-git-info"
+    },
+    "homepage": "https://github.com/TrigenSoftware/simple-libs/tree/main/packages/hosted-git-info#readme"
+  },
+  "note": "network"
+}

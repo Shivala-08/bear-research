@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:07:42+00:00",
+  "url": "https://pypi.org/pypi/pytz/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pytz",
+      "project_urls": {
+        "Download": "https://pypi.org/project/pytz/",
+        "Homepage": "http://pythonhosted.org/pytz",
+        "Issues": "https://github.com/stub42/pytz/issues",
+        "Source": "https://github.com/stub42/pytz.git"
+      },
+      "home_page": "http://pythonhosted.org/pytz"
+    }
+  },
+  "note": "network"
+}

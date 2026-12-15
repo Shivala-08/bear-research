@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:50+00:00",
+  "url": "https://registry.npmjs.org/is-glob/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-glob",
+    "repository": {
+      "url": "git+https://github.com/micromatch/is-glob.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/micromatch/is-glob"
+  },
+  "note": "network"
+}

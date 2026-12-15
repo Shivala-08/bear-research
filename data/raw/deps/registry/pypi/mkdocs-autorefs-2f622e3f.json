@@ -1,0 +1,21 @@
+{
+  "fetched_at": "2026-12-15T10:27:29+00:00",
+  "url": "https://pypi.org/pypi/mkdocs-autorefs/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "mkdocs-autorefs",
+      "project_urls": {
+        "Changelog": "https://mkdocstrings.github.io/autorefs/changelog",
+        "Discussions": "https://github.com/mkdocstrings/autorefs/discussions",
+        "Documentation": "https://mkdocstrings.github.io/autorefs",
+        "Gitter": "https://gitter.im/mkdocstrings/autorefs",
+        "Homepage": "https://mkdocstrings.github.io/autorefs",
+        "Issues": "https://github.com/mkdocstrings/autorefs/issues",
+        "Repository": "https://github.com/mkdocstrings/autorefs"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

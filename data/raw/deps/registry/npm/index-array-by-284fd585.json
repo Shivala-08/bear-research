@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:48+00:00",
+  "url": "https://registry.npmjs.org/index-array-by/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "index-array-by",
+    "repository": {
+      "url": "git+https://github.com/vasturiano/index-array-by.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/vasturiano/index-array-by"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:41+00:00",
+  "url": "https://registry.npmjs.org/figures/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "figures",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/figures.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/figures#readme"
+  },
+  "note": "network"
+}

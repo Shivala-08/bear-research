@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:07:28+00:00",
+  "url": "https://pypi.org/pypi/distlib/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "distlib",
+      "project_urls": {
+        "Documentation": "https://distlib.readthedocs.io/",
+        "Homepage": "https://github.com/pypa/distlib",
+        "Source": "https://github.com/pypa/distlib",
+        "Tracker": "https://github.com/pypa/distlib/issues"
+      },
+      "home_page": "https://github.com/pypa/distlib"
+    }
+  },
+  "note": "network"
+}

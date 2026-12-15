@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:39+00:00",
+  "url": "https://registry.npmjs.org/esbuild/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "esbuild",
+    "repository": {
+      "url": "git+https://github.com/evanw/esbuild.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/evanw/esbuild#readme"
+  },
+  "note": "network"
+}

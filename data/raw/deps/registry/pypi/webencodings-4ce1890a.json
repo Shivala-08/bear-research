@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:27:53+00:00",
+  "url": "https://pypi.org/pypi/webencodings/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "webencodings",
+      "project_urls": {
+        "Changelog": "https://github.com/CourtBouillon/webencodings/releases",
+        "Code": "https://github.com/CourtBouillon/webencodings",
+        "Documentation": "https://doc.courtbouillon.org/webencodings",
+        "Donation": "https://opencollective.com/courtbouillon",
+        "Homepage": "https://github.com/CourtBouillon/webencodings",
+        "Issues": "https://github.com/CourtBouillon/webencodings/issues"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

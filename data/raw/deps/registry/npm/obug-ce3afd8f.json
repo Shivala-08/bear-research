@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:52+00:00",
+  "url": "https://registry.npmjs.org/obug/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "obug",
+    "repository": {
+      "url": "git+https://github.com/sxzz/obug.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sxzz/obug#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-15T15:54:35+05:30",
+  "repo": {
+    "name": "github.com/pydantic/pydantic",
+    "commit": "42b926def1c5980216035d0144c5f365fbd8791b"
+  },
+  "scorecard": {
+    "version": "v5.7.0",
+    "commit": "d7552fb3cdc05e9f6426177d3328887304fce554"
+  },
+  "score": 6.4,
+  "checks": [
+    {
+      "details": null,
+      "score": 10,
+      "reason": "no binaries found in the repo",
+      "name": "Binary-Artifacts",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts",
+        "short": "Determines if the project has generated executable (binary) artifacts in the source repository."
+      }
+    },
+    {
+      "details": [
+        "Info: 'allow deletion' disabled on branch 'main'",
+        "Info: 'force pushes' disabled on branch 'main'",
+        "Info: 'branch protection settings apply to administrators' is required to merge on branch 'main'",
+        "Warn: 'stale review dismissal' is disabled on branch 'main'",
+        "Warn: branch 'main' does not require approvers",
+        "Warn: codeowners review is not required on branch 'main'",
+        "Warn: 'last push approval' is disabled on branch 'main'",
+        "Warn: 'up-to-date branches' is disabled on branch 'main'",
+        "Info: status check found to merge onto on branch 'main'",
+        "Info: PRs are required in order to make changes on branch 'main'"
+      ],
+      "score": 3,
+      "reason": "branch protection is not maximal on development and all release branches",
+      "name": "Branch-Protection",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection",
+        "short": "Determines if the default and release branches are protected with GitHub's branch protection settings."
+      }
+    },
+    {
+      "details": null,
+      "score": 10,
+      "reason": "30 out of 30 merged PRs checked by a CI test -- score normalized to 10",
+      "name": "CI-Tests",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#ci-tests",
+        "short": "Determines if the project runs tests before pull requests are merged."
+      }
+    },
+    {
+      "details": null,
+      "score": 0,
+      "reason": "no effort to earn an OpenSSF best practices badge detected",
+      "name": "CII-Best-Practices",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices",
+        "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge."
+      }
+    },
+    {
+      "details": null,
+      "score": 6,
+      "reason": "Found 12/19 approved changesets -- score normalized to 6",
+      "name": "Code-Review",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review",
+        "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged."
+      }
+    },
+    {
+      "details": [
+        "Info: found contributions from: Forethought-Technologies, GitHub-Stars, ManimCommunity, PyO3, Yezz123-Archive, aio-libs, annotated-types, apache, authless-space, authlib, bosondata, cn, collove, conda-forge, datamodel-code-generator, django, fastapi, fastapi cloud, fastapicloud, fastapilabs, jazzband, jupyterlab, langchain-ai, livekit, logfire, minskpython, modelcontextprotocol, ntu, open-telemetry, pandadoc, piccolo-orm, piterpy, py-bson, pydantic, pytest-dev, python, python-arq, python-trio, pyupio, ray-project, realpython, rq, rust-cross, senseta-os, sgt7, smithyhq, spbpython, strawberry-graphql, tutorcruncher, ukrainians-gh, urllib3, wechatpy, yezz ."
+      ],
+      "score": 10,
+      "reason": "project has 53 contributing companies or organizations",
+      "name": "Contributors",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#contributors",
+        "short": "Determines if the project has a set of contributors from multiple organizations (e.g., companies)."
+      }
+    },
+    {
+      "details": null,
+      "score": 10,
+      "reason": "no dangerous workflow patterns detected",
+      "name": "Dangerous-Workflow",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dangerous-workflow",
+        "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns."
+      }
+    },
+    {
+      "details": [
+        "Info: detected update tool: Dependabot: .github/dependabot.yml:1"
+      ],
+      "score": 10,
+      "reason": "update tool detected",
+      "name": "Dependency-Update-Tool",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dependency-update-tool",
+        "short": "Determines if the project uses a dependency update tool."
+      }
+    },
+    {
+      "details": [
+        "Info: OSSFuzz integration found"
+      ],
+      "score": 10,
+      "reason": "project is fuzzed",
+      "name": "Fuzzing",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing",
+        "short": "Determines if the project uses fuzzing."
+      }
+    },
+    {
+      "details": [
+        "Info: project has a license file: LICENSE:0",
+        "Info: FSF or OSI recognized license: MIT License: LICENSE:0"
+      ],
+      "score": 10,
+      "reason": "license file detected",
+      "name": "License",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#license",
+        "short": "Determines if the project has defined a license."
+      }
+    },
+    {
+      "details": null,
+      "score": 10,
+      "reason": "30 commit(s) and 9 issue activity found in the last 90 days -- score normalized to 10",
+      "name": "Maintained",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#maintained",
+        "short": "Determines if the project is \"actively maintained\"."
+      }
+    },
+    {
+      "details": [
+        "Warn: no GitHub/GitLab publishing workflow detected."
+      ],
+      "score": -1,
+      "reason": "packaging workflow not detected",
+      "name": "Packaging",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#packaging",
+        "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall."
+      }
+    },
+    {
+      "details": [
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/backport.yml:36: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/backport.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/backport.yml:44: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/backport.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/backport.yml:111: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/backport.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/backport.yml:119: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/backport.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/backport.yml:165: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/backport.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/backport.yml:181: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/backport.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/backport.yml:242: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/backport.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/backport.yml:273: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/backport.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/backport.yml:289: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/backport.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/backport.yml:346: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/backport.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/backport.yml:409: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/backport.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:624: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:634: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:546: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:551: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:568: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1069: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1090: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:784: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:795: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:800: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:28: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:42: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:269: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:284: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:305: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:969: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:939: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1176: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1181: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1192: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1131: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1141: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1155: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1162: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:188: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:238: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1006: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1036: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:738: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:752: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:757: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:58: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:76: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:905: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:917: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:931: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:661: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:667: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:672: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1046: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1274: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1307: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1350: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1361: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1100: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:1206: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:450: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:475: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:503: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:866: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:877: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:513: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:519: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:524: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:825: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:836: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:841: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:700: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:706: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:711: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:323: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:335: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:374: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:426: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/codspeed.yml:28: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/codspeed.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/codspeed.yml:44: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/codspeed.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/codspeed.yml:50: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/codspeed.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/codspeed.yml:64: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/codspeed.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/enforce-issue-assignment.yml:22: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/enforce-issue-assignment.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/integration.yml:37: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/integration.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/integration.yml:19: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/integration.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:764: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:770: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:842: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:848: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:624: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:630: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:44: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:50: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:662: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:668: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:124: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:130: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/third-party.yml:140: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:168: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:174: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/third-party.yml:180: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:82: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:88: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:716: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:722: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:264: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:479: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:485: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:353: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:387: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:803: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:809: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:434: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:440: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: third-party GitHubAction not pinned by hash: .github/workflows/third-party.yml:448: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:888: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:894: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:210: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:216: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:582: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:588: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:523: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/third-party.yml:529: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/third-party.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/update-pydantic-people.yml:16: update your workflow using https://app.stepsecurity.io/secureworkflow/pydantic/pydantic/update-pydantic-people.yml/main?enable=pin",
+        "Warn: downloadThenRun not pinned by hash: build-docs.sh:10",
+        "Warn: downloadThenRun not pinned by hash: build-docs.sh:14",
+        "Warn: pipCommand not pinned by hash: .github/workflows/ci.yml:886",
+        "Warn: pipCommand not pinned by hash: .github/workflows/ci.yml:887",
+        "Warn: pipCommand not pinned by hash: .github/workflows/ci.yml:888",
+        "Warn: pipCommand not pinned by hash: .github/workflows/third-party.yml:147",
+        "Warn: pipCommand not pinned by hash: .github/workflows/third-party.yml:149",
+        "Warn: pipCommand not pinned by hash: .github/workflows/third-party.yml:781",
+        "Warn: pipCommand not pinned by hash: .github/workflows/third-party.yml:228",
+        "Warn: pipCommand not pinned by hash: .github/workflows/third-party.yml:679",
+        "Warn: pipCommand not pinned by hash: .github/workflows/third-party.yml:680",
+        "Warn: pipCommand not pinned by hash: .github/workflows/third-party.yml:683",
+        "Warn: pipCommand not pinned by hash: .github/workflows/upload-previews.yml:24",
+        "Info:  21 out of 116 GitHub-owned GitHubAction dependencies pinned",
+        "Info:  49 out of  75 third-party GitHubAction dependencies pinned",
+        "Info:   0 out of   2 downloadThenRun dependencies pinned",
+        "Info:   1 out of   1 npmCommand dependencies pinned",
+        "Info:   0 out of  11 pipCommand dependencies pinned"
+      ],
+      "score": 4,
+      "reason": "dependency not pinned by hash detected -- score normalized to 4",
+      "name": "Pinned-Dependencies",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies",
+        "short": "Determines if the project has declared and pinned the dependencies of its build process."
+      }
+    },
+    {
+      "details": [
+        "Warn: 0 commits out of 30 are checked with a SAST tool"
+      ],
+      "score": 0,
+      "reason": "SAST tool is not run on all commits -- score normalized to 0",
+      "name": "SAST",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast",
+        "short": "Determines if the project uses static code analysis."
+      }
+    },
+    {
+      "details": [
+        "Info: security policy file detected: SECURITY.md:1",
+        "Info: Found linked content: SECURITY.md:1",
+        "Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1",
+        "Info: Found text in security policy: SECURITY.md:1"
+      ],
+      "score": 10,
+      "reason": "security policy file detected",
+      "name": "Security-Policy",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy",
+        "short": "Determines if the project has published a security policy."
+      }
+    },
+    {
+      "details": null,
+      "score": -1,
+      "reason": "no releases found",
+      "name": "Signed-Releases",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#signed-releases",
+        "short": "Determines if the project cryptographically signs release artifacts."
+      }
+    },
+    {
+      "details": [
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/backport.yml:95",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/backport.yml:258",
+        "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/backport.yml:30",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/backport.yml:29",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ci.yml:318",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ci.yml:249",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ci.yml:897",
+        "Info: jobLevel 'attestations' permission set to 'read': .github/workflows/ci.yml:1271",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ci.yml:86",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ci.yml:435",
+        "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/ci.yml:1346",
+        "Info: jobLevel 'attestations' permission set to 'read': .github/workflows/ci.yml:1347",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/ci.yml:53",
+        "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/ci.yml:1173",
+        "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/coverage.yml:16",
+        "Info: jobLevel 'actions' permission set to 'read': .github/workflows/coverage.yml:17",
+        "Info: found token with 'none' permissions: .github/workflows/backport.yml:1",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/ci.yml:17",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/codspeed.yml:17",
+        "Warn: no topLevel permission defined: .github/workflows/coverage.yml:1",
+        "Info: found token with 'none' permissions: .github/workflows/docs-navigation.yml:1",
+        "Info: topLevel 'issues' permission set to 'read': .github/workflows/enforce-issue-assignment.yml:10",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/integration.yml:9",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/third-party.yml:20",
+        "Warn: topLevel 'contents' permission set to 'write': .github/workflows/update-pydantic-people.yml:9",
+        "Warn: topLevel 'statuses' permission set to 'write': .github/workflows/upload-previews.yml:9"
+      ],
+      "score": 0,
+      "reason": "detected GitHub workflow tokens with excessive permissions",
+      "name": "Token-Permissions",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions",
+        "short": "Determines if the project's workflows follow the principle of least privilege."
+      }
+    },
+    {
+      "details": [
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4320",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-3552",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-3553",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-3554",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-36",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-537c-gmf6-5ccf",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-215",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-4xgf-cpjx-pc3j",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-175",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-177",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-178",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-179",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4140",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4141",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4144",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4145",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4146",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4147",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4148",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4149",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4152",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4183",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-jq35-7prp-9v3f",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-pxh4-856f-4h89",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-141",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-142",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4175",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4176",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4177",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-45c3-73f7-pv4m",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-vvf4-9x63-8xvv",
+        "Warn: Project is vulnerable to: https://osv.dev/RUSTSEC-2026-0649",
+        "Warn: Project is vulnerable to: https://osv.dev/RUSTSEC-2026-0650",
+        "Warn: Project is vulnerable to: https://osv.dev/RUSTSEC-2026-0659",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-2120",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-2121",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-cg8m-r9f2-5wm2",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-1374",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-1375",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-22wc-j8c9-7gxg",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-386w-3w6q-9c53",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-57mc-wxv7-332q",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-5qxg-3g64-7g62",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-69hj-f68j-2879",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-6hxh-7x44-pwfg",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-6w8w-m5rc-xhvp",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-7mx6-8qvh-pvc4",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-8f2v-28m2-26xx",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-8gxc-gmm5-cjc4",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-8mx5-7m5m-r77g",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-c7vg-7rqj-fjhq",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-cx2x-xp53-fq3w",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-f37p-fqrx-f498",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-f65c-c2qh-wf3m",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-fff3-xpx8-wvvv",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-fmp2-7mgr-gp5h",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-gqj6-5294-r46r",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-h4mc-mqxc-5vrm",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-hjx8-83j4-9x3q",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-j77v-qg7h-37qr",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-jcqr-c9r9-vgjh",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-jw9g-h6rh-jp8v",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-q5j8-xrw5-8mhf",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-qg3h-xpfc-449f",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-qhq2-c99f-cqjv",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-v72p-9mx4-gh3c",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-vggp-mrgc-7g8j",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-x3f4-g3q6-f985",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-2987",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-1845",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-2009",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4011",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4012",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4013",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4014",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4372",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4374",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4375",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4378",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4379",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4380",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4381",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4382",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4384",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4385",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4386",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4387",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-394h-qwmc-48pf",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-43mp-35q3-x3fq",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-494p-63j8-28p3",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-cx28-75q4-x26q",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-4j63-6c4x-wfg4",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-6655-6qjp-jx7x",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-7g44-g9rc-x53w",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-mmhr-3c5m-f64f",
+        "Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-4402"
+      ],
+      "score": 0,
+      "reason": "96 existing vulnerabilities detected",
+      "name": "Vulnerabilities",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#vulnerabilities",
+        "short": "Determines if the project has open, known unfixed vulnerabilities."
+      }
+    }
+  ],
+  "metadata": null
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:01+00:00",
+  "url": "https://registry.npmjs.org/simple-git-hooks/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "simple-git-hooks",
+    "repository": {
+      "url": "git+https://github.com/toplenboren/simple-git-hooks.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/toplenboren/simple-git-hooks#readme"
+  },
+  "note": "network"
+}

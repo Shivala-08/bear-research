@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:47+00:00",
+  "url": "https://pypi.org/pypi/sniffio/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "sniffio",
+      "project_urls": {
+        "Changelog": "https://sniffio.readthedocs.io/en/latest/history.html",
+        "Documentation": "https://sniffio.readthedocs.io/",
+        "Homepage": "https://github.com/python-trio/sniffio"
+      },
+      "home_page": ""
+    }
+  },
+  "note": "network"
+}

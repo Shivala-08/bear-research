@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:05+00:00",
+  "url": "https://registry.npmjs.org/%40changesets%2Fcli/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@changesets/cli",
+    "repository": {
+      "url": "git+https://github.com/changesets/changesets.git",
+      "type": "git",
+      "directory": "packages/cli"
+    },
+    "homepage": "https://changesets.dev"
+  },
+  "note": "network"
+}

@@ -1,0 +1,13 @@
+{
+  "fetched_at": "2026-12-15T10:27:43+00:00",
+  "url": "https://pypi.org/pypi/rich-toolkit/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "rich-toolkit",
+      "project_urls": null,
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

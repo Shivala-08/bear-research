@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:07:43+00:00",
+  "url": "https://pypi.org/pypi/roman/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "roman",
+      "project_urls": {
+        "Changelog": "https://raw.githubusercontent.com/zopefoundation/roman/master/CHANGES.rst",
+        "Issues": "https://github.com/zopefoundation/roman/issues",
+        "Source": "https://github.com/zopefoundation/roman"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

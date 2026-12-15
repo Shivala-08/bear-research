@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:05:57+00:00",
+  "url": "https://registry.npmjs.org/%40fontsource%2Finter/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@fontsource/inter",
+    "repository": {
+      "url": "git+https://github.com/fontsource/font-files.git",
+      "type": "git",
+      "directory": "fonts/google/inter"
+    },
+    "homepage": "https://fontsource.org/fonts/inter"
+  },
+  "note": "network"
+}

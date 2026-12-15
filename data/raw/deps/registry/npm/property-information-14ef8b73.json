@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:05+00:00",
+  "url": "https://registry.npmjs.org/property-information/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "property-information",
+    "repository": {
+      "url": "git+https://github.com/wooorm/property-information.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/wooorm/property-information#readme"
+  },
+  "note": "network"
+}

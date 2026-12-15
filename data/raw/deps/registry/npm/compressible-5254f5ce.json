@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:33+00:00",
+  "url": "https://registry.npmjs.org/compressible/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "compressible",
+    "repository": {
+      "url": "git+https://github.com/jshttp/compressible.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jshttp/compressible#readme"
+  },
+  "note": "network"
+}

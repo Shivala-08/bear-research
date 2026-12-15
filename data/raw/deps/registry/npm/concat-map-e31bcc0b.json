@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:34+00:00",
+  "url": "https://registry.npmjs.org/concat-map/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "concat-map",
+    "repository": {
+      "url": "git://github.com/ljharb/concat-map.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/ljharb/concat-map#readme"
+  },
+  "note": "network"
+}

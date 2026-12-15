@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:42+00:00",
+  "url": "https://registry.npmjs.org/focus-trap/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "focus-trap",
+    "repository": {
+      "url": "git+https://github.com/focus-trap/focus-trap.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/focus-trap/focus-trap#readme"
+  },
+  "note": "network"
+}

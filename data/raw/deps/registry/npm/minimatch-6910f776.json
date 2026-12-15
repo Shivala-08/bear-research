@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:57+00:00",
+  "url": "https://registry.npmjs.org/minimatch/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "minimatch",
+    "repository": {
+      "url": "git+ssh://git@github.com/isaacs/minimatch.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/isaacs/minimatch#readme"
+  },
+  "note": "network"
+}

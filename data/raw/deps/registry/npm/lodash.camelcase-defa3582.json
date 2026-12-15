@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:49+00:00",
+  "url": "https://registry.npmjs.org/lodash.camelcase/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "lodash.camelcase",
+    "repository": {
+      "url": "git+https://github.com/lodash/lodash.git",
+      "type": "git"
+    },
+    "homepage": "https://lodash.com/"
+  },
+  "note": "network"
+}

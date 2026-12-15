@@ -1,0 +1,22 @@
+{
+  "fetched_at": "2026-12-15T10:27:22+00:00",
+  "url": "https://pypi.org/pypi/griffe-typingdoc/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "griffe-typingdoc",
+      "project_urls": {
+        "Changelog": "https://mkdocstrings.github.io/griffe-typingdoc/changelog",
+        "Discussions": "https://github.com/mkdocstrings/griffe-typingdoc/discussions",
+        "Documentation": "https://mkdocstrings.github.io/griffe-typingdoc",
+        "Funding": "https://github.com/sponsors/pawamoy",
+        "Gitter": "https://gitter.im/mkdocstrings/griffe-typingdoc",
+        "Homepage": "https://mkdocstrings.github.io/griffe-typingdoc",
+        "Issues": "https://github.com/mkdocstrings/griffe-typingdoc/issues",
+        "Repository": "https://github.com/mkdocstrings/griffe-typingdoc"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

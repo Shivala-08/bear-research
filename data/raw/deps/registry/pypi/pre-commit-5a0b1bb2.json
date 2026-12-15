@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:38+00:00",
+  "url": "https://pypi.org/pypi/pre-commit/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pre-commit",
+      "project_urls": {
+        "Homepage": "https://github.com/pre-commit/pre-commit"
+      },
+      "home_page": "https://github.com/pre-commit/pre-commit"
+    }
+  },
+  "note": "network"
+}

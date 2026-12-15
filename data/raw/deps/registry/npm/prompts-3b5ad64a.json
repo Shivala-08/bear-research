@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:04+00:00",
+  "url": "https://registry.npmjs.org/prompts/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "prompts",
+    "repository": {
+      "url": "git+https://github.com/terkelg/prompts.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/terkelg/prompts#readme"
+  },
+  "note": "network"
+}

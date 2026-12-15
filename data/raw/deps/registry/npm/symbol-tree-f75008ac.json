@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:03+00:00",
+  "url": "https://registry.npmjs.org/symbol-tree/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "symbol-tree",
+    "repository": {
+      "url": "git+https://github.com/jsdom/js-symbol-tree.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jsdom/js-symbol-tree#symbol-tree"
+  },
+  "note": "network"
+}

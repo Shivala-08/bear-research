@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:53+00:00",
+  "url": "https://registry.npmjs.org/playwright-core/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "playwright-core",
+    "repository": {
+      "url": "git+https://github.com/microsoft/playwright.git",
+      "type": "git"
+    },
+    "homepage": "https://playwright.dev"
+  },
+  "note": "network"
+}

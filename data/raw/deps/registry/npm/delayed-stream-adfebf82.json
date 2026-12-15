@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:35+00:00",
+  "url": "https://registry.npmjs.org/delayed-stream/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "delayed-stream",
+    "repository": {
+      "url": "git://github.com/felixge/node-delayed-stream.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/felixge/node-delayed-stream"
+  },
+  "note": "network"
+}

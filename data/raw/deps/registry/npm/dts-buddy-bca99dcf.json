@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:36+00:00",
+  "url": "https://registry.npmjs.org/dts-buddy/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "dts-buddy",
+    "repository": {
+      "url": "git+https://github.com/sveltejs/dts-buddy.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sveltejs/dts-buddy#readme"
+  },
+  "note": "network"
+}

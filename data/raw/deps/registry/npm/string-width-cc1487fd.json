@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:13+00:00",
+  "url": "https://registry.npmjs.org/string-width/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "string-width",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/string-width.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/string-width#readme"
+  },
+  "note": "network"
+}

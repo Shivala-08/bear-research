@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:27+00:00",
+  "url": "https://registry.npmjs.org/%40unrs%2Fresolver-binding-linux-riscv64-musl/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@unrs/resolver-binding-linux-riscv64-musl",
+    "repository": {
+      "url": "git+https://github.com/unrs/unrs-resolver.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/unrs/unrs-resolver"
+  },
+  "note": "network"
+}

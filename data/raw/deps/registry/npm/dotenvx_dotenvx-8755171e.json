@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:05:53+00:00",
+  "url": "https://registry.npmjs.org/%40dotenvx%2Fdotenvx/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@dotenvx/dotenvx",
+    "repository": {
+      "url": "git+https://github.com/dotenvx/dotenvx.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/dotenvx/dotenvx"
+  },
+  "note": "network"
+}

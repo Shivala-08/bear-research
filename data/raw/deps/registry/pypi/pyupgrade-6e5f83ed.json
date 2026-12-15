@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:42+00:00",
+  "url": "https://pypi.org/pypi/pyupgrade/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pyupgrade",
+      "project_urls": {
+        "Homepage": "https://github.com/asottile/pyupgrade"
+      },
+      "home_page": "https://github.com/asottile/pyupgrade"
+    }
+  },
+  "note": "network"
+}

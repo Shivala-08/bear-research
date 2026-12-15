@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:06+00:00",
+  "url": "https://registry.npmjs.org/vite-plugin-inspect/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "vite-plugin-inspect",
+    "repository": {
+      "url": "git+https://github.com/antfu-collective/vite-plugin-inspect.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/antfu-collective/vite-plugin-inspect#readme"
+  },
+  "note": "network"
+}

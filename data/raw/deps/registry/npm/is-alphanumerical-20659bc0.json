@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:49+00:00",
+  "url": "https://registry.npmjs.org/is-alphanumerical/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-alphanumerical",
+    "repository": {
+      "url": "git+https://github.com/wooorm/is-alphanumerical.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/wooorm/is-alphanumerical#readme"
+  },
+  "note": "network"
+}

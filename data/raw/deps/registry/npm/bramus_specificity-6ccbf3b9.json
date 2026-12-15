@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:04+00:00",
+  "url": "https://registry.npmjs.org/%40bramus%2Fspecificity/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@bramus/specificity",
+    "repository": {
+      "url": "git+https://github.com/bramus/specificity.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/bramus/specificity#readme"
+  },
+  "note": "network"
+}

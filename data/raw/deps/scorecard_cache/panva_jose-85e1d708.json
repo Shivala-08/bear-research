@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:08:45+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/panva/jose",
+  "http_status": 200,
+  "score": 8.1,
+  "status": "found",
+  "date": "2026-11-30",
+  "scorecard_version": "v5.7.0",
+  "error": ""
+}

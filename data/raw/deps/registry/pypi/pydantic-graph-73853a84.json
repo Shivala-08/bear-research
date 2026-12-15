@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:39+00:00",
+  "url": "https://pypi.org/pypi/pydantic-graph/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pydantic-graph",
+      "project_urls": {
+        "Changelog": "https://github.com/pydantic/pydantic-ai/releases",
+        "Documentation": "https://pydantic.dev/docs/ai/graph/graph/",
+        "Homepage": "https://pydantic.dev/docs/ai/graph/graph/",
+        "Source": "https://github.com/pydantic/pydantic-ai"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:39+00:00",
+  "url": "https://registry.npmjs.org/esprima/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "esprima",
+    "repository": {
+      "url": "git+https://github.com/jquery/esprima.git",
+      "type": "git"
+    },
+    "homepage": "http://esprima.org"
+  },
+  "note": "network"
+}

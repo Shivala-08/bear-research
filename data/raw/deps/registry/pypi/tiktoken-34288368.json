@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:51+00:00",
+  "url": "https://pypi.org/pypi/tiktoken/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "tiktoken",
+      "project_urls": {
+        "changelog": "https://github.com/openai/tiktoken/blob/main/CHANGELOG.md",
+        "homepage": "https://github.com/openai/tiktoken",
+        "repository": "https://github.com/openai/tiktoken"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

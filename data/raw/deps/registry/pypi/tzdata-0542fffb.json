@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:53+00:00",
+  "url": "https://pypi.org/pypi/tzdata/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "tzdata",
+      "project_urls": {
+        "Bug Reports": "https://github.com/python/tzdata/issues",
+        "Documentation": "https://tzdata.python.org",
+        "Homepage": "https://github.com/python/tzdata",
+        "Source": "https://github.com/python/tzdata"
+      },
+      "home_page": "https://github.com/python/tzdata"
+    }
+  },
+  "note": "network"
+}

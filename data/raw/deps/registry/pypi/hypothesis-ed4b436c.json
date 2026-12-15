@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:27:32+00:00",
+  "url": "https://pypi.org/pypi/hypothesis/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "hypothesis",
+      "project_urls": {
+        "changelog": "https://hypothesis.readthedocs.io/en/latest/changelog.html",
+        "documentation": "https://hypothesis.readthedocs.io",
+        "homepage": "https://hypothesis.works",
+        "issues": "https://github.com/HypothesisWorks/hypothesis/issues",
+        "source": "https://github.com/HypothesisWorks/hypothesis"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:06+00:00",
+  "url": "https://registry.npmjs.org/%40octokit%2Fopenapi-types/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@octokit/openapi-types",
+    "repository": {
+      "url": "git+https://github.com/octokit/openapi-types.ts.git",
+      "type": "git",
+      "directory": "packages/openapi-types"
+    },
+    "homepage": "https://github.com/octokit/openapi-types.ts#readme"
+  },
+  "note": "network"
+}

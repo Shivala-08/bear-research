@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:31+00:00",
+  "url": "https://registry.npmjs.org/aria-query/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "aria-query",
+    "repository": {
+      "url": "git+https://github.com/A11yance/aria-query.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/A11yance/aria-query#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,11 @@
+{
+  "fetched_at": "2026-12-15T10:06:05+00:00",
+  "url": "https://registry.npmjs.org/%40nodelib%2Ffs.scandir/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@nodelib/fs.scandir",
+    "repository": "https://github.com/nodelib/nodelib/tree/master/packages/fs/fs.scandir",
+    "homepage": null
+  },
+  "note": "network"
+}

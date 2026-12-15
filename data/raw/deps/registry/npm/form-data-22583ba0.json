@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:42+00:00",
+  "url": "https://registry.npmjs.org/form-data/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "form-data",
+    "repository": {
+      "url": "git://github.com/form-data/form-data.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/form-data/form-data#readme"
+  },
+  "note": "network"
+}

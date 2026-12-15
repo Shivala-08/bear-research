@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:07:26+00:00",
+  "url": "https://pypi.org/pypi/click-didyoumean/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "click-didyoumean",
+      "project_urls": {
+        "Homepage": "https://github.com/click-contrib/click-didyoumean",
+        "Repository": "https://github.com/click-contrib/click-didyoumean"
+      },
+      "home_page": "https://github.com/click-contrib/click-didyoumean"
+    }
+  },
+  "note": "network"
+}

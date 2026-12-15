@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:42+00:00",
+  "url": "https://pypi.org/pypi/pywin32-ctypes/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pywin32-ctypes",
+      "project_urls": {
+        "Homepage": "https://github.com/enthought/pywin32-ctypes"
+      },
+      "home_page": "https://github.com/enthought/pywin32-ctypes"
+    }
+  },
+  "note": "network"
+}

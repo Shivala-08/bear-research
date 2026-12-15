@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:48+00:00",
+  "url": "https://registry.npmjs.org/import-fresh/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "import-fresh",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/import-fresh.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/import-fresh#readme"
+  },
+  "note": "network"
+}

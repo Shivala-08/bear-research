@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:19+00:00",
+  "url": "https://registry.npmjs.org/universal-user-agent/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "universal-user-agent",
+    "repository": {
+      "url": "git+https://github.com/gr2m/universal-user-agent.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/gr2m/universal-user-agent#readme"
+  },
+  "note": "network"
+}

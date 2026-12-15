@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:52+00:00",
+  "url": "https://pypi.org/pypi/tokenize-rt/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "tokenize-rt",
+      "project_urls": {
+        "Homepage": "https://github.com/asottile/tokenize-rt"
+      },
+      "home_page": "https://github.com/asottile/tokenize-rt"
+    }
+  },
+  "note": "network"
+}

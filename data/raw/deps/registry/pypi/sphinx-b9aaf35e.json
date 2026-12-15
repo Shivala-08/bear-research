@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:07:56+00:00",
+  "url": "https://pypi.org/pypi/sphinx/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "Sphinx",
+      "project_urls": {
+        "Changelog": "https://www.sphinx-doc.org/en/master/changes.html",
+        "Code": "https://github.com/sphinx-doc/sphinx",
+        "Documentation": "https://www.sphinx-doc.org/",
+        "Download": "https://pypi.org/project/Sphinx/",
+        "Homepage": "https://www.sphinx-doc.org/",
+        "Issue tracker": "https://github.com/sphinx-doc/sphinx/issues"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

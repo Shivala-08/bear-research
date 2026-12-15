@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:27:37+00:00",
+  "url": "https://pypi.org/pypi/playwright/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "playwright",
+      "project_urls": {
+        "Release notes": "https://github.com/microsoft/playwright-python/releases",
+        "homepage": "https://github.com/Microsoft/playwright-python"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

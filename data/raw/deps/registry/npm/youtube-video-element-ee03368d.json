@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:24+00:00",
+  "url": "https://registry.npmjs.org/youtube-video-element/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "youtube-video-element",
+    "repository": {
+      "url": "git+https://github.com/muxinc/media-elements.git",
+      "type": "git",
+      "directory": "packages/youtube-video-element"
+    },
+    "homepage": "https://github.com/muxinc/youtube-video-element#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:30+00:00",
+  "url": "https://pypi.org/pypi/identify/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "identify",
+      "project_urls": {
+        "Homepage": "https://github.com/pre-commit/identify"
+      },
+      "home_page": "https://github.com/pre-commit/identify"
+    }
+  },
+  "note": "network"
+}

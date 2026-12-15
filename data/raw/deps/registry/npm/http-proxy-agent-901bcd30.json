@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:43+00:00",
+  "url": "https://registry.npmjs.org/http-proxy-agent/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "http-proxy-agent",
+    "repository": {
+      "url": "git+https://github.com/TooTallNate/proxy-agents.git",
+      "type": "git",
+      "directory": "packages/http-proxy-agent"
+    },
+    "homepage": "https://github.com/TooTallNate/proxy-agents#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:51+00:00",
+  "url": "https://registry.npmjs.org/natural-compare/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "natural-compare",
+    "repository": {
+      "url": "git://github.com/litejs/natural-compare-lite.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/litejs/natural-compare-lite#readme"
+  },
+  "note": "network"
+}

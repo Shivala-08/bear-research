@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:08+00:00",
+  "url": "https://registry.npmjs.org/%40emnapi%2Fwasi-threads/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@emnapi/wasi-threads",
+    "repository": {
+      "url": "git+https://github.com/toyobayashi/emnapi.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/toyobayashi/emnapi#readme"
+  },
+  "note": "network"
+}

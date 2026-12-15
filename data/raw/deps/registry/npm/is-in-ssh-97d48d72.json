@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:50+00:00",
+  "url": "https://registry.npmjs.org/is-in-ssh/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-in-ssh",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/is-in-ssh.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/is-in-ssh#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:07+00:00",
+  "url": "https://registry.npmjs.org/%40open-draft%2Flogger/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@open-draft/logger",
+    "repository": {
+      "url": "git+https://github.com/open-draft/logger.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/open-draft/logger#readme"
+  },
+  "note": "network"
+}

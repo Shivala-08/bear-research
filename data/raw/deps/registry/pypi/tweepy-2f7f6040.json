@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:52+00:00",
+  "url": "https://pypi.org/pypi/tweepy/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "tweepy",
+      "project_urls": {
+        "Code": "https://github.com/tweepy/tweepy",
+        "Documentation": "https://docs.tweepy.org",
+        "Homepage": "https://tweepy.org",
+        "Issue tracker": "https://github.com/tweepy/tweepy/issues"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

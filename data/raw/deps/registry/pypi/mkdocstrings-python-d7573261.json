@@ -1,0 +1,22 @@
+{
+  "fetched_at": "2026-12-15T10:27:30+00:00",
+  "url": "https://pypi.org/pypi/mkdocstrings-python/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "mkdocstrings-python",
+      "project_urls": {
+        "Changelog": "https://mkdocstrings.github.io/python/changelog",
+        "Discussions": "https://github.com/mkdocstrings/python/discussions",
+        "Documentation": "https://mkdocstrings.github.io/python",
+        "Funding": "https://github.com/sponsors/pawamoy",
+        "Gitter": "https://gitter.im/mkdocstrings/python",
+        "Homepage": "https://mkdocstrings.github.io/python",
+        "Issues": "https://github.com/mkdocstrings/python/issues",
+        "Repository": "https://github.com/mkdocstrings/python"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

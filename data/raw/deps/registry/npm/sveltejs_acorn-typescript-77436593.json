@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:20+00:00",
+  "url": "https://registry.npmjs.org/%40sveltejs%2Facorn-typescript/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@sveltejs/acorn-typescript",
+    "repository": {
+      "url": "git+https://github.com/sveltejs/acorn-typescript.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sveltejs/acorn-typescript#readme"
+  },
+  "note": "network"
+}

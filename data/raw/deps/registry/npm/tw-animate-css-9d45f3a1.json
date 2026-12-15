@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:18+00:00",
+  "url": "https://registry.npmjs.org/tw-animate-css/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "tw-animate-css",
+    "repository": {
+      "url": "git+https://github.com/Wombosvideo/tw-animate-css.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/Wombosvideo/tw-animate-css#readme"
+  },
+  "note": "network"
+}

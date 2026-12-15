@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:26+00:00",
+  "url": "https://pypi.org/pypi/cfgv/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "cfgv",
+      "project_urls": {
+        "Homepage": "https://github.com/asottile/cfgv"
+      },
+      "home_page": "https://github.com/asottile/cfgv"
+    }
+  },
+  "note": "network"
+}

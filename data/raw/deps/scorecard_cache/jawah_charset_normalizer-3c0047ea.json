@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:08:29+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/jawah/charset_normalizer",
+  "http_status": 200,
+  "score": 9,
+  "status": "found",
+  "date": "2026-12-15T07:29:57Z",
+  "scorecard_version": "v5.3.0",
+  "error": ""
+}

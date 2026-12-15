@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:59+00:00",
+  "url": "https://registry.npmjs.org/native-promise-only/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "native-promise-only",
+    "repository": {
+      "url": "git://github.com/getify/native-promise-only.git",
+      "type": "git"
+    },
+    "homepage": "http://github.com/getify/native-promise-only"
+  },
+  "note": "network"
+}

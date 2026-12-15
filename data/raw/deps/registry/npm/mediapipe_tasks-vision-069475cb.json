@@ -1,0 +1,11 @@
+{
+  "fetched_at": "2026-12-15T10:06:02+00:00",
+  "url": "https://registry.npmjs.org/%40mediapipe%2Ftasks-vision/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@mediapipe/tasks-vision",
+    "repository": null,
+    "homepage": "http://mediapipe.dev"
+  },
+  "note": "network"
+}

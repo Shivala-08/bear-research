@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:04+00:00",
+  "url": "https://registry.npmjs.org/%40asamuzakjp%2Fcss-color/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@asamuzakjp/css-color",
+    "repository": {
+      "url": "git+https://github.com/asamuzaK/cssColor.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/asamuzaK/cssColor#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:05:46+00:00",
+  "url": "https://registry.npmjs.org/%40algolia%2Fclient-abtesting/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@algolia/client-abtesting",
+    "repository": {
+      "url": "git+https://github.com/algolia/algoliasearch-client-javascript.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/algolia/algoliasearch-client-javascript/tree/main/packages/client-abtesting#readme"
+  },
+  "note": "network"
+}

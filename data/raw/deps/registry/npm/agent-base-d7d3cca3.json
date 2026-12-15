@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:22+00:00",
+  "url": "https://registry.npmjs.org/agent-base/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "agent-base",
+    "repository": {
+      "url": "git+https://github.com/TooTallNate/proxy-agents.git",
+      "type": "git",
+      "directory": "packages/agent-base"
+    },
+    "homepage": "https://github.com/TooTallNate/proxy-agents#readme"
+  },
+  "note": "network"
+}

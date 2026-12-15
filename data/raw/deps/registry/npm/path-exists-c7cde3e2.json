@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:53+00:00",
+  "url": "https://registry.npmjs.org/path-exists/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "path-exists",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/path-exists.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/path-exists#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:36+00:00",
+  "url": "https://registry.npmjs.org/devalue/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "devalue",
+    "repository": {
+      "url": "git+https://github.com/sveltejs/devalue.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sveltejs/devalue#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:05:49+00:00",
+  "url": "https://registry.npmjs.org/%40babel%2Fhelper-compilation-targets/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@babel/helper-compilation-targets",
+    "repository": {
+      "url": "git+https://github.com/babel/babel.git",
+      "type": "git",
+      "directory": "packages/babel-helper-compilation-targets"
+    },
+    "homepage": "https://github.com/babel/babel#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:55+00:00",
+  "url": "https://registry.npmjs.org/pretty-bytes/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "pretty-bytes",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/pretty-bytes.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/pretty-bytes#readme"
+  },
+  "note": "network"
+}

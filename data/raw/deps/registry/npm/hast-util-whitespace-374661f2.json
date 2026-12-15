@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:46+00:00",
+  "url": "https://registry.npmjs.org/hast-util-whitespace/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "hast-util-whitespace",
+    "repository": {
+      "url": "git+https://github.com/syntax-tree/hast-util-whitespace.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/syntax-tree/hast-util-whitespace#readme"
+  },
+  "note": "network"
+}

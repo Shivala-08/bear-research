@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:42+00:00",
+  "url": "https://registry.npmjs.org/has-flag/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "has-flag",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/has-flag.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/has-flag#readme"
+  },
+  "note": "network"
+}

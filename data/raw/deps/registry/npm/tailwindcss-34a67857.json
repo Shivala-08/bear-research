@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:15+00:00",
+  "url": "https://registry.npmjs.org/tailwindcss/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "tailwindcss",
+    "repository": {
+      "url": "https://github.com/tailwindlabs/tailwindcss.git",
+      "type": "git",
+      "directory": "packages/tailwindcss"
+    },
+    "homepage": "https://tailwindcss.com"
+  },
+  "note": "network"
+}

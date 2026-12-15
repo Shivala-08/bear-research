@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:34+00:00",
+  "url": "https://registry.npmjs.org/dashjs/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "dashjs",
+    "repository": {
+      "url": "git+https://github.com/Dash-Industry-Forum/dash.js.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/Dash-Industry-Forum/dash.js#readme"
+  },
+  "note": "network"
+}

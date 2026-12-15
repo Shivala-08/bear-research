@@ -1,0 +1,362 @@
+{
+  "results": [
+    {
+      "source": {
+        "path": "/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__codebase-chunker.cdx.json",
+        "type": "sbom"
+      },
+      "packages": [
+        {
+          "package": {
+            "name": "@tweenjs/tween.js",
+            "version": "25.0.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40tweenjs/tween.js@25.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "accessor-fn",
+            "version": "1.5.3",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/accessor-fn@1.5.3"
+          }
+        },
+        {
+          "package": {
+            "name": "bezier-js",
+            "version": "6.1.4",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/bezier-js@6.1.4"
+          }
+        },
+        {
+          "package": {
+            "name": "canvas-color-tracker",
+            "version": "1.3.2",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/canvas-color-tracker@1.3.2"
+          }
+        },
+        {
+          "package": {
+            "name": "codegraph-frontend",
+            "version": "0.1.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/codegraph-frontend@0.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-array",
+            "version": "3.2.4",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-array@3.2.4"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-binarytree",
+            "version": "1.0.2",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-binarytree@1.0.2"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-color",
+            "version": "3.1.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-color@3.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-dispatch",
+            "version": "3.0.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-dispatch@3.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-drag",
+            "version": "3.0.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-drag@3.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-ease",
+            "version": "3.0.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-ease@3.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-force-3d",
+            "version": "3.0.6",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-force-3d@3.0.6"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-format",
+            "version": "3.1.2",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-format@3.1.2"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-interpolate",
+            "version": "3.0.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-interpolate@3.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-octree",
+            "version": "1.1.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-octree@1.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-quadtree",
+            "version": "3.0.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-quadtree@3.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-scale",
+            "version": "4.0.2",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-scale@4.0.2"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-scale-chromatic",
+            "version": "3.1.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-scale-chromatic@3.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-selection",
+            "version": "3.0.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-selection@3.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-time",
+            "version": "3.1.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-time@3.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-time-format",
+            "version": "4.1.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-time-format@4.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-timer",
+            "version": "3.0.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-timer@3.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-transition",
+            "version": "3.0.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-transition@3.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "d3-zoom",
+            "version": "3.0.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/d3-zoom@3.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "float-tooltip",
+            "version": "1.7.5",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/float-tooltip@1.7.5"
+          }
+        },
+        {
+          "package": {
+            "name": "force-graph",
+            "version": "1.51.4",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/force-graph@1.51.4"
+          }
+        },
+        {
+          "package": {
+            "name": "index-array-by",
+            "version": "1.4.2",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/index-array-by@1.4.2"
+          }
+        },
+        {
+          "package": {
+            "name": "internmap",
+            "version": "2.0.3",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/internmap@2.0.3"
+          }
+        },
+        {
+          "package": {
+            "name": "jerrypick",
+            "version": "1.1.2",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/jerrypick@1.1.2"
+          }
+        },
+        {
+          "package": {
+            "name": "js-tokens",
+            "version": "4.0.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/js-tokens@4.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "kapsule",
+            "version": "1.16.3",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/kapsule@1.16.3"
+          }
+        },
+        {
+          "package": {
+            "name": "lodash-es",
+            "version": "4.18.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/lodash-es@4.18.1"
+          }
+        },
+        {
+          "package": {
+            "name": "loose-envify",
+            "version": "1.4.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/loose-envify@1.4.0"
+          }
+        },
+        {
+          "package": {
+            "name": "object-assign",
+            "version": "4.1.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/object-assign@4.1.1"
+          }
+        },
+        {
+          "package": {
+            "name": "preact",
+            "version": "10.29.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/preact@10.29.8"
+          }
+        },
+        {
+          "package": {
+            "name": "prop-types",
+            "version": "15.8.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/prop-types@15.8.1"
+          }
+        },
+        {
+          "package": {
+            "name": "react",
+            "version": "18.3.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/react@18.3.1"
+          }
+        },
+        {
+          "package": {
+            "name": "react-dom",
+            "version": "18.3.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/react-dom@18.3.1"
+          }
+        },
+        {
+          "package": {
+            "name": "react-force-graph-2d",
+            "version": "1.29.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/react-force-graph-2d@1.29.1"
+          }
+        },
+        {
+          "package": {
+            "name": "react-is",
+            "version": "16.13.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/react-is@16.13.1"
+          }
+        },
+        {
+          "package": {
+            "name": "react-kapsule",
+            "version": "2.6.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/react-kapsule@2.6.0"
+          }
+        },
+        {
+          "package": {
+            "name": "scheduler",
+            "version": "0.23.2",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/scheduler@0.23.2"
+          }
+        },
+        {
+          "package": {
+            "name": "tinycolor2",
+            "version": "1.6.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/tinycolor2@1.6.0"
+          }
+        }
+      ]
+    }
+  ],
+  "experimental_config": {
+    "licenses": {
+      "summary": false,
+      "allowlist": null
+    }
+  }
+}

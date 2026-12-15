@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:07:40+00:00",
+  "url": "https://pypi.org/pypi/orjson/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "orjson",
+      "project_urls": {
+        "changelog": "https://github.com/ijl/orjson/blob/master/CHANGELOG.md",
+        "documentation": "https://github.com/ijl/orjson",
+        "source": "https://github.com/ijl/orjson"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

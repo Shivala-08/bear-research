@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:49+00:00",
+  "url": "https://registry.npmjs.org/is-decimal/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-decimal",
+    "repository": {
+      "url": "git+https://github.com/wooorm/is-decimal.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/wooorm/is-decimal#readme"
+  },
+  "note": "network"
+}

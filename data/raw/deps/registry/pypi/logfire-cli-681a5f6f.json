@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:26+00:00",
+  "url": "https://pypi.org/pypi/logfire-cli/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "logfire-cli",
+      "project_urls": {
+        "Documentation": "https://pydantic.dev/docs/logfire/",
+        "Homepage": "https://pydantic.dev/logfire",
+        "Source": "https://github.com/pydantic/logfire-cli"
+      },
+      "home_page": "https://pydantic.dev/logfire"
+    }
+  },
+  "note": "network"
+}

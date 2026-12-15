@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:34+00:00",
+  "url": "https://registry.npmjs.org/conventional-commits-filter/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "conventional-commits-filter",
+    "repository": {
+      "url": "https://github.com/conventional-changelog/conventional-changelog.git",
+      "type": "git",
+      "directory": "packages/conventional-commits-filter"
+    },
+    "homepage": "https://conventional-changelog.js.org/commits-filter/"
+  },
+  "note": "network"
+}

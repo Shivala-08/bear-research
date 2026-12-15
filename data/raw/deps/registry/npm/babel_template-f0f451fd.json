@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:05:52+00:00",
+  "url": "https://registry.npmjs.org/%40babel%2Ftemplate/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@babel/template",
+    "repository": {
+      "url": "git+https://github.com/babel/babel.git",
+      "type": "git",
+      "directory": "packages/babel-template"
+    },
+    "homepage": "https://babel.dev/docs/en/next/babel-template"
+  },
+  "note": "network"
+}

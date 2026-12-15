@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:27:34+00:00",
+  "url": "https://pypi.org/pypi/opentelemetry-util-http/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "opentelemetry-util-http",
+      "project_urls": {
+        "Homepage": "https://github.com/open-telemetry/opentelemetry-python-contrib/tree/main/util/opentelemetry-util-http",
+        "Repository": "https://github.com/open-telemetry/opentelemetry-python-contrib"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

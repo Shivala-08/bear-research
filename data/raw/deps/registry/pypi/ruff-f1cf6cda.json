@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:07:54+00:00",
+  "url": "https://pypi.org/pypi/ruff/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "ruff",
+      "project_urls": {
+        "Changelog": "https://github.com/astral-sh/ruff/blob/main/CHANGELOG.md",
+        "Documentation": "https://docs.astral.sh/ruff/",
+        "Homepage": "https://docs.astral.sh/ruff",
+        "Repository": "https://github.com/astral-sh/ruff"
+      },
+      "home_page": "https://docs.astral.sh/ruff"
+    }
+  },
+  "note": "network"
+}

@@ -1,0 +1,11 @@
+{
+  "fetched_at": "2026-12-15T10:06:28+00:00",
+  "url": "https://registry.npmjs.org/client-only/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "client-only",
+    "repository": null,
+    "homepage": "https://reactjs.org/"
+  },
+  "note": "network"
+}

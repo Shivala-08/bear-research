@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:08+00:00",
+  "url": "https://registry.npmjs.org/xmlchars/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "xmlchars",
+    "repository": {
+      "url": "git+https://github.com/lddubeau/xmlchars.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/lddubeau/xmlchars#readme"
+  },
+  "note": "network"
+}

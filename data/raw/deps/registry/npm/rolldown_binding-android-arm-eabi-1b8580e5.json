@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:15+00:00",
+  "url": "https://registry.npmjs.org/%40rolldown%2Fbinding-android-arm-eabi/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@rolldown/binding-android-arm-eabi",
+    "repository": {
+      "url": "git+https://github.com/rolldown/rolldown.git",
+      "type": "git",
+      "directory": "packages/rolldown"
+    },
+    "homepage": "https://rolldown.rs/"
+  },
+  "note": "network"
+}

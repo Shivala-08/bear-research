@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:57+00:00",
+  "url": "https://registry.npmjs.org/punycode/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "punycode",
+    "repository": {
+      "url": "git+https://github.com/mathiasbynens/punycode.js.git",
+      "type": "git"
+    },
+    "homepage": "https://mths.be/punycode"
+  },
+  "note": "network"
+}

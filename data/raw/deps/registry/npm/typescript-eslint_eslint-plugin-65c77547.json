@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:24+00:00",
+  "url": "https://registry.npmjs.org/%40typescript-eslint%2Feslint-plugin/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@typescript-eslint/eslint-plugin",
+    "repository": {
+      "url": "https://github.com/typescript-eslint/typescript-eslint.git",
+      "type": "git",
+      "directory": "packages/eslint-plugin"
+    },
+    "homepage": "https://typescript-eslint.io/packages/eslint-plugin/"
+  },
+  "note": "network"
+}

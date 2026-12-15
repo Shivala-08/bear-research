@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-15T15:30:21+05:30",
+  "repo": {
+    "name": "github.com/Shivala-08/deploy-forge",
+    "commit": "f221d9e0b63ba8cff3f3fd4990414c3ce3b5d75c"
+  },
+  "scorecard": {
+    "version": "v5.7.0",
+    "commit": "d7552fb3cdc05e9f6426177d3328887304fce554"
+  },
+  "score": 2.6,
+  "checks": [
+    {
+      "details": null,
+      "score": 10,
+      "reason": "no binaries found in the repo",
+      "name": "Binary-Artifacts",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts",
+        "short": "Determines if the project has generated executable (binary) artifacts in the source repository."
+      }
+    },
+    {
+      "details": null,
+      "score": -1,
+      "reason": "no pull request found",
+      "name": "CI-Tests",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#ci-tests",
+        "short": "Determines if the project runs tests before pull requests are merged."
+      }
+    },
+    {
+      "details": null,
+      "score": 0,
+      "reason": "Found 0/30 approved changesets -- score normalized to 0",
+      "name": "Code-Review",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review",
+        "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged."
+      }
+    },
+    {
+      "details": [
+        "Info: security policy file detected: docs/security.md:1",
+        "Warn: no linked content found",
+        "Info: Found disclosure, vulnerability, and/or timelines in security policy: docs/security.md:1",
+        "Info: Found text in security policy: docs/security.md:1"
+      ],
+      "score": 4,
+      "reason": "security policy file detected",
+      "name": "Security-Policy",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy",
+        "short": "Determines if the project has published a security policy."
+      }
+    }
+  ]
+}

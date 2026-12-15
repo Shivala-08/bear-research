@@ -1,0 +1,13 @@
+{
+  "fetched_at": "2026-12-15T10:27:26+00:00",
+  "url": "https://pypi.org/pypi/logfire-api/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "logfire-api",
+      "project_urls": null,
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

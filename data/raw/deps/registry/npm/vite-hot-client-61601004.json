@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:06+00:00",
+  "url": "https://registry.npmjs.org/vite-hot-client/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "vite-hot-client",
+    "repository": {
+      "url": "git+https://github.com/antfu/vite-hot-client.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/antfu/vite-hot-client#readme"
+  },
+  "note": "network"
+}

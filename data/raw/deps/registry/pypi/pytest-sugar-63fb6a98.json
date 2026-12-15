@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:27:42+00:00",
+  "url": "https://pypi.org/pypi/pytest-sugar/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pytest-sugar",
+      "project_urls": {
+        "Homepage": "https://github.com/Teemu/pytest-sugar",
+        "Issue Tracker": "https://github.com/Teemu/pytest-sugar/issues"
+      },
+      "home_page": "https://github.com/Teemu/pytest-sugar"
+    }
+  },
+  "note": "network"
+}

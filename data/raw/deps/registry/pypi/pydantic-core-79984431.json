@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:07:57+00:00",
+  "url": "https://pypi.org/pypi/pydantic-core/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pydantic_core",
+      "project_urls": {
+        "Funding": "https://github.com/sponsors/samuelcolvin",
+        "Homepage": "https://github.com/pydantic",
+        "Source": "https://github.com/pydantic/pydantic/tree/main/pydantic-core"
+      },
+      "home_page": "https://github.com/pydantic/pydantic"
+    }
+  },
+  "note": "network"
+}

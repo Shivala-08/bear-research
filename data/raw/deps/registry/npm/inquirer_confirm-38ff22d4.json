@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:01+00:00",
+  "url": "https://registry.npmjs.org/%40inquirer%2Fconfirm/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@inquirer/confirm",
+    "repository": {
+      "url": "git+https://github.com/SBoudrias/Inquirer.js.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/SBoudrias/Inquirer.js/blob/HEAD/packages/confirm/README.md"
+  },
+  "note": "network"
+}

@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:29+00:00",
+  "url": "https://pypi.org/pypi/mkdocs-get-deps/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "mkdocs-get-deps",
+      "project_urls": {
+        "History": "https://github.com/mkdocs/get-deps/releases",
+        "Issues": "https://github.com/mkdocs/get-deps/issues",
+        "Source": "https://github.com/mkdocs/get-deps"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:09+00:00",
+  "url": "https://pypi.org/pypi/ansi2html/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "ansi2html",
+      "project_urls": {
+        "changelog": "https://github.com/pycontribs/ansi2html/releases",
+        "documentation": "https://ansi2html.readthedocs.io/",
+        "homepage": "https://github.com/pycontribs/ansi2html",
+        "repository": "https://github.com/pycontribs/ansi2html"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

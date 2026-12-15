@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:50+00:00",
+  "url": "https://registry.npmjs.org/marked/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "marked",
+    "repository": {
+      "url": "git+https://github.com/markedjs/marked.git",
+      "type": "git"
+    },
+    "homepage": "https://marked.js.org"
+  },
+  "note": "network"
+}

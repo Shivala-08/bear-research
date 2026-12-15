@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:15+00:00",
+  "url": "https://pypi.org/pypi/dnspython/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "dnspython",
+      "project_urls": {
+        "documentation": "https://dnspython.readthedocs.io/en/stable/",
+        "homepage": "https://www.dnspython.org",
+        "issues": "https://github.com/rthalley/dnspython/issues",
+        "repository": "https://github.com/rthalley/dnspython.git"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

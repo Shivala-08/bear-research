@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:24+00:00",
+  "url": "https://registry.npmjs.org/bcp-47-normalize/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "bcp-47-normalize",
+    "repository": {
+      "url": "git+https://github.com/wooorm/bcp-47-normalize.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/wooorm/bcp-47-normalize#readme"
+  },
+  "note": "network"
+}

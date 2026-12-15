@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:08+00:00",
+  "url": "https://registry.npmjs.org/yaml/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "yaml",
+    "repository": {
+      "url": "git+https://github.com/eemeli/yaml.git",
+      "type": "git"
+    },
+    "homepage": "https://eemeli.org/yaml/"
+  },
+  "note": "network"
+}

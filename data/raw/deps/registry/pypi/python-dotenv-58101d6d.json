@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:41+00:00",
+  "url": "https://pypi.org/pypi/python-dotenv/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "python-dotenv",
+      "project_urls": {
+        "Source": "https://github.com/theskumar/python-dotenv"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

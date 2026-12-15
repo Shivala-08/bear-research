@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:47+00:00",
+  "url": "https://registry.npmjs.org/hookable/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "hookable",
+    "repository": {
+      "url": "unjs/hookable",
+      "type": "git"
+    },
+    "homepage": null
+  },
+  "note": "network"
+}

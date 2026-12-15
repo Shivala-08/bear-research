@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:58+00:00",
+  "url": "https://registry.npmjs.org/readdirp/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "readdirp",
+    "repository": {
+      "url": "git+https://github.com/paulmillr/readdirp.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/paulmillr/readdirp"
+  },
+  "note": "network"
+}

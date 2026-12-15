@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:59+00:00",
+  "url": "https://registry.npmjs.org/rollup-plugin-dts/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "rollup-plugin-dts",
+    "repository": {
+      "url": "git+https://github.com/Swatinem/rollup-plugin-dts.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/Swatinem/rollup-plugin-dts#readme"
+  },
+  "note": "network"
+}

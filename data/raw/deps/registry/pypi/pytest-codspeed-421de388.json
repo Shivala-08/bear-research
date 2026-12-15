@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:41+00:00",
+  "url": "https://pypi.org/pypi/pytest-codspeed/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pytest-codspeed",
+      "project_urls": {
+        "Documentation": "https://codspeed.io/docs/reference/pytest-codspeed",
+        "Homepage": "https://codspeed.io/",
+        "Source": "https://github.com/CodSpeedHQ/pytest-codspeed"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

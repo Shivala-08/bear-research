@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:07+00:00",
+  "url": "https://registry.npmjs.org/regex-recursion/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "regex-recursion",
+    "repository": {
+      "url": "git+https://github.com/slevithan/regex-recursion.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/slevithan/regex-recursion#readme"
+  },
+  "note": "network"
+}

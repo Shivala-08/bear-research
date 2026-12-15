@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:53+00:00",
+  "url": "https://registry.npmjs.org/json5/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "json5",
+    "repository": {
+      "url": "git+https://github.com/json5/json5.git",
+      "type": "git"
+    },
+    "homepage": "http://json5.org/"
+  },
+  "note": "network"
+}

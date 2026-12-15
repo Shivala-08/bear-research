@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:04+00:00",
+  "url": "https://registry.npmjs.org/ts-api-utils/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "ts-api-utils",
+    "repository": {
+      "url": "git+https://github.com/JoshuaKGoldberg/ts-api-utils.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/JoshuaKGoldberg/ts-api-utils#readme"
+  },
+  "note": "network"
+}

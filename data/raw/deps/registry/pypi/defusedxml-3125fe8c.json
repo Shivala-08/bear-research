@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:27:13+00:00",
+  "url": "https://pypi.org/pypi/defusedxml/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "defusedxml",
+      "project_urls": {
+        "Download": "https://pypi.python.org/pypi/defusedxml",
+        "Homepage": "https://github.com/tiran/defusedxml"
+      },
+      "home_page": "https://github.com/tiran/defusedxml"
+    }
+  },
+  "note": "network"
+}

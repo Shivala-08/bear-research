@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:07:24+00:00",
+  "url": "https://pypi.org/pypi/async-timeout/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "async-timeout",
+      "project_urls": {
+        "CI: GitHub Actions": "https://github.com/aio-libs/async-timeout/actions",
+        "Chat: Gitter": "https://gitter.im/aio-libs/Lobby",
+        "Coverage: codecov": "https://codecov.io/github/aio-libs/async-timeout",
+        "GitHub: issues": "https://github.com/aio-libs/async-timeout/issues",
+        "GitHub: repo": "https://github.com/aio-libs/async-timeout",
+        "Homepage": "https://github.com/aio-libs/async-timeout"
+      },
+      "home_page": "https://github.com/aio-libs/async-timeout"
+    }
+  },
+  "note": "network"
+}

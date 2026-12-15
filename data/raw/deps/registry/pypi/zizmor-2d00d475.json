@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:58+00:00",
+  "url": "https://pypi.org/pypi/zizmor/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "zizmor",
+      "project_urls": {
+        "Documentation": "https://docs.zizmor.sh",
+        "Homepage": "https://docs.zizmor.sh",
+        "Source Code": "https://github.com/zizmorcore/zizmor"
+      },
+      "home_page": "https://docs.zizmor.sh"
+    }
+  },
+  "note": "network"
+}

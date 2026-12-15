@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:06+00:00",
+  "url": "https://registry.npmjs.org/%40octokit%2Frest/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@octokit/rest",
+    "repository": {
+      "url": "git+https://github.com/octokit/rest.js.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/octokit/rest.js#readme"
+  },
+  "note": "network"
+}

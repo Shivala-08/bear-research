@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:54+00:00",
+  "url": "https://registry.npmjs.org/polka/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "polka",
+    "repository": {
+      "url": "https://github.com/lukeed/polka.git",
+      "type": "git"
+    },
+    "homepage": null
+  },
+  "note": "network"
+}

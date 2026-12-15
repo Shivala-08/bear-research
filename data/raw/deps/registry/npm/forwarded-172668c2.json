@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:43+00:00",
+  "url": "https://registry.npmjs.org/forwarded/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "forwarded",
+    "repository": {
+      "url": "git+https://github.com/jshttp/forwarded.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jshttp/forwarded#readme"
+  },
+  "note": "network"
+}

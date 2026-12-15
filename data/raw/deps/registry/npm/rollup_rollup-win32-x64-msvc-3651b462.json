@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:12+00:00",
+  "url": "https://registry.npmjs.org/%40rollup%2Frollup-win32-x64-msvc/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@rollup/rollup-win32-x64-msvc",
+    "repository": {
+      "url": "git+https://github.com/rollup/rollup.git",
+      "type": "git"
+    },
+    "homepage": "https://rollupjs.org/"
+  },
+  "note": "network"
+}

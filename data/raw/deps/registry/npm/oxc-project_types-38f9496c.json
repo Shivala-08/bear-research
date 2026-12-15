@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:11+00:00",
+  "url": "https://registry.npmjs.org/%40oxc-project%2Ftypes/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@oxc-project/types",
+    "repository": {
+      "url": "git+https://github.com/oxc-project/oxc.git",
+      "type": "git",
+      "directory": "npm/oxc-types"
+    },
+    "homepage": "https://oxc.rs"
+  },
+  "note": "network"
+}

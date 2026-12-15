@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:49+00:00",
+  "url": "https://registry.npmjs.org/is-docker/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-docker",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/is-docker.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/is-docker#readme"
+  },
+  "note": "network"
+}

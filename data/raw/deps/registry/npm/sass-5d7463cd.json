@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:00+00:00",
+  "url": "https://registry.npmjs.org/sass/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "sass",
+    "repository": {
+      "url": "git+https://github.com/sass/dart-sass.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sass/dart-sass"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:19+00:00",
+  "url": "https://registry.npmjs.org/%40vercel%2Fanalytics/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@vercel/analytics",
+    "repository": {
+      "url": "git+https://github.com/vercel/analytics.git",
+      "directory": "packages/web"
+    },
+    "homepage": "https://github.com/vercel/analytics#readme"
+  },
+  "note": "network"
+}

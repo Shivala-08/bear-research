@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:15+00:00",
+  "url": "https://registry.npmjs.org/tiktok-video-element/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "tiktok-video-element",
+    "repository": {
+      "url": "git+https://github.com/muxinc/media-elements.git",
+      "type": "git",
+      "directory": "packages/tiktok-video-element"
+    },
+    "homepage": "https://github.com/muxinc/tiktok-video-element#readme"
+  },
+  "note": "network"
+}

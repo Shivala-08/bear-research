@@ -1,0 +1,50 @@
+{
+  "results": [
+    {
+      "source": {
+        "path": "/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/Shivala-08__context-shifter.cdx.json",
+        "type": "sbom"
+      },
+      "packages": [
+        {
+          "package": {
+            "name": "actions/checkout",
+            "version": "v6",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/actions/checkout@v6"
+          }
+        },
+        {
+          "package": {
+            "name": "actions/setup-node",
+            "version": "v6",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/actions/setup-node@v6"
+          }
+        },
+        {
+          "package": {
+            "name": "actions/upload-artifact",
+            "version": "v4",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/actions/upload-artifact@v4"
+          }
+        },
+        {
+          "package": {
+            "name": "context-shifter",
+            "version": "0.1.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/context-shifter@0.1.1"
+          }
+        }
+      ]
+    }
+  ],
+  "experimental_config": {
+    "licenses": {
+      "summary": false,
+      "allowlist": null
+    }
+  }
+}

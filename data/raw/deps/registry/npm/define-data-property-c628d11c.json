@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:36+00:00",
+  "url": "https://registry.npmjs.org/define-data-property/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "define-data-property",
+    "repository": {
+      "url": "git+https://github.com/ljharb/define-data-property.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/ljharb/define-data-property#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:43+00:00",
+  "url": "https://registry.npmjs.org/fraction.js/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "fraction.js",
+    "repository": {
+      "url": "git+ssh://git@github.com/rawify/Fraction.js.git",
+      "type": "git"
+    },
+    "homepage": "https://raw.org/article/rational-numbers-in-javascript/"
+  },
+  "note": "network"
+}

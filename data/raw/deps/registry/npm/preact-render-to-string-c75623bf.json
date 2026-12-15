@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:04+00:00",
+  "url": "https://registry.npmjs.org/preact-render-to-string/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "preact-render-to-string",
+    "repository": {
+      "url": "git+https://github.com/preactjs/preact-render-to-string.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/preactjs/preact-render-to-string"
+  },
+  "note": "network"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:21+00:00",
+  "url": "https://registry.npmjs.org/%40vueuse%2Fintegrations/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@vueuse/integrations",
+    "repository": {
+      "url": "git+https://github.com/vueuse/vueuse.git",
+      "type": "git",
+      "directory": "packages/integrations"
+    },
+    "homepage": "https://github.com/vueuse/vueuse/tree/main/packages/integrations#readme"
+  },
+  "note": "network"
+}

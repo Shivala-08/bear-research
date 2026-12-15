@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:25+00:00",
+  "url": "https://registry.npmjs.org/call-bind-apply-helpers/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "call-bind-apply-helpers",
+    "repository": {
+      "url": "git+https://github.com/ljharb/call-bind-apply-helpers.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/ljharb/call-bind-apply-helpers#readme"
+  },
+  "note": "network"
+}

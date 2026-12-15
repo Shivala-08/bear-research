@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:26+00:00",
+  "url": "https://registry.npmjs.org/%40unrs%2Fresolver-binding-darwin-x64/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@unrs/resolver-binding-darwin-x64",
+    "repository": {
+      "url": "git+https://github.com/unrs/unrs-resolver.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/unrs/unrs-resolver"
+  },
+  "note": "network"
+}

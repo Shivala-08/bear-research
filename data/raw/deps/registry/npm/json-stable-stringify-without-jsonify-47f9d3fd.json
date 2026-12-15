@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:45+00:00",
+  "url": "https://registry.npmjs.org/json-stable-stringify-without-jsonify/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "json-stable-stringify-without-jsonify",
+    "repository": {
+      "url": "git://github.com/samn/json-stable-stringify.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/samn/json-stable-stringify"
+  },
+  "note": "network"
+}

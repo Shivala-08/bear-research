@@ -1,0 +1,11 @@
+{
+  "fetched_at": "2026-12-15T10:26:13+00:00",
+  "url": "https://registry.npmjs.org/%40pnpm%2Fexe.android-arm64/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@pnpm/exe.android-arm64",
+    "repository": null,
+    "homepage": null
+  },
+  "note": "network"
+}

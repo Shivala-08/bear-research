@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:14+00:00",
+  "url": "https://registry.npmjs.org/swr/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "swr",
+    "repository": {
+      "url": "git+https://github.com/vercel/swr.git",
+      "type": "git"
+    },
+    "homepage": "https://swr.vercel.app"
+  },
+  "note": "network"
+}

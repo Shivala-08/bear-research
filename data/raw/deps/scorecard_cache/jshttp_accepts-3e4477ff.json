@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:08:30+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/jshttp/accepts",
+  "http_status": 200,
+  "score": 6.7,
+  "status": "found",
+  "date": "2026-07-06T22:37:05Z",
+  "scorecard_version": "v5.2.1",
+  "error": ""
+}

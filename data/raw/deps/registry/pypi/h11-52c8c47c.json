@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:29+00:00",
+  "url": "https://pypi.org/pypi/h11/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "h11",
+      "project_urls": {
+        "Homepage": "https://github.com/python-hyper/h11"
+      },
+      "home_page": "https://github.com/python-hyper/h11"
+    }
+  },
+  "note": "network"
+}

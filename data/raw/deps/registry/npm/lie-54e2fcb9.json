@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:53+00:00",
+  "url": "https://registry.npmjs.org/lie/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "lie",
+    "repository": {
+      "url": "git+https://github.com/calvinmetcalf/lie.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/calvinmetcalf/lie#readme"
+  },
+  "note": "network"
+}

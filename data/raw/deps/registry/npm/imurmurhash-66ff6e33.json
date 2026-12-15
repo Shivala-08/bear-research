@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:43+00:00",
+  "url": "https://registry.npmjs.org/imurmurhash/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "imurmurhash",
+    "repository": {
+      "url": "https://github.com/jensyt/imurmurhash-js",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jensyt/imurmurhash-js"
+  },
+  "note": "network"
+}

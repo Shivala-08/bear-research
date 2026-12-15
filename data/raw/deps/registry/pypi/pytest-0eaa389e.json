@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:07:41+00:00",
+  "url": "https://pypi.org/pypi/pytest/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pytest",
+      "project_urls": {
+        "Changelog": "https://docs.pytest.org/en/stable/changelog.html",
+        "Contact": "https://docs.pytest.org/en/stable/contact.html",
+        "Funding": "https://docs.pytest.org/en/stable/sponsor.html",
+        "Homepage": "https://docs.pytest.org/en/latest/",
+        "Source": "https://github.com/pytest-dev/pytest",
+        "Tracker": "https://github.com/pytest-dev/pytest/issues"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

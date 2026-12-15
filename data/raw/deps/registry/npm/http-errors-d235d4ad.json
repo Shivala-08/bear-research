@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:47+00:00",
+  "url": "https://registry.npmjs.org/http-errors/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "http-errors",
+    "repository": {
+      "url": "git+https://github.com/jshttp/http-errors.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jshttp/http-errors#readme"
+  },
+  "note": "network"
+}

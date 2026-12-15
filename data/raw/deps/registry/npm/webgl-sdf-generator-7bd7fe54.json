@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:22+00:00",
+  "url": "https://registry.npmjs.org/webgl-sdf-generator/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "webgl-sdf-generator",
+    "repository": {
+      "url": "git+https://github.com/lojjic/webgl-sdf-generator.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/lojjic/webgl-sdf-generator#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:57+00:00",
+  "url": "https://registry.npmjs.org/mimic-fn/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "mimic-fn",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/mimic-fn.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/mimic-fn#readme"
+  },
+  "note": "network"
+}

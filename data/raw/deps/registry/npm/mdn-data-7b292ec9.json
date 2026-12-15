@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:50+00:00",
+  "url": "https://registry.npmjs.org/mdn-data/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "mdn-data",
+    "repository": {
+      "url": "git+https://github.com/mdn/data.git",
+      "type": "git"
+    },
+    "homepage": "https://developer.mozilla.org"
+  },
+  "note": "network"
+}

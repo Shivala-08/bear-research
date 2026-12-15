@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:27+00:00",
+  "url": "https://registry.npmjs.org/cli-cursor/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "cli-cursor",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/cli-cursor.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/cli-cursor#readme"
+  },
+  "note": "network"
+}

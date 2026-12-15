@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:41+00:00",
+  "url": "https://pypi.org/pypi/pytest-speed/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pytest-speed",
+      "project_urls": {
+        "repository": "https://github.com/samuelcolvin/pytest-speed"
+      },
+      "home_page": ""
+    }
+  },
+  "note": "network"
+}

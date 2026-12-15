@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:44+00:00",
+  "url": "https://registry.npmjs.org/fuzzysort/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "fuzzysort",
+    "repository": {
+      "url": "git+https://github.com/farzher/fuzzysort.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/farzher/fuzzysort"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:44+00:00",
+  "url": "https://registry.npmjs.org/get-caller-file/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "get-caller-file",
+    "repository": {
+      "url": "git+https://github.com/stefanpenner/get-caller-file.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/stefanpenner/get-caller-file#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:15+00:00",
+  "url": "https://pypi.org/pypi/email-validator/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "email-validator",
+      "project_urls": {
+        "Homepage": "https://github.com/JoshData/python-email-validator"
+      },
+      "home_page": "https://github.com/JoshData/python-email-validator"
+    }
+  },
+  "note": "network"
+}

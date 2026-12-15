@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:05:58+00:00",
+  "url": "https://registry.npmjs.org/%40img%2Fsharp-libvips-darwin-arm64/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@img/sharp-libvips-darwin-arm64",
+    "repository": {
+      "url": "git+https://github.com/lovell/sharp-libvips.git",
+      "type": "git",
+      "directory": "npm/darwin-arm64"
+    },
+    "homepage": "https://sharp.pixelplumbing.com"
+  },
+  "note": "network"
+}

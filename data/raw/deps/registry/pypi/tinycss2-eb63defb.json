@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:27:51+00:00",
+  "url": "https://pypi.org/pypi/tinycss2/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "tinycss2",
+      "project_urls": {
+        "Changelog": "https://github.com/Kozea/tinycss2/releases",
+        "Code": "https://github.com/Kozea/tinycss2/",
+        "Documentation": "https://doc.courtbouillon.org/tinycss2/",
+        "Donation": "https://opencollective.com/courtbouillon",
+        "Homepage": "https://www.courtbouillon.org/tinycss2",
+        "Issues": "https://github.com/Kozea/tinycss2/issues"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

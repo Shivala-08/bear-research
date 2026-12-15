@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:28:30+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/open-telemetry/opentelemetry-python",
+  "http_status": 200,
+  "score": 8,
+  "status": "found",
+  "date": "2026-12-15T08:23:40Z",
+  "scorecard_version": "v5.5.0",
+  "error": ""
+}

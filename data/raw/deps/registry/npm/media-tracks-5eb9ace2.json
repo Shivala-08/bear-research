@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:55+00:00",
+  "url": "https://registry.npmjs.org/media-tracks/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "media-tracks",
+    "repository": {
+      "url": "git+https://github.com/muxinc/media-elements.git",
+      "type": "git",
+      "directory": "packages/media-tracks"
+    },
+    "homepage": "https://github.com/muxinc/media-tracks#readme"
+  },
+  "note": "network"
+}

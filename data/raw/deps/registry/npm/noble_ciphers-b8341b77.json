@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:04+00:00",
+  "url": "https://registry.npmjs.org/%40noble%2Fciphers/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@noble/ciphers",
+    "repository": {
+      "url": "git+https://github.com/paulmillr/noble-ciphers.git",
+      "type": "git"
+    },
+    "homepage": "https://paulmillr.com/noble/"
+  },
+  "note": "network"
+}

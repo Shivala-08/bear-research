@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:08:23+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/fastify/fast-uri",
+  "http_status": 200,
+  "score": 8.1,
+  "status": "found",
+  "date": "2026-12-13T17:25:02Z",
+  "scorecard_version": "v5.3.0",
+  "error": ""
+}

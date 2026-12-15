@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:28:16+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/inspect-js/is-regex",
+  "http_status": 200,
+  "score": 3.8,
+  "status": "found",
+  "date": "2026-11-23",
+  "scorecard_version": "v5.7.0",
+  "error": ""
+}

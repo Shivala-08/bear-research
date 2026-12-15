@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:35+00:00",
+  "url": "https://registry.npmjs.org/dataloader/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "dataloader",
+    "repository": {
+      "url": "git+ssh://git@github.com/graphql/dataloader.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/graphql/dataloader"
+  },
+  "note": "network"
+}

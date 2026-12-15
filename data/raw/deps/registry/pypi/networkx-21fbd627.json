@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:07:32+00:00",
+  "url": "https://pypi.org/pypi/networkx/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "networkx",
+      "project_urls": {
+        "Bug Tracker": "https://github.com/networkx/networkx/issues",
+        "Documentation": "https://networkx.org/documentation/stable/",
+        "Homepage": "https://networkx.org/",
+        "Source Code": "https://github.com/networkx/networkx"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

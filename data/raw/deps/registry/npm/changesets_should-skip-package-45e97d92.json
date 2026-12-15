@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:06+00:00",
+  "url": "https://registry.npmjs.org/%40changesets%2Fshould-skip-package/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@changesets/should-skip-package",
+    "repository": {
+      "url": "git+https://github.com/changesets/changesets.git",
+      "type": "git",
+      "directory": "packages/should-skip-package"
+    },
+    "homepage": null
+  },
+  "note": "network"
+}

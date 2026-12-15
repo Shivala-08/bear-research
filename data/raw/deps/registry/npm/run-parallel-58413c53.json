@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:09+00:00",
+  "url": "https://registry.npmjs.org/run-parallel/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "run-parallel",
+    "repository": {
+      "url": "git://github.com/feross/run-parallel.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/feross/run-parallel"
+  },
+  "note": "network"
+}

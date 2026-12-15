@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:09+00:00",
+  "url": "https://registry.npmjs.org/semver/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "semver",
+    "repository": {
+      "url": "git+https://github.com/npm/node-semver.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/npm/node-semver#readme"
+  },
+  "note": "network"
+}

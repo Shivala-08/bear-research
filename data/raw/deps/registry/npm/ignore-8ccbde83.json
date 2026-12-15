@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:48+00:00",
+  "url": "https://registry.npmjs.org/ignore/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "ignore",
+    "repository": {
+      "url": "git+https://github.com/kaelzhang/node-ignore.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/kaelzhang/node-ignore#readme"
+  },
+  "note": "network"
+}

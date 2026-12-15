@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:05:57+00:00",
+  "url": "https://registry.npmjs.org/%40floating-ui%2Futils/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@floating-ui/utils",
+    "repository": {
+      "url": "git+https://github.com/floating-ui/floating-ui.git",
+      "type": "git",
+      "directory": "packages/utils"
+    },
+    "homepage": "https://floating-ui.com"
+  },
+  "note": "network"
+}

@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:39+00:00",
+  "url": "https://pypi.org/pypi/pydantic-extra-types/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pydantic-extra-types",
+      "project_urls": {
+        "Changelog": "https://github.com/pydantic/pydantic-extra-types/releases",
+        "Documentation": "https://docs.pydantic.dev/latest/",
+        "Homepage": "https://github.com/pydantic/pydantic-extra-types",
+        "Source": "https://github.com/pydantic/pydantic-extra-types"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

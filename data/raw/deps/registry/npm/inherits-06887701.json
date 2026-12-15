@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:49+00:00",
+  "url": "https://registry.npmjs.org/inherits/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "inherits",
+    "repository": {
+      "url": "git://github.com/isaacs/inherits.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/isaacs/inherits#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:33+00:00",
+  "url": "https://registry.npmjs.org/commondir/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "commondir",
+    "repository": {
+      "url": "http://github.com/substack/node-commondir.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/substack/node-commondir"
+  },
+  "note": "network"
+}

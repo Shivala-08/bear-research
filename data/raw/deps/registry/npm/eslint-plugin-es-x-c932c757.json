@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:38+00:00",
+  "url": "https://registry.npmjs.org/eslint-plugin-es-x/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "eslint-plugin-es-x",
+    "repository": {
+      "url": "git+https://github.com/eslint-community/eslint-plugin-es-x.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/eslint-community/eslint-plugin-es-x#readme"
+  },
+  "note": "network"
+}

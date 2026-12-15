@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:45+00:00",
+  "url": "https://registry.npmjs.org/istanbul-reports/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "istanbul-reports",
+    "repository": {
+      "url": "git+ssh://git@github.com/istanbuljs/istanbuljs.git",
+      "type": "git",
+      "directory": "packages/istanbul-reports"
+    },
+    "homepage": "https://istanbul.js.org/"
+  },
+  "note": "network"
+}

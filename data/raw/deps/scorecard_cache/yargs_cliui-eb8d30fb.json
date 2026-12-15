@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:09:12+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/yargs/cliui",
+  "http_status": 200,
+  "score": 5.1,
+  "status": "found",
+  "date": "2026-12-07",
+  "scorecard_version": "v5.7.0",
+  "error": ""
+}

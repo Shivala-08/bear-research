@@ -1,0 +1,4 @@
+threshold,projects_total,projects_scored,well_scored_projects,well_scored_with_low_scoring_dep,well_scored_with_vulnerable_dep,well_scored_with_either,share_with_low_scoring_dep,share_with_vulnerable_dep,share_with_either,well_scored_deps_total,well_scored_deps_with_scorecard,well_scored_deps_with_osv_result
+7,11,11,2,2,2,2,1.000,1.000,1.000,617,404,617
+8,11,11,0,0,0,0,,,,0,0,0
+9,11,11,0,0,0,0,,,,0,0,0

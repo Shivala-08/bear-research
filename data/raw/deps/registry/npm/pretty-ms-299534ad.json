@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:04+00:00",
+  "url": "https://registry.npmjs.org/pretty-ms/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "pretty-ms",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/pretty-ms.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/pretty-ms#readme"
+  },
+  "note": "network"
+}

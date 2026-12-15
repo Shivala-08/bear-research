@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:23+00:00",
+  "url": "https://registry.npmjs.org/balanced-match/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "balanced-match",
+    "repository": {
+      "url": "git://github.com/juliangruber/balanced-match.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/juliangruber/balanced-match#readme"
+  },
+  "note": "network"
+}

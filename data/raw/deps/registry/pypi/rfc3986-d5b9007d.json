@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:43+00:00",
+  "url": "https://pypi.org/pypi/rfc3986/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "rfc3986",
+      "project_urls": {
+        "Homepage": "http://rfc3986.readthedocs.io"
+      },
+      "home_page": "http://rfc3986.readthedocs.io"
+    }
+  },
+  "note": "network"
+}

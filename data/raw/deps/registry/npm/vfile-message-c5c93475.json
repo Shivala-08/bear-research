@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:21+00:00",
+  "url": "https://registry.npmjs.org/vfile-message/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "vfile-message",
+    "repository": {
+      "url": "git+https://github.com/vfile/vfile-message.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/vfile/vfile-message#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:20+00:00",
+  "url": "https://registry.npmjs.org/%40vue%2Fdevtools-shared/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@vue/devtools-shared",
+    "repository": {
+      "url": "git+https://github.com/vuejs/devtools.git",
+      "type": "git",
+      "directory": "packages/shared"
+    },
+    "homepage": "https://github.com/vuejs/devtools#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:23+00:00",
+  "url": "https://registry.npmjs.org/yocto-spinner/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "yocto-spinner",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/yocto-spinner.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/yocto-spinner#readme"
+  },
+  "note": "network"
+}

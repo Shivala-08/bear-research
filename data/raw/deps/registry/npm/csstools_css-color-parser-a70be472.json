@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:07+00:00",
+  "url": "https://registry.npmjs.org/%40csstools%2Fcss-color-parser/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@csstools/css-color-parser",
+    "repository": {
+      "url": "git+https://github.com/csstools/postcss-plugins.git",
+      "type": "git",
+      "directory": "packages/css-color-parser"
+    },
+    "homepage": "https://github.com/csstools/postcss-plugins/tree/main/packages/css-color-parser#readme"
+  },
+  "note": "network"
+}

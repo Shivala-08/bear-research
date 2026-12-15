@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:15+00:00",
+  "url": "https://registry.npmjs.org/%40swc%2Fhelpers/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@swc/helpers",
+    "repository": {
+      "url": "git+https://github.com/swc-project/swc.git",
+      "type": "git",
+      "directory": "packages/helpers"
+    },
+    "homepage": "https://swc.rs"
+  },
+  "note": "network"
+}

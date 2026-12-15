@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:14+00:00",
+  "url": "https://registry.npmjs.org/tailwind-merge/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "tailwind-merge",
+    "repository": {
+      "url": "https://github.com/dcastil/tailwind-merge.git",
+      "type": "git",
+      "directory": "packages/tailwind-merge"
+    },
+    "homepage": "https://github.com/dcastil/tailwind-merge"
+  },
+  "note": "network"
+}

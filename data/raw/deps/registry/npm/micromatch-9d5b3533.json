@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:57+00:00",
+  "url": "https://registry.npmjs.org/micromatch/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "micromatch",
+    "repository": {
+      "url": "git+https://github.com/micromatch/micromatch.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/micromatch/micromatch"
+  },
+  "note": "network"
+}

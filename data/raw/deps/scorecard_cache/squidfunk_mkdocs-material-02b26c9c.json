@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:28:44+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/squidfunk/mkdocs-material",
+  "http_status": 200,
+  "score": 5.6,
+  "status": "found",
+  "date": "2026-10-19",
+  "scorecard_version": "v5.6.0",
+  "error": ""
+}

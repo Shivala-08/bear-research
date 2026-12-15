@@ -1,0 +1,2175 @@
+{
+  "results": [
+    {
+      "source": {
+        "path": "/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/fastapi__fastapi.cdx.json",
+        "type": "sbom"
+      },
+      "packages": [
+        {
+          "package": {
+            "name": "CodSpeedHQ/action",
+            "version": "v5.8.0",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/codspeedhq/action@v5.8.0"
+          }
+        },
+        {
+          "package": {
+            "name": "a2wsgi",
+            "version": "1.10.10",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/a2wsgi@1.10.10"
+          }
+        },
+        {
+          "package": {
+            "name": "actions/add-to-project",
+            "version": "v2.0.1",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/actions/add-to-project@v2.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "actions/checkout",
+            "version": "v7.0.1",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/actions/checkout@v7.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "actions/download-artifact",
+            "version": "v8.0.2",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/actions/download-artifact@v8.0.2"
+          }
+        },
+        {
+          "package": {
+            "name": "actions/github-script",
+            "version": "v9.0.0",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/actions/github-script@v9.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "actions/setup-python",
+            "version": "v7.1.0",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/actions/setup-python@v7.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "actions/upload-artifact",
+            "version": "v7.0.2",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/actions/upload-artifact@v7.0.2"
+          }
+        },
+        {
+          "package": {
+            "name": "annotated-doc",
+            "version": "0.0.7",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/annotated-doc@0.0.7"
+          }
+        },
+        {
+          "package": {
+            "name": "annotated-types",
+            "version": "0.7.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/annotated-types@0.7.0"
+          }
+        },
+        {
+          "package": {
+            "name": "anyio",
+            "version": "4.16.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/anyio@4.16.0"
+          }
+        },
+        {
+          "package": {
+            "name": "argon2-cffi",
+            "version": "25.1.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/argon2-cffi@25.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "argon2-cffi-bindings",
+            "version": "25.1.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/argon2-cffi-bindings@25.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "asgiref",
+            "version": "3.12.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/asgiref@3.12.1"
+          }
+        },
+        {
+          "package": {
+            "name": "ast-serialize",
+            "version": "0.13.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/ast-serialize@0.13.1"
+          }
+        },
+        {
+          "package": {
+            "name": "astral-sh/setup-uv",
+            "version": "v10.4.0",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/astral-sh/setup-uv@v10.4.0"
+          }
+        },
+        {
+          "package": {
+            "name": "asttokens",
+            "version": "3.0.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/asttokens@3.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "attrs",
+            "version": "25.4.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/attrs@25.4.0"
+          }
+        },
+        {
+          "package": {
+            "name": "black",
+            "version": "26.10.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/black@26.10.1"
+          }
+        },
+        {
+          "package": {
+            "name": "blinker",
+            "version": "1.9.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/blinker@1.9.0"
+          }
+        },
+        {
+          "package": {
+            "name": "cairocffi",
+            "version": "1.7.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/cairocffi@1.7.1"
+          }
+        },
+        {
+          "package": {
+            "name": "cairosvg",
+            "version": "2.9.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/cairosvg@2.9.1"
+          }
+        },
+        {
+          "package": {
+            "name": "certifi",
+            "version": "2026.10.19",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/certifi@2026.10.19"
+          }
+        },
+        {
+          "package": {
+            "name": "cffi",
+            "version": "2.1.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/cffi@2.1.1"
+          }
+        },
+        {
+          "package": {
+            "name": "charset-normalizer",
+            "version": "3.4.4",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/charset-normalizer@3.4.4"
+          }
+        },
+        {
+          "package": {
+            "name": "click",
+            "version": "8.2.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/click@8.2.1"
+          }
+        },
+        {
+          "package": {
+            "name": "cloudflare/wrangler-action",
+            "version": "v4.1.3",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/cloudflare/wrangler-action@v4.1.3"
+          }
+        },
+        {
+          "package": {
+            "name": "colorama",
+            "version": "0.4.6",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/colorama@0.4.6"
+          }
+        },
+        {
+          "package": {
+            "name": "coverage",
+            "version": "7.17.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/coverage@7.17.2"
+          }
+        },
+        {
+          "package": {
+            "name": "cross-web",
+            "version": "0.7.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/cross-web@0.7.0"
+          }
+        },
+        {
+          "package": {
+            "name": "cryptography",
+            "version": "50.0.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/cryptography@50.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "cssselect2",
+            "version": "0.8.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/cssselect2@0.8.0"
+          }
+        },
+        {
+          "package": {
+            "name": "cyclic",
+            "version": "1.0.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/cyclic@1.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "deepmerge",
+            "version": "4.0.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/deepmerge@4.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "defusedxml",
+            "version": "0.7.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/defusedxml@0.7.1"
+          }
+        },
+        {
+          "package": {
+            "name": "dirty-equals",
+            "version": "0.11",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/dirty-equals@0.11"
+          }
+        },
+        {
+          "package": {
+            "name": "dnspython",
+            "version": "2.9.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/dnspython@2.9.2"
+          }
+        },
+        {
+          "package": {
+            "name": "dorny/paths-filter",
+            "version": "v4.0.3",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/dorny/paths-filter@v4.0.3"
+          }
+        },
+        {
+          "package": {
+            "name": "email-validator",
+            "version": "2.3.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/email-validator@2.3.0"
+          }
+        },
+        {
+          "package": {
+            "name": "eps1lon/actions-label-merge-conflict",
+            "version": "v3.1.0",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/eps1lon/actions-label-merge-conflict@v3.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "execnet",
+            "version": "2.1.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/execnet@2.1.2"
+          }
+        },
+        {
+          "package": {
+            "name": "executing",
+            "version": "2.2.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/executing@2.2.1"
+          }
+        },
+        {
+          "package": {
+            "name": "fastapi",
+            "version": "UNKNOWN",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/fastapi"
+          },
+          "groups": [
+            {
+              "ids": [
+                "PYSEC-2021-100",
+                "GHSA-8h2j-cgx8-6xv7"
+              ],
+              "aliases": [
+                "CVE-2021-32677",
+                "GHSA-8h2j-cgx8-6xv7",
+                "PYSEC-2021-100"
+              ],
+              "max_severity": "8.8"
+            },
+            {
+              "ids": [
+                "PYSEC-2024-38"
+              ],
+              "aliases": [
+                "CVE-2024-24762",
+                "GHSA-2jv5-9r88-3w3p",
+                "GHSA-qf9m-vfgh-m389",
+                "PYSEC-2024-38",
+                "PYSEC-2026-1850"
+              ],
+              "max_severity": "7.5"
+            }
+          ],
+          "vulnerabilities": [
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/pypa/advisory-database/blob/main/vulns/fastapi/PYSEC-2021-100.yaml"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "fastapi",
+                    "purl": "pkg:pypi/fastapi"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "fa7e3c996edf2d5482fff8f9d890ac2390dede4d"
+                        }
+                      ],
+                      "repo": "https://github.com/tiangolo/fastapi",
+                      "type": "GIT"
+                    },
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "0.65.2"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "0.1.0",
+                    "0.1.10",
+                    "0.1.11",
+                    "0.1.12",
+                    "0.1.13",
+                    "0.1.14",
+                    "0.1.15",
+                    "0.1.16",
+                    "0.1.17",
+                    "0.1.18",
+                    "0.1.19",
+                    "0.1.2",
+                    "0.1.3",
+                    "0.1.4",
+                    "0.1.5",
+                    "0.1.6",
+                    "0.1.7",
+                    "0.1.8",
+                    "0.1.9",
+                    "0.10.0",
+                    "0.10.1",
+                    "0.10.2",
+                    "0.11.0",
+                    "0.12.0",
+                    "0.12.1",
+                    "0.13.0",
+                    "0.14.0",
+                    "0.15.0",
+                    "0.16.0",
+                    "0.17.0",
+                    "0.18.0",
+                    "0.19.0",
+                    "0.2.0",
+                    "0.2.1",
+                    "0.20.0",
+                    "0.20.1",
+                    "0.21.0",
+                    "0.22.0",
+                    "0.23.0",
+                    "0.24.0",
+                    "0.25.0",
+                    "0.26.0",
+                    "0.27.0",
+                    "0.27.1",
+                    "0.27.2",
+                    "0.28.0",
+                    "0.29.0",
+                    "0.29.1",
+                    "0.3.0",
+                    "0.30.0",
+                    "0.30.1",
+                    "0.31.0",
+                    "0.32.0",
+                    "0.33.0",
+                    "0.34.0",
+                    "0.35.0",
+                    "0.36.0",
+                    "0.37.0",
+                    "0.38.0",
+                    "0.38.1",
+                    "0.39.0",
+                    "0.4.0",
+                    "0.40.0",
+                    "0.41.0",
+                    "0.42.0",
+                    "0.43.0",
+                    "0.44.0",
+                    "0.44.1",
+                    "0.45.0",
+                    "0.46.0",
+                    "0.47.0",
+                    "0.47.1",
+                    "0.48.0",
+                    "0.49.0",
+                    "0.49.1",
+                    "0.49.2",
+                    "0.5.0",
+                    "0.5.1",
+                    "0.50.0",
+                    "0.51.0",
+                    "0.52.0",
+                    "0.53.0",
+                    "0.53.1",
+                    "0.53.2",
+                    "0.54.0",
+                    "0.54.1",
+                    "0.54.2",
+                    "0.55.0",
+                    "0.55.1",
+                    "0.56.0",
+                    "0.56.1",
+                    "0.57.0",
+                    "0.58.0",
+                    "0.58.1",
+                    "0.59.0",
+                    "0.6.0",
+                    "0.6.1",
+                    "0.6.2",
+                    "0.6.3",
+                    "0.6.4",
+                    "0.60.0",
+                    "0.60.1",
+                    "0.60.2",
+                    "0.61.0",
+                    "0.61.1",
+                    "0.61.2",
+                    "0.62.0",
+                    "0.63.0",
+                    "0.64.0",
+                    "0.65.0",
+                    "0.65.1",
+                    "0.7.0",
+                    "0.7.1",
+                    "0.8.0",
+                    "0.9.0",
+                    "0.9.1"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2021-32677",
+                "GHSA-8h2j-cgx8-6xv7"
+              ],
+              "details": "FastAPI is a web framework for building APIs with Python 3.6+ based on standard Python type hints. FastAPI versions lower than 0.65.2 that used cookies for authentication in path operations that received JSON payloads sent by browsers were vulnerable to a Cross-Site Request Forgery (CSRF) attack. In versions lower than 0.65.2, FastAPI would try to read the request payload as JSON even if the content-type header sent was not set to application/json or a compatible JSON media type (e.g. application/geo+json). A request with a content type of text/plain containing JSON data would be accepted and the JSON data would be extracted. Requests with content type text/plain are exempt from CORS preflights, for being considered Simple requests. The browser will execute them right away including cookies, and the text content could be a JSON string that would be parsed and accepted by the FastAPI application. This is fixed in FastAPI 0.65.2. The request data is now parsed as JSON only if the content-type header is application/json or another JSON compatible media type like application/geo+json. It's best to upgrade to the latest FastAPI, but if updating is not possible then a middleware or a dependency that checks the content-type header and aborts the request if it is not application/json or another JSON compatible content type can act as a mitigating workaround.",
+              "id": "PYSEC-2021-100",
+              "modified": "2023-11-08T04:05:56.616377Z",
+              "published": "2021-06-09T18:15:00Z",
+              "references": [
+                {
+                  "type": "FIX",
+                  "url": "https://github.com/tiangolo/fastapi/commit/fa7e3c996edf2d5482fff8f9d890ac2390dede4d"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/tiangolo/fastapi/security/advisories/GHSA-8h2j-cgx8-6xv7"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/MATAWX25TYKNEKLDMKWNLYDB34UWTROA/"
+                }
+              ],
+              "schema_version": "1.7.3"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/pypa/advisory-database/blob/main/vulns/fastapi/PYSEC-2024-38.yaml"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "fastapi",
+                    "purl": "pkg:pypi/fastapi"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "9d34ad0ee8a0dfbbcce06f76c2d5d851085024fc"
+                        }
+                      ],
+                      "repo": "https://github.com/tiangolo/fastapi",
+                      "type": "GIT"
+                    },
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "0.109.1"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "0.1.0",
+                    "0.1.10",
+                    "0.1.11",
+                    "0.1.12",
+                    "0.1.13",
+                    "0.1.14",
+                    "0.1.15",
+                    "0.1.16",
+                    "0.1.17",
+                    "0.1.18",
+                    "0.1.19",
+                    "0.1.2",
+                    "0.1.3",
+                    "0.1.4",
+                    "0.1.5",
+                    "0.1.6",
+                    "0.1.7",
+                    "0.1.8",
+                    "0.1.9",
+                    "0.10.0",
+                    "0.10.1",
+                    "0.10.2",
+                    "0.100.0",
+                    "0.100.0b1",
+                    "0.100.0b2",
+                    "0.100.0b3",
+                    "0.100.1",
+                    "0.101.0",
+                    "0.101.1",
+                    "0.102.0",
+                    "0.103.0",
+                    "0.103.1",
+                    "0.103.2",
+                    "0.104.0",
+                    "0.104.1",
+                    "0.105.0",
+                    "0.106.0",
+                    "0.107.0",
+                    "0.108.0",
+                    "0.109.0",
+                    "0.11.0",
+                    "0.12.0",
+                    "0.12.1",
+                    "0.13.0",
+                    "0.14.0",
+                    "0.15.0",
+                    "0.16.0",
+                    "0.17.0",
+                    "0.18.0",
+                    "0.19.0",
+                    "0.2.0",
+                    "0.2.1",
+                    "0.20.0",
+                    "0.20.1",
+                    "0.21.0",
+                    "0.22.0",
+                    "0.23.0",
+                    "0.24.0",
+                    "0.25.0",
+                    "0.26.0",
+                    "0.27.0",
+                    "0.27.1",
+                    "0.27.2",
+                    "0.28.0",
+                    "0.29.0",
+                    "0.29.1",
+                    "0.3.0",
+                    "0.30.0",
+                    "0.30.1",
+                    "0.31.0",
+                    "0.32.0",
+                    "0.33.0",
+                    "0.34.0",
+                    "0.35.0",
+                    "0.36.0",
+                    "0.37.0",
+                    "0.38.0",
+                    "0.38.1",
+                    "0.39.0",
+                    "0.4.0",
+                    "0.40.0",
+                    "0.41.0",
+                    "0.42.0",
+                    "0.43.0",
+                    "0.44.0",
+                    "0.44.1",
+                    "0.45.0",
+                    "0.46.0",
+                    "0.47.0",
+                    "0.47.1",
+                    "0.48.0",
+                    "0.49.0",
+                    "0.49.1",
+                    "0.49.2",
+                    "0.5.0",
+                    "0.5.1",
+                    "0.50.0",
+                    "0.51.0",
+                    "0.52.0",
+                    "0.53.0",
+                    "0.53.1",
+                    "0.53.2",
+                    "0.54.0",
+                    "0.54.1",
+                    "0.54.2",
+                    "0.55.0",
+                    "0.55.1",
+                    "0.56.0",
+                    "0.56.1",
+                    "0.57.0",
+                    "0.58.0",
+                    "0.58.1",
+                    "0.59.0",
+                    "0.6.0",
+                    "0.6.1",
+                    "0.6.2",
+                    "0.6.3",
+                    "0.6.4",
+                    "0.60.0",
+                    "0.60.1",
+                    "0.60.2",
+                    "0.61.0",
+                    "0.61.1",
+                    "0.61.2",
+                    "0.62.0",
+                    "0.63.0",
+                    "0.64.0",
+                    "0.65.0",
+                    "0.65.1",
+                    "0.65.2",
+                    "0.65.3",
+                    "0.66.0",
+                    "0.66.1",
+                    "0.67.0",
+                    "0.68.0",
+                    "0.68.1",
+                    "0.68.2",
+                    "0.69.0",
+                    "0.7.0",
+                    "0.7.1",
+                    "0.70.0",
+                    "0.70.1",
+                    "0.71.0",
+                    "0.72.0",
+                    "0.73.0",
+                    "0.74.0",
+                    "0.74.1",
+                    "0.75.0",
+                    "0.75.1",
+                    "0.75.2",
+                    "0.76.0",
+                    "0.77.0",
+                    "0.77.1",
+                    "0.78.0",
+                    "0.79.0",
+                    "0.79.1",
+                    "0.8.0",
+                    "0.80.0",
+                    "0.81.0",
+                    "0.82.0",
+                    "0.83.0",
+                    "0.84.0",
+                    "0.85.0",
+                    "0.85.1",
+                    "0.85.2",
+                    "0.86.0",
+                    "0.87.0",
+                    "0.88.0",
+                    "0.89.0",
+                    "0.89.1",
+                    "0.9.0",
+                    "0.9.1",
+                    "0.90.0",
+                    "0.90.1",
+                    "0.91.0",
+                    "0.92.0",
+                    "0.93.0",
+                    "0.94.0",
+                    "0.94.1",
+                    "0.95.0",
+                    "0.95.1",
+                    "0.95.2",
+                    "0.96.0",
+                    "0.96.1",
+                    "0.97.0",
+                    "0.98.0",
+                    "0.99.0",
+                    "0.99.1"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2024-24762",
+                "GHSA-2jv5-9r88-3w3p",
+                "GHSA-qf9m-vfgh-m389",
+                "PYSEC-2026-1850"
+              ],
+              "details": "FastAPI is a web framework for building APIs with Python 3.8+ based on standard Python type hints. When using form data, `python-multipart` uses a Regular Expression to parse the HTTP `Content-Type` header, including options. An attacker could send a custom-made `Content-Type` option that is very difficult for the RegEx to process, consuming CPU resources and stalling indefinitely (minutes or more) while holding the main event loop. This means that process can't handle any more requests. It's a ReDoS(Regular expression Denial of Service), it only applies to those reading form data, using `python-multipart`. This vulnerability has been patched in version 0.109.1.",
+              "id": "PYSEC-2024-38",
+              "modified": "2026-07-07T17:56:49.144644089Z",
+              "published": "2024-02-05T15:15:00Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/tiangolo/fastapi/security/advisories/GHSA-qf9m-vfgh-m389"
+                },
+                {
+                  "type": "FIX",
+                  "url": "https://github.com/tiangolo/fastapi/commit/9d34ad0ee8a0dfbbcce06f76c2d5d851085024fc"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/tiangolo/fastapi/releases/tag/0.109.1"
+                }
+              ],
+              "schema_version": "1.7.3",
+              "severity": [
+                {
+                  "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                  "type": "CVSS_V3"
+                }
+              ]
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2021/06/GHSA-8h2j-cgx8-6xv7/GHSA-8h2j-cgx8-6xv7.json"
+                  },
+                  "package": {
+                    "ecosystem": "PyPI",
+                    "name": "fastapi",
+                    "purl": "pkg:pypi/fastapi"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        },
+                        {
+                          "fixed": "0.65.2"
+                        }
+                      ],
+                      "type": "ECOSYSTEM"
+                    }
+                  ],
+                  "versions": [
+                    "0.1.0",
+                    "0.1.10",
+                    "0.1.11",
+                    "0.1.12",
+                    "0.1.13",
+                    "0.1.14",
+                    "0.1.15",
+                    "0.1.16",
+                    "0.1.17",
+                    "0.1.18",
+                    "0.1.19",
+                    "0.1.2",
+                    "0.1.3",
+                    "0.1.4",
+                    "0.1.5",
+                    "0.1.6",
+                    "0.1.7",
+                    "0.1.8",
+                    "0.1.9",
+                    "0.10.0",
+                    "0.10.1",
+                    "0.10.2",
+                    "0.11.0",
+                    "0.12.0",
+                    "0.12.1",
+                    "0.13.0",
+                    "0.14.0",
+                    "0.15.0",
+                    "0.16.0",
+                    "0.17.0",
+                    "0.18.0",
+                    "0.19.0",
+                    "0.2.0",
+                    "0.2.1",
+                    "0.20.0",
+                    "0.20.1",
+                    "0.21.0",
+                    "0.22.0",
+                    "0.23.0",
+                    "0.24.0",
+                    "0.25.0",
+                    "0.26.0",
+                    "0.27.0",
+                    "0.27.1",
+                    "0.27.2",
+                    "0.28.0",
+                    "0.29.0",
+                    "0.29.1",
+                    "0.3.0",
+                    "0.30.0",
+                    "0.30.1",
+                    "0.31.0",
+                    "0.32.0",
+                    "0.33.0",
+                    "0.34.0",
+                    "0.35.0",
+                    "0.36.0",
+                    "0.37.0",
+                    "0.38.0",
+                    "0.38.1",
+                    "0.39.0",
+                    "0.4.0",
+                    "0.40.0",
+                    "0.41.0",
+                    "0.42.0",
+                    "0.43.0",
+                    "0.44.0",
+                    "0.44.1",
+                    "0.45.0",
+                    "0.46.0",
+                    "0.47.0",
+                    "0.47.1",
+                    "0.48.0",
+                    "0.49.0",
+                    "0.49.1",
+                    "0.49.2",
+                    "0.5.0",
+                    "0.5.1",
+                    "0.50.0",
+                    "0.51.0",
+                    "0.52.0",
+                    "0.53.0",
+                    "0.53.1",
+                    "0.53.2",
+                    "0.54.0",
+                    "0.54.1",
+                    "0.54.2",
+                    "0.55.0",
+                    "0.55.1",
+                    "0.56.0",
+                    "0.56.1",
+                    "0.57.0",
+                    "0.58.0",
+                    "0.58.1",
+                    "0.59.0",
+                    "0.6.0",
+                    "0.6.1",
+                    "0.6.2",
+                    "0.6.3",
+                    "0.6.4",
+                    "0.60.0",
+                    "0.60.1",
+                    "0.60.2",
+                    "0.61.0",
+                    "0.61.1",
+                    "0.61.2",
+                    "0.62.0",
+                    "0.63.0",
+                    "0.64.0",
+                    "0.65.0",
+                    "0.65.1",
+                    "0.7.0",
+                    "0.7.1",
+                    "0.8.0",
+                    "0.9.0",
+                    "0.9.1"
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2021-32677",
+                "PYSEC-2021-100"
+              ],
+              "database_specific": {
+                "cwe_ids": [
+                  "CWE-352"
+                ],
+                "github_reviewed": true,
+                "github_reviewed_at": "2021-06-09T13:34:54Z",
+                "nvd_published_at": "2021-06-09T18:15:00Z",
+                "severity": "HIGH"
+              },
+              "details": "### Impact\n\nFastAPI versions lower than `0.65.2` that used cookies for authentication in path operations that received JSON payloads sent by browsers were vulnerable to a Cross-Site Request Forgery (CSRF) attack.\n\nIn versions lower than `0.65.2`, FastAPI would try to read the request payload as JSON even if the `content-type` header sent was not set to `application/json` or a compatible JSON media type (e.g. `application/geo+json`).\n\nSo, a request with a content type of `text/plain` containing JSON data would be accepted and the JSON data would be extracted.\n\nBut requests with content type `text/plain` are exempt from [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) preflights, for being considered [Simple requests](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS#simple_requests). So, the browser would execute them right away including cookies, and the text content could be a JSON string that would be parsed and accepted by the FastAPI application.\n\n### Patches\n\nThis is fixed in FastAPI `0.65.2`.\n\nThe request data is now parsed as JSON only if the `content-type` header is `application/json` or another JSON compatible media type like `application/geo+json`.\n\n### Workarounds\n\nIt's best to upgrade to the latest FastAPI.\n\nBut still, it would be possible to add a middleware or a dependency that checks the `content-type` header and aborts the request if it is not `application/json` or another JSON compatible content type.\n\n### References\n\n* [CORS on Mozilla web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS)\n* [This answer on StackExchange](https://security.stackexchange.com/questions/157528/ways-to-bypass-browsers-cors-policy/157531#157531)\n* [OWASP CSRF](https://owasp.org/www-community/attacks/csrf)\n* Fixed in PR [#2118](https://github.com/tiangolo/fastapi/pull/2118)\n\n### For more information\n\nIf you have any questions or comments, write to [security@tiangolo.com](mailto:security@tiangolo.com)",
+              "id": "GHSA-8h2j-cgx8-6xv7",
+              "modified": "2026-07-08T06:28:18.554408310Z",
+              "published": "2021-06-10T15:43:54Z",
+              "references": [
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/tiangolo/fastapi/security/advisories/GHSA-8h2j-cgx8-6xv7"
+                },
+                {
+                  "type": "ADVISORY",
+                  "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-32677"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/tiangolo/fastapi/commit/fa7e3c996edf2d5482fff8f9d890ac2390dede4d"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/pypa/advisory-database/tree/main/vulns/fastapi/PYSEC-2021-100.yaml"
+                },
+                {
+                  "type": "PACKAGE",
+                  "url": "https://github.com/tiangolo/fastapi"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/MATAWX25TYKNEKLDMKWNLYDB34UWTROA"
+                }
+              ],
+              "schema_version": "1.9.0",
+              "severity": [
+                {
+                  "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
+                  "type": "CVSS_V3"
+                },
+                {
+                  "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N",
+                  "type": "CVSS_V4"
+                }
+              ],
+              "summary": "Cross-Site Request Forgery (CSRF) in FastAPI"
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "fastapi-cli",
+            "version": "0.0.32",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/fastapi-cli@0.0.32"
+          }
+        },
+        {
+          "package": {
+            "name": "fastapi-cloud-cli",
+            "version": "0.11.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/fastapi-cloud-cli@0.11.0"
+          }
+        },
+        {
+          "package": {
+            "name": "fastar",
+            "version": "0.12.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/fastar@0.12.0"
+          }
+        },
+        {
+          "package": {
+            "name": "flask",
+            "version": "3.1.3",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/flask@3.1.3"
+          }
+        },
+        {
+          "package": {
+            "name": "genai-prices",
+            "version": "0.1.9",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/genai-prices@0.1.9"
+          }
+        },
+        {
+          "package": {
+            "name": "ghp-import",
+            "version": "2.1.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/ghp-import@2.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "gitdb",
+            "version": "4.0.12",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/gitdb@4.0.12"
+          }
+        },
+        {
+          "package": {
+            "name": "gitpython",
+            "version": "3.2.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/gitpython@3.2.1"
+          }
+        },
+        {
+          "package": {
+            "name": "googleapis-common-protos",
+            "version": "1.72.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/googleapis-common-protos@1.72.0"
+          }
+        },
+        {
+          "package": {
+            "name": "graphql-core",
+            "version": "3.3.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/graphql-core@3.3.1"
+          }
+        },
+        {
+          "package": {
+            "name": "greenlet",
+            "version": "3.5.6",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/greenlet@3.5.6"
+          }
+        },
+        {
+          "package": {
+            "name": "griffe-typingdoc",
+            "version": "0.3.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/griffe-typingdoc@0.3.2"
+          }
+        },
+        {
+          "package": {
+            "name": "griffe-warnings-deprecated",
+            "version": "1.1.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/griffe-warnings-deprecated@1.1.2"
+          }
+        },
+        {
+          "package": {
+            "name": "griffelib",
+            "version": "2.0.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/griffelib@2.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "h11",
+            "version": "0.16.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/h11@0.16.0"
+          }
+        },
+        {
+          "package": {
+            "name": "httpcore",
+            "version": "1.0.9",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/httpcore@1.0.9"
+          }
+        },
+        {
+          "package": {
+            "name": "httpcore2",
+            "version": "2.16.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/httpcore2@2.16.2"
+          }
+        },
+        {
+          "package": {
+            "name": "httptools",
+            "version": "0.9.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/httptools@0.9.0"
+          }
+        },
+        {
+          "package": {
+            "name": "httpx",
+            "version": "0.28.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/httpx@0.28.1"
+          }
+        },
+        {
+          "package": {
+            "name": "httpx2",
+            "version": "2.16.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/httpx2@2.16.2"
+          }
+        },
+        {
+          "package": {
+            "name": "httpx2-jsfetch",
+            "version": "1.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/httpx2-jsfetch@1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "idna",
+            "version": "3.18",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/idna@3.18"
+          }
+        },
+        {
+          "package": {
+            "name": "iniconfig",
+            "version": "2.3.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/iniconfig@2.3.0"
+          }
+        },
+        {
+          "package": {
+            "name": "inline-snapshot",
+            "version": "0.37.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/inline-snapshot@0.37.0"
+          }
+        },
+        {
+          "package": {
+            "name": "itsdangerous",
+            "version": "2.2.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/itsdangerous@2.2.0"
+          }
+        },
+        {
+          "package": {
+            "name": "jieba",
+            "version": "0.42.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/jieba@0.42.1"
+          }
+        },
+        {
+          "package": {
+            "name": "jinja2",
+            "version": "3.1.6",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/jinja2@3.1.6"
+          }
+        },
+        {
+          "package": {
+            "name": "jiter",
+            "version": "0.16.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/jiter@0.16.0"
+          }
+        },
+        {
+          "package": {
+            "name": "librt",
+            "version": "0.16.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/librt@0.16.0"
+          }
+        },
+        {
+          "package": {
+            "name": "logfire",
+            "version": "6.0.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/logfire@6.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "logfire-api",
+            "version": "4.22.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/logfire-api@4.22.0"
+          }
+        },
+        {
+          "package": {
+            "name": "logfire-cli",
+            "version": "0.1.21",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/logfire-cli@0.1.21"
+          }
+        },
+        {
+          "package": {
+            "name": "logfire-sdk",
+            "version": "6.0.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/logfire-sdk@6.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "markdown",
+            "version": "3.10.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/markdown@3.10.1"
+          }
+        },
+        {
+          "package": {
+            "name": "markdown-include-variants",
+            "version": "0.0.11",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/markdown-include-variants@0.0.11"
+          }
+        },
+        {
+          "package": {
+            "name": "markdown-it-py",
+            "version": "4.0.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/markdown-it-py@4.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "markupsafe",
+            "version": "3.0.4",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/markupsafe@3.0.4"
+          }
+        },
+        {
+          "package": {
+            "name": "mdurl",
+            "version": "0.1.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/mdurl@0.1.2"
+          }
+        },
+        {
+          "package": {
+            "name": "mdx-include",
+            "version": "1.4.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/mdx-include@1.4.2"
+          }
+        },
+        {
+          "package": {
+            "name": "mergedeep",
+            "version": "1.3.4",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/mergedeep@1.3.4"
+          }
+        },
+        {
+          "package": {
+            "name": "mkdocs",
+            "version": "1.6.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/mkdocs@1.6.1"
+          }
+        },
+        {
+          "package": {
+            "name": "mkdocs-autorefs",
+            "version": "1.4.3",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/mkdocs-autorefs@1.4.3"
+          }
+        },
+        {
+          "package": {
+            "name": "mkdocs-get-deps",
+            "version": "0.2.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/mkdocs-get-deps@0.2.0"
+          }
+        },
+        {
+          "package": {
+            "name": "mkdocstrings",
+            "version": "1.0.4",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/mkdocstrings@1.0.4"
+          }
+        },
+        {
+          "package": {
+            "name": "mkdocstrings-python",
+            "version": "2.0.3",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/mkdocstrings-python@2.0.3"
+          }
+        },
+        {
+          "package": {
+            "name": "mxschmitt/action-tmate",
+            "version": "v3.24",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/mxschmitt/action-tmate@v3.24"
+          }
+        },
+        {
+          "package": {
+            "name": "mypy",
+            "version": "2.4.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/mypy@2.4.1"
+          }
+        },
+        {
+          "package": {
+            "name": "mypy-extensions",
+            "version": "1.1.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/mypy-extensions@1.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "openai",
+            "version": "3.22.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/openai@3.22.1"
+          }
+        },
+        {
+          "package": {
+            "name": "opentelemetry-api",
+            "version": "1.45.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/opentelemetry-api@1.45.2"
+          }
+        },
+        {
+          "package": {
+            "name": "opentelemetry-exporter-http-transport",
+            "version": "0.66b2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/opentelemetry-exporter-http-transport@0.66b2"
+          }
+        },
+        {
+          "package": {
+            "name": "opentelemetry-exporter-otlp-common",
+            "version": "0.66b2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/opentelemetry-exporter-otlp-common@0.66b2"
+          }
+        },
+        {
+          "package": {
+            "name": "opentelemetry-exporter-otlp-proto-common",
+            "version": "1.45.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/opentelemetry-exporter-otlp-proto-common@1.45.2"
+          }
+        },
+        {
+          "package": {
+            "name": "opentelemetry-exporter-otlp-proto-http",
+            "version": "1.45.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/opentelemetry-exporter-otlp-proto-http@1.45.2"
+          }
+        },
+        {
+          "package": {
+            "name": "opentelemetry-instrumentation",
+            "version": "0.66b2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/opentelemetry-instrumentation@0.66b2"
+          }
+        },
+        {
+          "package": {
+            "name": "opentelemetry-instrumentation-asgi",
+            "version": "0.66b2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/opentelemetry-instrumentation-asgi@0.66b2"
+          }
+        },
+        {
+          "package": {
+            "name": "opentelemetry-instrumentation-fastapi",
+            "version": "0.66b2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/opentelemetry-instrumentation-fastapi@0.66b2"
+          }
+        },
+        {
+          "package": {
+            "name": "opentelemetry-proto",
+            "version": "1.45.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/opentelemetry-proto@1.45.2"
+          }
+        },
+        {
+          "package": {
+            "name": "opentelemetry-sdk",
+            "version": "1.45.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/opentelemetry-sdk@1.45.2"
+          }
+        },
+        {
+          "package": {
+            "name": "opentelemetry-semantic-conventions",
+            "version": "0.66b2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/opentelemetry-semantic-conventions@0.66b2"
+          }
+        },
+        {
+          "package": {
+            "name": "opentelemetry-util-http",
+            "version": "0.66b2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/opentelemetry-util-http@0.66b2"
+          }
+        },
+        {
+          "package": {
+            "name": "outcome",
+            "version": "1.3.0.post0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/outcome@1.3.0.post0"
+          }
+        },
+        {
+          "package": {
+            "name": "packaging",
+            "version": "25.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/packaging@25.0"
+          }
+        },
+        {
+          "package": {
+            "name": "pathspec",
+            "version": "1.0.4",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pathspec@1.0.4"
+          }
+        },
+        {
+          "package": {
+            "name": "pillow",
+            "version": "13.0.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pillow@13.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "platformdirs",
+            "version": "4.5.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/platformdirs@4.5.1"
+          }
+        },
+        {
+          "package": {
+            "name": "playwright",
+            "version": "1.65.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/playwright@1.65.2"
+          }
+        },
+        {
+          "package": {
+            "name": "pluggy",
+            "version": "1.6.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pluggy@1.6.0"
+          }
+        },
+        {
+          "package": {
+            "name": "pre-commit-ci/lite-action",
+            "version": "v1.2.0",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/pre-commit-ci/lite-action@v1.2.0"
+          }
+        },
+        {
+          "package": {
+            "name": "prek",
+            "version": "0.5.11",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/prek@0.5.11"
+          }
+        },
+        {
+          "package": {
+            "name": "protobuf",
+            "version": "6.33.5",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/protobuf@6.33.5"
+          }
+        },
+        {
+          "package": {
+            "name": "psutil",
+            "version": "7.2.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/psutil@7.2.2"
+          }
+        },
+        {
+          "package": {
+            "name": "pwdlib",
+            "version": "0.3.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pwdlib@0.3.0"
+          }
+        },
+        {
+          "package": {
+            "name": "pycparser",
+            "version": "3.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pycparser@3.0"
+          }
+        },
+        {
+          "package": {
+            "name": "pydantic",
+            "version": "2.14.4",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pydantic@2.14.4"
+          }
+        },
+        {
+          "package": {
+            "name": "pydantic-ai-slim",
+            "version": "2.53.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pydantic-ai-slim@2.53.0"
+          }
+        },
+        {
+          "package": {
+            "name": "pydantic-core",
+            "version": "2.50.5",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pydantic-core@2.50.5"
+          }
+        },
+        {
+          "package": {
+            "name": "pydantic-extra-types",
+            "version": "2.11.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pydantic-extra-types@2.11.0"
+          }
+        },
+        {
+          "package": {
+            "name": "pydantic-graph",
+            "version": "2.53.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pydantic-graph@2.53.0"
+          }
+        },
+        {
+          "package": {
+            "name": "pydantic-settings",
+            "version": "2.16.3",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pydantic-settings@2.16.3"
+          }
+        },
+        {
+          "package": {
+            "name": "pygithub",
+            "version": "2.10.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pygithub@2.10.0"
+          }
+        },
+        {
+          "package": {
+            "name": "pygments",
+            "version": "2.20.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pygments@2.20.0"
+          }
+        },
+        {
+          "package": {
+            "name": "pyjwt",
+            "version": "2.15.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pyjwt@2.15.1"
+          }
+        },
+        {
+          "package": {
+            "name": "pymdown-extensions",
+            "version": "11.0.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pymdown-extensions@11.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "pynacl",
+            "version": "1.6.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pynacl@1.6.2"
+          }
+        },
+        {
+          "package": {
+            "name": "pytest",
+            "version": "9.1.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pytest@9.1.1"
+          }
+        },
+        {
+          "package": {
+            "name": "pytest-codspeed",
+            "version": "5.0.4",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pytest-codspeed@5.0.4"
+          }
+        },
+        {
+          "package": {
+            "name": "pytest-cov",
+            "version": "7.1.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pytest-cov@7.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "pytest-sugar",
+            "version": "1.1.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pytest-sugar@1.1.1"
+          }
+        },
+        {
+          "package": {
+            "name": "pytest-timeout",
+            "version": "2.4.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pytest-timeout@2.4.0"
+          }
+        },
+        {
+          "package": {
+            "name": "pytest-xdist",
+            "version": "3.8.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pytest-xdist@3.8.0"
+          }
+        },
+        {
+          "package": {
+            "name": "python-dateutil",
+            "version": "2.9.0.post0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/python-dateutil@2.9.0.post0"
+          }
+        },
+        {
+          "package": {
+            "name": "python-dotenv",
+            "version": "1.2.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/python-dotenv@1.2.2"
+          }
+        },
+        {
+          "package": {
+            "name": "python-multipart",
+            "version": "0.0.34",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/python-multipart@0.0.34"
+          }
+        },
+        {
+          "package": {
+            "name": "python-slugify",
+            "version": "9.2.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/python-slugify@9.2.0"
+          }
+        },
+        {
+          "package": {
+            "name": "pytokens",
+            "version": "0.4.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pytokens@0.4.1"
+          }
+        },
+        {
+          "package": {
+            "name": "pyyaml",
+            "version": "6.0.4",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pyyaml@6.0.4"
+          }
+        },
+        {
+          "package": {
+            "name": "pyyaml-env-tag",
+            "version": "1.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pyyaml-env-tag@1.1"
+          }
+        },
+        {
+          "package": {
+            "name": "rcslice",
+            "version": "1.1.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/rcslice@1.1.0"
+          }
+        },
+        {
+          "package": {
+            "name": "re-actors/alls-green",
+            "version": "v1.3.0",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/re-actors/alls-green@v1.3.0"
+          }
+        },
+        {
+          "package": {
+            "name": "regex",
+            "version": "2026.1.15",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/regex@2026.1.15"
+          }
+        },
+        {
+          "package": {
+            "name": "requests",
+            "version": "2.33.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/requests@2.33.0"
+          }
+        },
+        {
+          "package": {
+            "name": "rich",
+            "version": "14.3.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/rich@14.3.2"
+          }
+        },
+        {
+          "package": {
+            "name": "rich-toolkit",
+            "version": "0.18.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/rich-toolkit@0.18.1"
+          }
+        },
+        {
+          "package": {
+            "name": "rignore",
+            "version": "0.8.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/rignore@0.8.1"
+          }
+        },
+        {
+          "package": {
+            "name": "ruff",
+            "version": "0.17.6",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/ruff@0.17.6"
+          }
+        },
+        {
+          "package": {
+            "name": "sentry-sdk",
+            "version": "3.0.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/sentry-sdk@3.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "shellingham",
+            "version": "1.5.4",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/shellingham@1.5.4"
+          }
+        },
+        {
+          "package": {
+            "name": "six",
+            "version": "1.17.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/six@1.17.0"
+          }
+        },
+        {
+          "package": {
+            "name": "smmap",
+            "version": "5.0.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/smmap@5.0.2"
+          }
+        },
+        {
+          "package": {
+            "name": "sniffio",
+            "version": "1.3.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/sniffio@1.3.1"
+          }
+        },
+        {
+          "package": {
+            "name": "sortedcontainers",
+            "version": "2.4.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/sortedcontainers@2.4.0"
+          }
+        },
+        {
+          "package": {
+            "name": "sqlalchemy",
+            "version": "2.0.57",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/sqlalchemy@2.0.57"
+          }
+        },
+        {
+          "package": {
+            "name": "sqlmodel",
+            "version": "0.0.50",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/sqlmodel@0.0.50"
+          }
+        },
+        {
+          "package": {
+            "name": "starlette",
+            "version": "1.7.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/starlette@1.7.0"
+          }
+        },
+        {
+          "package": {
+            "name": "strawberry-graphql",
+            "version": "0.341.3",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/strawberry-graphql@0.341.3"
+          }
+        },
+        {
+          "package": {
+            "name": "termcolor",
+            "version": "3.3.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/termcolor@3.3.0"
+          }
+        },
+        {
+          "package": {
+            "name": "text-unidecode",
+            "version": "1.3",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/text-unidecode@1.3"
+          }
+        },
+        {
+          "package": {
+            "name": "tiangolo/artifact-viewer",
+            "version": "0.0.1",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/tiangolo/artifact-viewer@0.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "tiangolo/issue-manager",
+            "version": "0.8.1",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/tiangolo/issue-manager@0.8.1"
+          }
+        },
+        {
+          "package": {
+            "name": "tiangolo/pr-push",
+            "version": "0.0.4",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/tiangolo/pr-push@0.0.4"
+          }
+        },
+        {
+          "package": {
+            "name": "tiangolo/pr-submit",
+            "version": "0.0.1",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/tiangolo/pr-submit@0.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "tiktoken",
+            "version": "0.12.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/tiktoken@0.12.0"
+          }
+        },
+        {
+          "package": {
+            "name": "tinycss2",
+            "version": "1.5.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/tinycss2@1.5.1"
+          }
+        },
+        {
+          "package": {
+            "name": "tomli",
+            "version": "2.4.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/tomli@2.4.0"
+          }
+        },
+        {
+          "package": {
+            "name": "trio",
+            "version": "0.32.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/trio@0.32.0"
+          }
+        },
+        {
+          "package": {
+            "name": "truststore",
+            "version": "0.10.4",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/truststore@0.10.4"
+          }
+        },
+        {
+          "package": {
+            "name": "ty",
+            "version": "0.0.110",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/ty@0.0.110"
+          }
+        },
+        {
+          "package": {
+            "name": "typer",
+            "version": "0.29.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/typer@0.29.2"
+          }
+        },
+        {
+          "package": {
+            "name": "typing-extensions",
+            "version": "4.16.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/typing-extensions@4.16.0"
+          }
+        },
+        {
+          "package": {
+            "name": "typing-inspection",
+            "version": "0.4.5",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/typing-inspection@0.4.5"
+          }
+        },
+        {
+          "package": {
+            "name": "urllib3",
+            "version": "2.8.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/urllib3@2.8.0"
+          }
+        },
+        {
+          "package": {
+            "name": "uvicorn",
+            "version": "0.40.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/uvicorn@0.40.0"
+          }
+        },
+        {
+          "package": {
+            "name": "uvloop",
+            "version": "0.23.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/uvloop@0.23.0"
+          }
+        },
+        {
+          "package": {
+            "name": "watchdog",
+            "version": "6.0.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/watchdog@6.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "watchfiles",
+            "version": "1.3.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/watchfiles@1.3.0"
+          }
+        },
+        {
+          "package": {
+            "name": "webencodings",
+            "version": "0.5.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/webencodings@0.5.1"
+          }
+        },
+        {
+          "package": {
+            "name": "websockets",
+            "version": "15.0.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/websockets@15.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "werkzeug",
+            "version": "3.1.9",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/werkzeug@3.1.9"
+          }
+        },
+        {
+          "package": {
+            "name": "wrapt",
+            "version": "1.17.3",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/wrapt@1.17.3"
+          }
+        },
+        {
+          "package": {
+            "name": "zensical",
+            "version": "0.0.67",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/zensical@0.0.67"
+          }
+        },
+        {
+          "package": {
+            "name": "zizmor",
+            "version": "1.33.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/zizmor@1.33.1"
+          }
+        },
+        {
+          "package": {
+            "name": "zizmorcore/zizmor-action",
+            "version": "v0.9.2",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/zizmorcore/zizmor-action@v0.9.2"
+          }
+        }
+      ]
+    }
+  ],
+  "experimental_config": {
+    "licenses": {
+      "summary": false,
+      "allowlist": null
+    }
+  }
+}

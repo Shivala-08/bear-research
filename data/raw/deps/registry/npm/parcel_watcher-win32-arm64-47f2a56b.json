@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:13+00:00",
+  "url": "https://registry.npmjs.org/%40parcel%2Fwatcher-win32-arm64/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@parcel/watcher-win32-arm64",
+    "repository": {
+      "url": "git+https://github.com/parcel-bundler/watcher.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/parcel-bundler/watcher#readme"
+  },
+  "note": "network"
+}

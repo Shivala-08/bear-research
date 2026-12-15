@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:41+00:00",
+  "url": "https://registry.npmjs.org/flat-cache/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "flat-cache",
+    "repository": {
+      "url": "git+https://github.com/jaredwray/cacheable.git",
+      "type": "git",
+      "directory": "packages/flat-cache"
+    },
+    "homepage": null
+  },
+  "note": "network"
+}

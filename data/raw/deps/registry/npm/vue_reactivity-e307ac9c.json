@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:20+00:00",
+  "url": "https://registry.npmjs.org/%40vue%2Freactivity/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@vue/reactivity",
+    "repository": {
+      "url": "git+https://github.com/vuejs/core.git",
+      "type": "git",
+      "directory": "packages/reactivity"
+    },
+    "homepage": "https://github.com/vuejs/core/tree/main/packages/reactivity#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:11+00:00",
+  "url": "https://pypi.org/pypi/build/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "build",
+      "project_urls": {
+        "changelog": "https://build.pypa.io/en/stable/changelog.html",
+        "homepage": "https://build.pypa.io",
+        "issues": "https://github.com/pypa/build/issues",
+        "source": "https://github.com/pypa/build"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

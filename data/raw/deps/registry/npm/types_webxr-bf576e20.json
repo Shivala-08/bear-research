@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:18+00:00",
+  "url": "https://registry.npmjs.org/%40types%2Fwebxr/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@types/webxr",
+    "repository": {
+      "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "type": "git",
+      "directory": "types/webxr"
+    },
+    "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/webxr"
+  },
+  "note": "network"
+}

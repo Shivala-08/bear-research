@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:07:35+00:00",
+  "url": "https://pypi.org/pypi/pallets-sphinx-themes/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "Pallets-Sphinx-Themes",
+      "project_urls": {
+        "Chat": "https://discord.gg/pallets",
+        "Donate": "https://palletsprojects.com/donate",
+        "Source": "https://github.com/pallets/pallets-sphinx-themes/"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

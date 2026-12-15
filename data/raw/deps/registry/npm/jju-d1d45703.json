@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:45+00:00",
+  "url": "https://registry.npmjs.org/jju/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "jju",
+    "repository": {
+      "url": "git://github.com/rlidwka/jju",
+      "type": "git"
+    },
+    "homepage": "http://rlidwka.github.io/jju/"
+  },
+  "note": "network"
+}

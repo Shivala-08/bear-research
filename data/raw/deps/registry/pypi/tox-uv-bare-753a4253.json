@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:07:58+00:00",
+  "url": "https://pypi.org/pypi/tox-uv-bare/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "tox-uv-bare",
+      "project_urls": {
+        "Changelog": "https://github.com/tox-dev/tox-uv/blob/main/CHANGELOG.md",
+        "Documentation": "https://github.com/tox-dev/tox-uv#tox-uv",
+        "Homepage": "https://github.com/tox-dev/tox-uv",
+        "Source": "https://github.com/tox-dev/tox-uv",
+        "Tracker": "https://github.com/tox-dev/tox-uv/issues"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

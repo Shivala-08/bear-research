@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:12+00:00",
+  "url": "https://registry.npmjs.org/%40parcel%2Fwatcher-linux-arm64-musl/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@parcel/watcher-linux-arm64-musl",
+    "repository": {
+      "url": "git+https://github.com/parcel-bundler/watcher.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/parcel-bundler/watcher#readme"
+  },
+  "note": "network"
+}

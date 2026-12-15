@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:27:33+00:00",
+  "url": "https://pypi.org/pypi/openai/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "openai",
+      "project_urls": {
+        "Homepage": "https://github.com/openai/openai-python",
+        "Repository": "https://github.com/openai/openai-python"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

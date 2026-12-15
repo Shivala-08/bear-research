@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:04+00:00",
+  "url": "https://registry.npmjs.org/%40asamuzakjp%2Fdom-selector/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@asamuzakjp/dom-selector",
+    "repository": {
+      "url": "git+https://github.com/asamuzaK/domSelector.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/asamuzaK/domSelector#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,22 @@
+{
+  "fetched_at": "2026-12-15T10:07:38+00:00",
+  "url": "https://pypi.org/pypi/pillow/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pillow",
+      "project_urls": {
+        "Changelog": "https://github.com/python-pillow/Pillow/releases",
+        "Documentation": "https://pillow.readthedocs.io",
+        "Funding": "https://tidelift.com/lifter/search/pypi/pillow",
+        "Homepage": "https://python-pillow.org",
+        "Mastodon": "https://fosstodon.org/@pillow",
+        "Release notes": "https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+        "Security": "https://pillow.readthedocs.io/en/stable/handbook/security.html",
+        "Source": "https://github.com/python-pillow/Pillow"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:37+00:00",
+  "url": "https://registry.npmjs.org/ee-first/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "ee-first",
+    "repository": {
+      "url": "https://github.com/jonathanong/ee-first",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jonathanong/ee-first"
+  },
+  "note": "network"
+}

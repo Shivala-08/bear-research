@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:21+00:00",
+  "url": "https://registry.npmjs.org/vue/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "vue",
+    "repository": {
+      "url": "git+https://github.com/vuejs/core.git",
+      "type": "git"
+    },
+    "homepage": "https://vuejs.org/"
+  },
+  "note": "network"
+}

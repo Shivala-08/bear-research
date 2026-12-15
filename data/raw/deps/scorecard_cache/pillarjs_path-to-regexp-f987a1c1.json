@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:08:46+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/pillarjs/path-to-regexp",
+  "http_status": 200,
+  "score": 7.1,
+  "status": "found",
+  "date": "2026-08-28T18:42:16Z",
+  "scorecard_version": "v4.13.1",
+  "error": ""
+}

@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:28:28+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/more-itertools/more-itertools",
+  "http_status": 200,
+  "score": 5.2,
+  "status": "found",
+  "date": "2026-11-16",
+  "scorecard_version": "v5.6.0",
+  "error": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:23+00:00",
+  "url": "https://registry.npmjs.org/wsl-utils/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "wsl-utils",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/wsl-utils.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/wsl-utils#readme"
+  },
+  "note": "network"
+}

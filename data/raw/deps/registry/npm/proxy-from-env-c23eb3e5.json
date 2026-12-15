@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:05+00:00",
+  "url": "https://registry.npmjs.org/proxy-from-env/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "proxy-from-env",
+    "repository": {
+      "url": "git+https://github.com/Rob--W/proxy-from-env.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/Rob--W/proxy-from-env#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:18+00:00",
+  "url": "https://registry.npmjs.org/%40rollup%2Fplugin-inject/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@rollup/plugin-inject",
+    "repository": {
+      "url": "git+https://github.com/rollup/plugins.git",
+      "directory": "packages/inject"
+    },
+    "homepage": "https://github.com/rollup/plugins/tree/master/packages/inject#readme"
+  },
+  "note": "network"
+}

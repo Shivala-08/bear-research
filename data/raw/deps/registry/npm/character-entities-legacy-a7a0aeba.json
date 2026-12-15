@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:27+00:00",
+  "url": "https://registry.npmjs.org/character-entities-legacy/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "character-entities-legacy",
+    "repository": {
+      "url": "git+https://github.com/wooorm/character-entities-legacy.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/wooorm/character-entities-legacy#readme"
+  },
+  "note": "network"
+}

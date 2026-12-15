@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:10+00:00",
+  "url": "https://pypi.org/pypi/argon2-cffi-bindings/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "argon2-cffi-bindings",
+      "project_urls": {
+        "Changelog": "https://github.com/hynek/argon2-cffi-bindings/blob/main/CHANGELOG.md",
+        "Funding": "https://github.com/sponsors/hynek",
+        "GitHub": "https://github.com/hynek/argon2-cffi-bindings",
+        "Tidelift": "https://tidelift.com/?utm_source=lifter&utm_medium=referral&utm_campaign=hynek"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

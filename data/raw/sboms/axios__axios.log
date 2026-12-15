@@ -1,0 +1,9 @@
+$ syft scan dir:/Users/pallav/Downloads/bear/bear-mini-research/.cache/repos/axios__axios -o spdx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/axios__axios.spdx.json -o cyclonedx-json=/Users/pallav/Downloads/bear/bear-mini-research/data/raw/sboms/axios__axios.cdx.json
+started: 2026-12-15T10:20:18+00:00
+finished: 2026-12-15T10:20:19+00:00
+exit_code: 0
+
+--- stdout ---
+
+--- stderr ---
+[0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the given path (which is not ideal)

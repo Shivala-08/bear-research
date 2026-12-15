@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:31+00:00",
+  "url": "https://registry.npmjs.org/binary-extensions/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "binary-extensions",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/binary-extensions.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/binary-extensions#readme"
+  },
+  "note": "network"
+}

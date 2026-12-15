@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:24+00:00",
+  "url": "https://registry.npmjs.org/%40types%2Fpicomatch/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@types/picomatch",
+    "repository": {
+      "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "type": "git",
+      "directory": "types/picomatch"
+    },
+    "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/picomatch"
+  },
+  "note": "network"
+}

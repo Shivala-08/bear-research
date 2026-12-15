@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:08+00:00",
+  "url": "https://pypi.org/pypi/aiohappyeyeballs/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "aiohappyeyeballs",
+      "project_urls": {
+        "Bug Tracker": "https://github.com/aio-libs/aiohappyeyeballs/issues",
+        "Changelog": "https://github.com/aio-libs/aiohappyeyeballs/blob/main/CHANGELOG.md",
+        "Documentation": "https://aiohappyeyeballs.readthedocs.io",
+        "Repository": "https://github.com/aio-libs/aiohappyeyeballs"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

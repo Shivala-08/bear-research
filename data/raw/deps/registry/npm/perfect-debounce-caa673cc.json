@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:02+00:00",
+  "url": "https://registry.npmjs.org/perfect-debounce/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "perfect-debounce",
+    "repository": {
+      "url": "git+https://github.com/unjs/perfect-debounce.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/unjs/perfect-debounce#readme"
+  },
+  "note": "network"
+}

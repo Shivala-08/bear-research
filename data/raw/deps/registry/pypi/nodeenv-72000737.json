@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:33+00:00",
+  "url": "https://pypi.org/pypi/nodeenv/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "nodeenv",
+      "project_urls": {
+        "Homepage": "https://github.com/ekalinin/nodeenv"
+      },
+      "home_page": "https://github.com/ekalinin/nodeenv"
+    }
+  },
+  "note": "network"
+}

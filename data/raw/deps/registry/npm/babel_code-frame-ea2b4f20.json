@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:05:48+00:00",
+  "url": "https://registry.npmjs.org/%40babel%2Fcode-frame/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@babel/code-frame",
+    "repository": {
+      "url": "git+https://github.com/babel/babel.git",
+      "type": "git",
+      "directory": "packages/babel-code-frame"
+    },
+    "homepage": "https://babel.dev/docs/en/next/babel-code-frame"
+  },
+  "note": "network"
+}

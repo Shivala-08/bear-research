@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:28:31+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/prettier/eslint-config-prettier",
+  "http_status": 200,
+  "score": 4.5,
+  "status": "found",
+  "date": "2026-11-23",
+  "scorecard_version": "v5.7.0",
+  "error": ""
+}

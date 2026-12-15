@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:01+00:00",
+  "url": "https://registry.npmjs.org/setimmediate/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "setimmediate",
+    "repository": {
+      "url": "git+https://github.com/yuzujs/setImmediate.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/yuzujs/setImmediate#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:34+00:00",
+  "url": "https://registry.npmjs.org/constantinople/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "constantinople",
+    "repository": {
+      "url": "git+https://github.com/ForbesLindesay/constantinople.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/ForbesLindesay/constantinople#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:05:49+00:00",
+  "url": "https://registry.npmjs.org/%40babel%2Fhelper-globals/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@babel/helper-globals",
+    "repository": {
+      "url": "git+https://github.com/babel/babel.git",
+      "type": "git",
+      "directory": "packages/babel-helper-globals"
+    },
+    "homepage": "https://github.com/babel/babel#readme"
+  },
+  "note": "network"
+}

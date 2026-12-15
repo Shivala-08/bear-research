@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:10+00:00",
+  "url": "https://registry.npmjs.org/%40jridgewell%2Fset-array/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@jridgewell/set-array",
+    "repository": {
+      "url": "git+https://github.com/jridgewell/set-array.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jridgewell/set-array#readme"
+  },
+  "note": "network"
+}

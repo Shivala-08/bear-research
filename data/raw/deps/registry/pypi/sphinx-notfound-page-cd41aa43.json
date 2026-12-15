@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:07:56+00:00",
+  "url": "https://pypi.org/pypi/sphinx-notfound-page/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "sphinx-notfound-page",
+      "project_urls": {
+        "Documentation": "https://sphinx-notfound-page.readthedocs.io/",
+        "Source": "https://github.com/readthedocs/sphinx-notfound-page",
+        "Tracker": "https://github.com/readthedocs/sphinx-notfound-page/issues"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

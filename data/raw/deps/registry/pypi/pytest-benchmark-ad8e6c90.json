@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:41+00:00",
+  "url": "https://pypi.org/pypi/pytest-benchmark/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pytest-benchmark",
+      "project_urls": {
+        "Changelog": "https://pytest-benchmark.readthedocs.io/en/latest/changelog.html",
+        "Documentation": "https://pytest-benchmark.readthedocs.io/",
+        "Issue Tracker": "https://github.com/ionelmc/pytest-benchmark/issues",
+        "Sources": "https://github.com/ionelmc/pytest-benchmark"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

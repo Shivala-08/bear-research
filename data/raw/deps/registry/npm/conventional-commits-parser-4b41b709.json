@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:34+00:00",
+  "url": "https://registry.npmjs.org/conventional-commits-parser/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "conventional-commits-parser",
+    "repository": {
+      "url": "https://github.com/conventional-changelog/conventional-changelog.git",
+      "type": "git",
+      "directory": "packages/conventional-commits-parser"
+    },
+    "homepage": "https://conventional-changelog.js.org/commits-parser/"
+  },
+  "note": "network"
+}

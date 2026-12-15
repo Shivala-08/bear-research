@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:08:01+00:00",
+  "url": "https://pypi.org/pypi/wcwidth/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "wcwidth",
+      "project_urls": {
+        "Homepage": "https://github.com/jquast/wcwidth"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

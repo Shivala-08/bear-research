@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:19+00:00",
+  "url": "https://registry.npmjs.org/unicorn-magic/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "unicorn-magic",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/unicorn-magic.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/unicorn-magic#readme"
+  },
+  "note": "network"
+}

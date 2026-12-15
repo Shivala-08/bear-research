@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:22+00:00",
+  "url": "https://pypi.org/pypi/httpx2/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "httpx2",
+      "project_urls": {
+        "Changelog": "https://github.com/pydantic/httpx2/blob/main/src/httpx2/CHANGELOG.md",
+        "Homepage": "https://github.com/pydantic/httpx2",
+        "Source": "https://github.com/pydantic/httpx2"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

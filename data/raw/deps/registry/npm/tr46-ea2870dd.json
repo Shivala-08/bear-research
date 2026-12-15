@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:04+00:00",
+  "url": "https://registry.npmjs.org/tr46/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "tr46",
+    "repository": {
+      "url": "git+https://github.com/jsdom/tr46.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jsdom/tr46#readme"
+  },
+  "note": "network"
+}

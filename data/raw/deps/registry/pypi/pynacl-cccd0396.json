@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:40+00:00",
+  "url": "https://pypi.org/pypi/pynacl/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "PyNaCl",
+      "project_urls": {
+        "Bug Tracker": "https://github.com/pyca/pynacl/issues",
+        "Documentation": "https://pynacl.readthedocs.io",
+        "Homepage": "https://github.com/pyca/pynacl"
+      },
+      "home_page": "https://github.com/pyca/pynacl/"
+    }
+  },
+  "note": "network"
+}

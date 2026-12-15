@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:25+00:00",
+  "url": "https://pypi.org/pypi/backports-functools-lru-cache/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "backports.functools-lru-cache",
+      "project_urls": {
+        "Homepage": "https://github.com/jaraco/backports.functools_lru_cache"
+      },
+      "home_page": "https://github.com/jaraco/backports.functools_lru_cache"
+    }
+  },
+  "note": "network"
+}

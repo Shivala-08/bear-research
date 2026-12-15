@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:54+00:00",
+  "url": "https://registry.npmjs.org/lru-cache/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "lru-cache",
+    "repository": {
+      "url": "git+ssh://git@github.com/isaacs/node-lru-cache.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/isaacs/node-lru-cache#readme"
+  },
+  "note": "network"
+}

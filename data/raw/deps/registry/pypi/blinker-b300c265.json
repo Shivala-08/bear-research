@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:07:25+00:00",
+  "url": "https://pypi.org/pypi/blinker/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "blinker",
+      "project_urls": {
+        "Chat": "https://discord.gg/pallets",
+        "Documentation": "https://blinker.readthedocs.io",
+        "Source": "https://github.com/pallets-eco/blinker/"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

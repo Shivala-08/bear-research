@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:27:09+00:00",
+  "url": "https://pypi.org/pypi/a2wsgi/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "a2wsgi",
+      "project_urls": {
+        "homepage": "https://github.com/abersheeran/a2wsgi",
+        "repository": "https://github.com/abersheeran/a2wsgi"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

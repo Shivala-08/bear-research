@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:35+00:00",
+  "url": "https://registry.npmjs.org/define-lazy-prop/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "define-lazy-prop",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/define-lazy-prop.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/define-lazy-prop#readme"
+  },
+  "note": "network"
+}

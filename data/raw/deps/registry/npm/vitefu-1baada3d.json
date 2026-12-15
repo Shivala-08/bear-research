@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:06+00:00",
+  "url": "https://registry.npmjs.org/vitefu/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "vitefu",
+    "repository": {
+      "url": "git+https://github.com/svitejs/vitefu.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/svitejs/vitefu#readme"
+  },
+  "note": "network"
+}

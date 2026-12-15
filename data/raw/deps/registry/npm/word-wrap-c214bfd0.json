@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:08+00:00",
+  "url": "https://registry.npmjs.org/word-wrap/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "word-wrap",
+    "repository": {
+      "url": "git+https://github.com/jonschlinkert/word-wrap.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jonschlinkert/word-wrap"
+  },
+  "note": "network"
+}

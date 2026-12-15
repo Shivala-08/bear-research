@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:21+00:00",
+  "url": "https://registry.npmjs.org/vite/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "vite",
+    "repository": {
+      "url": "git+https://github.com/vitejs/vite.git",
+      "type": "git",
+      "directory": "packages/vite"
+    },
+    "homepage": "https://vite.dev"
+  },
+  "note": "network"
+}

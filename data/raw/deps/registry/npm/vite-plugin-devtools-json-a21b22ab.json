@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:06+00:00",
+  "url": "https://registry.npmjs.org/vite-plugin-devtools-json/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "vite-plugin-devtools-json",
+    "repository": {
+      "url": "git+https://github.com/ChromeDevTools/vite-plugin-devtools-json.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/ChromeDevTools/vite-plugin-devtools-json#readme"
+  },
+  "note": "network"
+}

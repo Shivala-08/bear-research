@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:41+00:00",
+  "url": "https://pypi.org/pypi/pytest-memray/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pytest-memray",
+      "project_urls": {
+        "Bug Tracker": "https://github.com/bloomberg/pytest-memray/issues",
+        "Documentation": "https://pytest-memray.readthedocs.io",
+        "Source Code": "https://github.com/bloomberg/pytest-memray"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

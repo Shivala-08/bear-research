@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:36+00:00",
+  "url": "https://registry.npmjs.org/destroy/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "destroy",
+    "repository": {
+      "url": "git+https://github.com/stream-utils/destroy.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/stream-utils/destroy#readme"
+  },
+  "note": "network"
+}

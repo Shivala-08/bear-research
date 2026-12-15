@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:00+00:00",
+  "url": "https://registry.npmjs.org/rollup-plugin-esbuild/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "rollup-plugin-esbuild",
+    "repository": {
+      "url": "git+https://github.com/egoist/rollup-plugin-esbuild.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/egoist/rollup-plugin-esbuild#readme"
+  },
+  "note": "network"
+}

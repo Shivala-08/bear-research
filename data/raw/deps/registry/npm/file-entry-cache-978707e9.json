@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:40+00:00",
+  "url": "https://registry.npmjs.org/file-entry-cache/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "file-entry-cache",
+    "repository": {
+      "url": "git+https://github.com/jaredwray/cacheable.git",
+      "type": "git",
+      "directory": "packages/file-entry-cache"
+    },
+    "homepage": null
+  },
+  "note": "network"
+}

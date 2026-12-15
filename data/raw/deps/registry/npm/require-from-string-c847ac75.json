@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:07+00:00",
+  "url": "https://registry.npmjs.org/require-from-string/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "require-from-string",
+    "repository": {
+      "url": "git+https://github.com/floatdrop/require-from-string.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/floatdrop/require-from-string#readme"
+  },
+  "note": "network"
+}

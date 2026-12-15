@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:49+00:00",
+  "url": "https://registry.npmjs.org/locate-character/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "locate-character",
+    "repository": {
+      "url": "git+https://gitlab.com/Rich-Harris/locate-character.git",
+      "type": "git"
+    },
+    "homepage": "https://gitlab.com/Rich-Harris/locate-character#README"
+  },
+  "note": "network"
+}

@@ -1,0 +1,21 @@
+{
+  "fetched_at": "2026-12-15T10:27:47+00:00",
+  "url": "https://pypi.org/pypi/rpds-py/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "rpds-py",
+      "project_urls": {
+        "Documentation": "https://rpds.readthedocs.io/",
+        "Funding": "https://github.com/sponsors/Julian",
+        "Homepage": "https://github.com/crate-py/rpds",
+        "Issues": "https://github.com/crate-py/rpds/issues/",
+        "Source": "https://github.com/crate-py/rpds",
+        "Tidelift": "https://tidelift.com/subscription/pkg/pypi-rpds-py?utm_source=pypi-rpds-py&utm_medium=referral&utm_campaign=pypi-link",
+        "Upstream": "https://github.com/orium/rpds"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

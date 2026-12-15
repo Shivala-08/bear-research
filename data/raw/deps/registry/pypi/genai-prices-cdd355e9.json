@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:20+00:00",
+  "url": "https://pypi.org/pypi/genai-prices/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "genai-prices",
+      "project_urls": {
+        "Changelog": "https://github.com/pydantic/genai-prices/releases",
+        "Homepage": "https://github.com/pydantic/genai-prices",
+        "Source": "https://github.com/pydantic/genai-prices"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

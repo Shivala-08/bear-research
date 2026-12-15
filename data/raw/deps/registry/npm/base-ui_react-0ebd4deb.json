@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:05:52+00:00",
+  "url": "https://registry.npmjs.org/%40base-ui%2Freact/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@base-ui/react",
+    "repository": {
+      "url": "git+https://github.com/mui/base-ui.git",
+      "type": "git",
+      "directory": "packages/react"
+    },
+    "homepage": "https://base-ui.com"
+  },
+  "note": "network"
+}

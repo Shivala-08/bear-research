@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:22+00:00",
+  "url": "https://pypi.org/pypi/googleapis-common-protos/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "googleapis-common-protos",
+      "project_urls": {
+        "Repository": "https://github.com/googleapis/google-cloud-python/tree/main/packages/googleapis-common-protos"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

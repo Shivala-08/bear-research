@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:22+00:00",
+  "url": "https://registry.npmjs.org/%40swc%2Ftypes/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@swc/types",
+    "repository": {
+      "url": "git+https://github.com/swc-project/swc.git",
+      "type": "git",
+      "directory": "packages/types"
+    },
+    "homepage": "https://swc.rs"
+  },
+  "note": "network"
+}

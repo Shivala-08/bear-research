@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:05:53+00:00",
+  "url": "https://registry.npmjs.org/%40esbuild%2Fandroid-arm/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@esbuild/android-arm",
+    "repository": {
+      "url": "git+https://github.com/evanw/esbuild.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/evanw/esbuild#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:09:06+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/urllib3/urllib3",
+  "http_status": 200,
+  "score": 8.6,
+  "status": "found",
+  "date": "2026-12-15T06:54:42Z",
+  "scorecard_version": "v5.7.0",
+  "error": ""
+}

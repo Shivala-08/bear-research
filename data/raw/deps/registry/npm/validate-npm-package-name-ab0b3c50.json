@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:20+00:00",
+  "url": "https://registry.npmjs.org/validate-npm-package-name/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "validate-npm-package-name",
+    "repository": {
+      "url": "git+https://github.com/npm/validate-npm-package-name.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/npm/validate-npm-package-name"
+  },
+  "note": "network"
+}

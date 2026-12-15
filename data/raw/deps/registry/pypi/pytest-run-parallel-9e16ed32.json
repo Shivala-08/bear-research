@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:41+00:00",
+  "url": "https://pypi.org/pypi/pytest-run-parallel/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pytest-run-parallel",
+      "project_urls": {
+        "Repository": "https://github.com/Quansight-Labs/pytest-run-parallel"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

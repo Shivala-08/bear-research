@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:08+00:00",
+  "url": "https://registry.npmjs.org/zimmerframe/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "zimmerframe",
+    "repository": {
+      "url": "git+https://github.com/sveltejs/zimmerframe.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sveltejs/zimmerframe#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,13 @@
+{
+  "fetched_at": "2026-12-15T10:07:08+00:00",
+  "url": "https://registry.npmjs.org/rettime/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "rettime",
+    "repository": {
+      "url": "https://github.com/kettanaito/rettime"
+    },
+    "homepage": null
+  },
+  "note": "network"
+}

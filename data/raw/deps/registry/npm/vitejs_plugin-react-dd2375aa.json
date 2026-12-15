@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:19+00:00",
+  "url": "https://registry.npmjs.org/%40vitejs%2Fplugin-react/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@vitejs/plugin-react",
+    "repository": {
+      "url": "git+https://github.com/vitejs/vite-plugin-react.git",
+      "type": "git",
+      "directory": "packages/plugin-react"
+    },
+    "homepage": "https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:51+00:00",
+  "url": "https://registry.npmjs.org/node-addon-api/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "node-addon-api",
+    "repository": {
+      "url": "git://github.com/nodejs/node-addon-api.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/nodejs/node-addon-api"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:03+00:00",
+  "url": "https://registry.npmjs.org/supports-preserve-symlinks-flag/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "supports-preserve-symlinks-flag",
+    "repository": {
+      "url": "git+https://github.com/inspect-js/node-supports-preserve-symlinks-flag.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/inspect-js/node-supports-preserve-symlinks-flag#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:09+00:00",
+  "url": "https://registry.npmjs.org/%40eslint%2Fobject-schema/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@eslint/object-schema",
+    "repository": {
+      "url": "git+https://github.com/eslint/rewrite.git",
+      "type": "git",
+      "directory": "packages/object-schema"
+    },
+    "homepage": "https://github.com/eslint/rewrite/tree/main/packages/object-schema#readme"
+  },
+  "note": "network"
+}

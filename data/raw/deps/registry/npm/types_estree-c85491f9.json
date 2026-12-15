@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:16+00:00",
+  "url": "https://registry.npmjs.org/%40types%2Festree/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@types/estree",
+    "repository": {
+      "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "type": "git",
+      "directory": "types/estree"
+    },
+    "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/estree"
+  },
+  "note": "network"
+}

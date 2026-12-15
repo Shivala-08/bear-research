@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:40+00:00",
+  "url": "https://registry.npmjs.org/fast-json-stable-stringify/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "fast-json-stable-stringify",
+    "repository": {
+      "url": "git://github.com/epoberezkin/fast-json-stable-stringify.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/epoberezkin/fast-json-stable-stringify"
+  },
+  "note": "network"
+}

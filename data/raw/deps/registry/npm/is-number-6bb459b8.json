@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:51+00:00",
+  "url": "https://registry.npmjs.org/is-number/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-number",
+    "repository": {
+      "url": "git+https://github.com/jonschlinkert/is-number.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jonschlinkert/is-number"
+  },
+  "note": "network"
+}

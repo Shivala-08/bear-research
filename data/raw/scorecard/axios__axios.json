@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-15T15:49:33+05:30",
+  "repo": {
+    "name": "github.com/axios/axios",
+    "commit": "26fd9fd43a0c8690341a4254abcd60649c27e9c2"
+  },
+  "scorecard": {
+    "version": "v5.7.0",
+    "commit": "d7552fb3cdc05e9f6426177d3328887304fce554"
+  },
+  "score": 6.8,
+  "checks": [
+    {
+      "details": null,
+      "score": 10,
+      "reason": "no binaries found in the repo",
+      "name": "Binary-Artifacts",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts",
+        "short": "Determines if the project has generated executable (binary) artifacts in the source repository."
+      }
+    },
+    {
+      "details": [
+        "Info: 'allow deletion' disabled on branch 'v1.x'",
+        "Info: 'allow deletion' disabled on branch 'v0.x'",
+        "Info: 'force pushes' disabled on branch 'v1.x'",
+        "Info: 'force pushes' disabled on branch 'v0.x'",
+        "Warn: 'branch protection settings apply to administrators' is disabled on branch 'v1.x'",
+        "Warn: 'branch protection settings apply to administrators' is disabled on branch 'v0.x'",
+        "Warn: 'stale review dismissal' is disabled on branch 'v1.x'",
+        "Warn: 'stale review dismissal' is disabled on branch 'v0.x'",
+        "Warn: required approving review count is 1 on branch 'v1.x'",
+        "Warn: required approving review count is 1 on branch 'v0.x'",
+        "Warn: codeowners review is not required on branch 'v1.x'",
+        "Warn: codeowners review is not required on branch 'v0.x'",
+        "Warn: 'last push approval' is disabled on branch 'v1.x'",
+        "Warn: 'last push approval' is disabled on branch 'v0.x'",
+        "Info: 'up-to-date branches' is required to merge on branch 'v1.x'",
+        "Info: 'up-to-date branches' is required to merge on branch 'v0.x'",
+        "Info: status check found to merge onto on branch 'v1.x'",
+        "Info: status check found to merge onto on branch 'v0.x'",
+        "Info: PRs are required in order to make changes on branch 'v1.x'",
+        "Info: PRs are required in order to make changes on branch 'v0.x'"
+      ],
+      "score": 5,
+      "reason": "branch protection is not maximal on development and all release branches",
+      "name": "Branch-Protection",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection",
+        "short": "Determines if the default and release branches are protected with GitHub's branch protection settings."
+      }
+    },
+    {
+      "details": null,
+      "score": 0,
+      "reason": "0 out of 30 merged PRs checked by a CI test -- score normalized to 0",
+      "name": "CI-Tests",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#ci-tests",
+        "short": "Determines if the project runs tests before pull requests are merged."
+      }
+    },
+    {
+      "details": null,
+      "score": 0,
+      "reason": "no effort to earn an OpenSSF best practices badge detected",
+      "name": "CII-Best-Practices",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices",
+        "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge."
+      }
+    },
+    {
+      "details": null,
+      "score": 7,
+      "reason": "Found 12/16 approved changesets -- score normalized to 7",
+      "name": "Code-Review",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review",
+        "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged."
+      }
+    },
+    {
+      "details": [
+        "Info: found contributions from: Azure, Elite-Four, PyLadiesDenver, ReactWeek, SyaOS, axios, cuttlesoft, date-fns, django, dotnet, github, githubnext, gitpoint, google, hammerjs, javascriptair, mdx-js, meta, micromark, microsoft, onboardiq, openai, orangepoplabs, python, react, react-rally, reactjs, redotjs, rehypejs, remarkjs, requests, retextjs, sensedia, shipmight, sm-fe, styled-components, syntax-tree, transloadit, twinklyjs, umbrellaco, unifiedjs, vfile, volarjs, vscode-icons, web-platform-tests, webpack-contrib, \u200csun yat-sen university"
+      ],
+      "score": 10,
+      "reason": "project has 47 contributing companies or organizations",
+      "name": "Contributors",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#contributors",
+        "short": "Determines if the project has a set of contributors from multiple organizations (e.g., companies)."
+      }
+    },
+    {
+      "details": null,
+      "score": 10,
+      "reason": "no dangerous workflow patterns detected",
+      "name": "Dangerous-Workflow",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dangerous-workflow",
+        "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns."
+      }
+    },
+    {
+      "details": [
+        "Info: detected update tool: Dependabot: .github/dependabot.yml:1"
+      ],
+      "score": 10,
+      "reason": "update tool detected",
+      "name": "Dependency-Update-Tool",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dependency-update-tool",
+        "short": "Determines if the project uses a dependency update tool."
+      }
+    },
+    {
+      "details": [
+        "Warn: no fuzzer integrations found"
+      ],
+      "score": 0,
+      "reason": "project is not fuzzed",
+      "name": "Fuzzing",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing",
+        "short": "Determines if the project uses fuzzing."
+      }
+    },
+    {
+      "details": [
+        "Info: project has a license file: LICENSE:0",
+        "Info: FSF or OSI recognized license: MIT License: LICENSE:0"
+      ],
+      "score": 10,
+      "reason": "license file detected",
+      "name": "License",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#license",
+        "short": "Determines if the project has defined a license."
+      }
+    },
+    {
+      "details": null,
+      "score": 10,
+      "reason": "30 commit(s) and 3 issue activity found in the last 90 days -- score normalized to 10",
+      "name": "Maintained",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#maintained",
+        "short": "Determines if the project is \"actively maintained\"."
+      }
+    },
+    {
+      "details": [
+        "Info: Project packages its releases by way of GitHub Actions.: .github/workflows/publish.yml:13"
+      ],
+      "score": 10,
+      "reason": "packaging workflow detected",
+      "name": "Packaging",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#packaging",
+        "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall."
+      }
+    },
+    {
+      "details": [
+        "Warn: npmCommand not pinned by hash: .github/workflows/release-branch.yml:212",
+        "Warn: npmCommand not pinned by hash: .github/workflows/release-branch.yml:216",
+        "Warn: npmCommand not pinned by hash: .github/workflows/release-branch.yml:95",
+        "Warn: npmCommand not pinned by hash: .github/workflows/release-branch.yml:99",
+        "Warn: npmCommand not pinned by hash: .github/workflows/release-branch.yml:134",
+        "Warn: npmCommand not pinned by hash: .github/workflows/release-branch.yml:138",
+        "Warn: npmCommand not pinned by hash: .github/workflows/release-branch.yml:173",
+        "Warn: npmCommand not pinned by hash: .github/workflows/release-branch.yml:177",
+        "Warn: npmCommand not pinned by hash: .github/workflows/run-ci.yml:196",
+        "Warn: npmCommand not pinned by hash: .github/workflows/run-ci.yml:200",
+        "Warn: npmCommand not pinned by hash: .github/workflows/run-ci.yml:235",
+        "Warn: npmCommand not pinned by hash: .github/workflows/run-ci.yml:239",
+        "Warn: npmCommand not pinned by hash: .github/workflows/run-ci.yml:118",
+        "Warn: npmCommand not pinned by hash: .github/workflows/run-ci.yml:122",
+        "Warn: npmCommand not pinned by hash: .github/workflows/run-ci.yml:161",
+        "Info:  55 out of  55 GitHub-owned GitHubAction dependencies pinned",
+        "Info:   7 out of   7 third-party GitHubAction dependencies pinned",
+        "Info:   9 out of  24 npmCommand dependencies pinned"
+      ],
+      "score": 6,
+      "reason": "dependency not pinned by hash detected -- score normalized to 6",
+      "name": "Pinned-Dependencies",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies",
+        "short": "Determines if the project has declared and pinned the dependencies of its build process."
+      }
+    },
+    {
+      "details": [
+        "Warn: 0 commits out of 30 are checked with a SAST tool"
+      ],
+      "score": 0,
+      "reason": "SAST tool is not run on all commits -- score normalized to 0",
+      "name": "SAST",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast",
+        "short": "Determines if the project uses static code analysis."
+      }
+    },
+    {
+      "details": [
+        "Info: security policy file detected: SECURITY.md:1",
+        "Info: Found linked content: SECURITY.md:1",
+        "Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1",
+        "Info: Found text in security policy: SECURITY.md:1"
+      ],
+      "score": 10,
+      "reason": "security policy file detected",
+      "name": "Security-Policy",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy",
+        "short": "Determines if the project has published a security policy."
+      }
+    },
+    {
+      "details": null,
+      "score": -1,
+      "reason": "no releases found",
+      "name": "Signed-Releases",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#signed-releases",
+        "short": "Determines if the project cryptographically signs release artifacts."
+      }
+    },
+    {
+      "details": [
+        "Info: jobLevel 'models' permission set to 'read': .github/workflows/moderator.yml:17",
+        "Info: jobLevel 'contents' permission set to 'read': .github/workflows/moderator.yml:18",
+        "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/release-branch.yml:294",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/bundle-size.yml:10",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/lockfile-lint.yml:16",
+        "Warn: no topLevel permission defined: .github/workflows/moderator.yml:1",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/publish.yml:9",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/release-branch.yml:20",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/run-ci.yml:8",
+        "Info: topLevel 'contents' permission set to 'read': .github/workflows/verify-build-reproducibility.yml:15",
+        "Info: found token with 'none' permissions: .github/workflows/zizmor.yml:1"
+      ],
+      "score": 9,
+      "reason": "detected GitHub workflow tokens with excessive permissions",
+      "name": "Token-Permissions",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions",
+        "short": "Determines if the project's workflows follow the principle of least privilege."
+      }
+    },
+    {
+      "details": [
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-4w7w-66w2-5vf9",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-587h-7wmj-h5pm",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-698v-4r3x-3vcv",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-9jrq-w75r-8gcw",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-fx2h-pf6j-xcff",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-r825-w8mm-5pxw",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-rq7h-c2jc-7f22",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-v6wh-96g9-6wx3",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-73rr-hh4g-fpgx",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-c6wh-w8c3-cv3g",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-2883-xcg3-v3hh",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-52cp-r559-cp3m",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-5p4m-2wfm-xmqj",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-h67p-54hq-rp68",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-mh29-5h37-fv8m",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-23c5-xmqv-rm74",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-3ppc-4f35-3m26",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-7r86-cg39-jmmj",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-28wg-ghj8-5hjv",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-2v37-7h3g-55p8",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-mwcw-c2x4-8c55",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-xwg4-73v4-xw9w",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-5c6j-r48x-rmvq",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-76p7-773f-r4q5",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-m5mm-p8h7-m29v",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-qj8w-gfj5-8c6v",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-3g3m-2fjr-6pw4",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-c859-jr93-m5j4",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-g3hv-75wg-m249"
+      ],
+      "score": 0,
+      "reason": "29 existing vulnerabilities detected",
+      "name": "Vulnerabilities",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#vulnerabilities",
+        "short": "Determines if the project has open, known unfixed vulnerabilities."
+      }
+    }
+  ],
+  "metadata": null
+}

@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:07:58+00:00",
+  "url": "https://pypi.org/pypi/urllib3/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "urllib3",
+      "project_urls": {
+        "Changelog": "https://github.com/urllib3/urllib3/blob/main/CHANGES.rst",
+        "Code": "https://github.com/urllib3/urllib3",
+        "Documentation": "https://urllib3.readthedocs.io",
+        "Issue tracker": "https://github.com/urllib3/urllib3/issues",
+        "Security policy": "https://urllib3.readthedocs.io/en/latest/security.html"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

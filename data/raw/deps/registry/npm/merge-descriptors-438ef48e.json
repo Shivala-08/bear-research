@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:56+00:00",
+  "url": "https://registry.npmjs.org/merge-descriptors/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "merge-descriptors",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/merge-descriptors.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/merge-descriptors#readme"
+  },
+  "note": "network"
+}

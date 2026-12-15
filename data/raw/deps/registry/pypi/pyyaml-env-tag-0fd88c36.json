@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:42+00:00",
+  "url": "https://pypi.org/pypi/pyyaml-env-tag/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pyyaml-env-tag",
+      "project_urls": {
+        "Bug Tracker": "https://github.com/waylan/pyyaml-env-tag/issues",
+        "Homepage": "https://github.com/waylan/pyyaml-env-tag",
+        "Repository": "https://github.com/waylan/pyyaml-env-tag"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:43+00:00",
+  "url": "https://pypi.org/pypi/requests-toolbelt/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "requests-toolbelt",
+      "project_urls": {
+        "Changelog": "https://github.com/requests/toolbelt/blob/master/HISTORY.rst",
+        "Homepage": "https://toolbelt.readthedocs.io/",
+        "Source": "https://github.com/requests/toolbelt"
+      },
+      "home_page": "https://toolbelt.readthedocs.io/"
+    }
+  },
+  "note": "network"
+}

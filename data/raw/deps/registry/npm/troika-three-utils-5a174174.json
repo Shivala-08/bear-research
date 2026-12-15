@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:17+00:00",
+  "url": "https://registry.npmjs.org/troika-three-utils/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "troika-three-utils",
+    "repository": {
+      "url": "git+https://github.com/protectwise/troika.git",
+      "type": "git",
+      "directory": "packages/troika-three-utils"
+    },
+    "homepage": "https://github.com/protectwise/troika#readme"
+  },
+  "note": "network"
+}

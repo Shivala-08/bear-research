@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:03+00:00",
+  "url": "https://registry.npmjs.org/postcss/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "postcss",
+    "repository": {
+      "url": "git+https://github.com/postcss/postcss.git",
+      "type": "git"
+    },
+    "homepage": "https://postcss.org/"
+  },
+  "note": "network"
+}

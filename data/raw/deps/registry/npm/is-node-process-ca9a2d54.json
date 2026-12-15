@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:50+00:00",
+  "url": "https://registry.npmjs.org/is-node-process/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-node-process",
+    "repository": {
+      "url": "git+https://github.com/mswjs/is-node-process.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/mswjs/is-node-process#readme"
+  },
+  "note": "network"
+}

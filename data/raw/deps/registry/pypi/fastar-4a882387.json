@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:20+00:00",
+  "url": "https://pypi.org/pypi/fastar/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "fastar",
+      "project_urls": {
+        "documentation": "https://github.com/DoctorJohn/fastar",
+        "homepage": "https://github.com/DoctorJohn/fastar",
+        "repository": "https://github.com/DoctorJohn/fastar"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

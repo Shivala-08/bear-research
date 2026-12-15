@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:20+00:00",
+  "url": "https://registry.npmjs.org/%40vue%2Fruntime-core/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@vue/runtime-core",
+    "repository": {
+      "url": "git+https://github.com/vuejs/core.git",
+      "type": "git",
+      "directory": "packages/runtime-core"
+    },
+    "homepage": "https://github.com/vuejs/core/tree/main/packages/runtime-core#readme"
+  },
+  "note": "network"
+}

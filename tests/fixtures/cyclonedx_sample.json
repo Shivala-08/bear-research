@@ -1,0 +1,127 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "author": "anchore",
+          "name": "syft",
+          "version": "1.57.2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "pkg:npm/%40auth/core@0.41.2?package-id=0ffece18a031f7f4",
+      "type": "library",
+      "name": "@auth/core",
+      "version": "0.41.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:\\@auth\\/core:\\@auth\\/core:0.41.2:*:*:*:*:*:*:*",
+      "purl": "pkg:npm/%40auth/core@0.41.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "javascript-lock-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "javascript"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "npm"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "javascript-npm-package-lock-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/package-lock.json"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:npm/%40auth/prisma-adapter@2.11.2?package-id=4ab669ac6a4fbe9e",
+      "type": "library",
+      "name": "@auth/prisma-adapter",
+      "version": "2.11.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:\\@auth\\/prisma-adapter:\\@auth\\/prisma-adapter:2.11.2:*:*:*:*:*:*:*",
+      "purl": "pkg:npm/%40auth/prisma-adapter@2.11.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "javascript-lock-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "javascript"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "npm"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "javascript-npm-package-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@auth\\/prisma-adapter:\\@auth\\/prisma_adapter:2.11.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@auth\\/prisma_adapter:\\@auth\\/prisma-adapter:2.11.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@auth\\/prisma_adapter:\\@auth\\/prisma_adapter:2.11.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@auth\\/prisma:\\@auth\\/prisma-adapter:2.11.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@auth\\/prisma:\\@auth\\/prisma_adapter:2.11.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/package-lock.json"
+        }
+      ]
+    },
+    {
+      "bom-ref": "7561d461b00ff11d",
+      "type": "file",
+      "name": "/.github/workflows/ci.yml",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "0519442b62bb1a7c781a88797047ad21217c50c3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e13c9b30d15669e674dcc05dd42f3763250b54e3626ba2e250ac328e077432d3"
+        }
+      ]
+    }
+  ]
+}

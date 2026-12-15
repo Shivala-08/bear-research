@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:39+00:00",
+  "url": "https://registry.npmjs.org/eslint-plugin-svelte/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "eslint-plugin-svelte",
+    "repository": {
+      "url": "git+https://github.com/sveltejs/eslint-plugin-svelte.git",
+      "type": "git",
+      "directory": "packages/eslint-plugin-svelte"
+    },
+    "homepage": "https://sveltejs.github.io/eslint-plugin-svelte"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:24+00:00",
+  "url": "https://registry.npmjs.org/before-after-hook/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "before-after-hook",
+    "repository": {
+      "url": "git+https://github.com/gr2m/before-after-hook.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/gr2m/before-after-hook#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:07+00:00",
+  "url": "https://registry.npmjs.org/webidl-conversions/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "webidl-conversions",
+    "repository": {
+      "url": "git+https://github.com/jsdom/webidl-conversions.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jsdom/webidl-conversions#readme"
+  },
+  "note": "network"
+}

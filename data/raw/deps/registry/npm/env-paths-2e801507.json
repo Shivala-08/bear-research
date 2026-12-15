@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:38+00:00",
+  "url": "https://registry.npmjs.org/env-paths/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "env-paths",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/env-paths.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/env-paths#readme"
+  },
+  "note": "network"
+}

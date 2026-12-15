@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:05:49+00:00",
+  "url": "https://registry.npmjs.org/%40babel%2Fhelper-module-imports/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@babel/helper-module-imports",
+    "repository": {
+      "url": "git+https://github.com/babel/babel.git",
+      "type": "git",
+      "directory": "packages/babel-helper-module-imports"
+    },
+    "homepage": "https://babel.dev/docs/en/next/babel-helper-module-imports"
+  },
+  "note": "network"
+}

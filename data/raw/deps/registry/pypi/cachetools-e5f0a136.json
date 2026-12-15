@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:07:25+00:00",
+  "url": "https://pypi.org/pypi/cachetools/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "cachetools",
+      "project_urls": {
+        "Changelog": "https://github.com/tkem/cachetools/blob/master/CHANGELOG.rst",
+        "Documentation": "https://cachetools.readthedocs.io/en/stable/",
+        "Homepage": "https://github.com/tkem/cachetools/",
+        "Issues": "https://github.com/tkem/cachetools/issues",
+        "Repository": "https://github.com/tkem/cachetools/",
+        "Source": "https://github.com/tkem/cachetools/"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

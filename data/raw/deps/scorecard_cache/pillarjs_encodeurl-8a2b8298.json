@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:08:45+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/pillarjs/encodeurl",
+  "http_status": 200,
+  "score": 6.3,
+  "status": "found",
+  "date": "2025-12-01T21:27:53Z",
+  "scorecard_version": "v4.13.1",
+  "error": ""
+}

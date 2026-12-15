@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:52+00:00",
+  "url": "https://pypi.org/pypi/time-machine/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "time-machine",
+      "project_urls": {
+        "Changelog": "https://time-machine.readthedocs.io/en/latest/changelog.html",
+        "Documentation": "https://time-machine.readthedocs.io/",
+        "Funding": "https://adamj.eu/books/",
+        "Repository": "https://github.com/adamchainz/time-machine"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

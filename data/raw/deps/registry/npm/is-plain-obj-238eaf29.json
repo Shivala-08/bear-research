@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:51+00:00",
+  "url": "https://registry.npmjs.org/is-plain-obj/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-plain-obj",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/is-plain-obj.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/is-plain-obj#readme"
+  },
+  "note": "network"
+}

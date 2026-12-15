@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:19+00:00",
+  "url": "https://registry.npmjs.org/%40rsvelte%2Fcli-darwin-arm64/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@rsvelte/cli-darwin-arm64",
+    "repository": {
+      "url": "git+https://github.com/baseballyama/rsvelte.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/baseballyama/rsvelte#readme"
+  },
+  "note": "network"
+}

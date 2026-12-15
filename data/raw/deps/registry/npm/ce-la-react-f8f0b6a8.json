@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:26+00:00",
+  "url": "https://registry.npmjs.org/ce-la-react/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "ce-la-react",
+    "repository": {
+      "url": "git+https://github.com/muxinc/ce-la-react.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/muxinc/ce-la-react#readme"
+  },
+  "note": "network"
+}

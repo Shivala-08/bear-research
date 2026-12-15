@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:20+00:00",
+  "url": "https://registry.npmjs.org/%40stylistic%2Feslint-plugin-js/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@stylistic/eslint-plugin-js",
+    "repository": {
+      "url": "git+https://github.com/eslint-stylistic/eslint-stylistic.git",
+      "type": "git",
+      "directory": "packages/eslint-plugin-js"
+    },
+    "homepage": "https://github.com/eslint-stylistic/eslint-stylistic#readme"
+  },
+  "note": "network"
+}

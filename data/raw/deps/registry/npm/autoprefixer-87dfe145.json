@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:23+00:00",
+  "url": "https://registry.npmjs.org/autoprefixer/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "autoprefixer",
+    "repository": {
+      "url": "git+https://github.com/postcss/autoprefixer.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/postcss/autoprefixer#readme"
+  },
+  "note": "network"
+}

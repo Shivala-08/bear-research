@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:09+00:00",
+  "url": "https://registry.npmjs.org/%40exodus%2Fbytes/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@exodus/bytes",
+    "repository": {
+      "url": "git+https://github.com/ExodusOSS/bytes.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/ExodusOSS/bytes"
+  },
+  "note": "network"
+}

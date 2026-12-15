@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:13+00:00",
+  "url": "https://registry.npmjs.org/%40sindresorhus%2Fmerge-streams/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@sindresorhus/merge-streams",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/merge-streams.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/merge-streams#readme"
+  },
+  "note": "network"
+}

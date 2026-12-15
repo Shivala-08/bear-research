@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:54+00:00",
+  "url": "https://registry.npmjs.org/log-symbols/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "log-symbols",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/log-symbols.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/log-symbols#readme"
+  },
+  "note": "network"
+}

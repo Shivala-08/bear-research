@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:52+00:00",
+  "url": "https://registry.npmjs.org/jsesc/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "jsesc",
+    "repository": {
+      "url": "git+https://github.com/mathiasbynens/jsesc.git",
+      "type": "git"
+    },
+    "homepage": "https://mths.be/jsesc"
+  },
+  "note": "network"
+}

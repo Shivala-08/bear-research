@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:50+00:00",
+  "url": "https://registry.npmjs.org/is-fullwidth-code-point/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-fullwidth-code-point",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/is-fullwidth-code-point.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/is-fullwidth-code-point#readme"
+  },
+  "note": "network"
+}

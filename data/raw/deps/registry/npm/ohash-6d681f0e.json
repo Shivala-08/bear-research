@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:52+00:00",
+  "url": "https://registry.npmjs.org/ohash/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "ohash",
+    "repository": {
+      "url": "git+https://github.com/unjs/ohash.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/unjs/ohash#readme"
+  },
+  "note": "network"
+}

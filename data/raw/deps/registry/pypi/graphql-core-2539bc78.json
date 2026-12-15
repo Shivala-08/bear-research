@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:21+00:00",
+  "url": "https://pypi.org/pypi/graphql-core/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "graphql-core",
+      "project_urls": {
+        "Changelog": "https://github.com/graphql-python/graphql-core/releases",
+        "Documentation": "https://graphql-core-3.readthedocs.io/",
+        "Homepage": "https://github.com/graphql-python/graphql-core",
+        "Repository": "https://github.com/graphql-python/graphql-core"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

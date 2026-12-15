@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:53+00:00",
+  "url": "https://registry.npmjs.org/pidtree/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "pidtree",
+    "repository": {
+      "url": "git+https://github.com/simonepri/pidtree.git",
+      "type": "git"
+    },
+    "homepage": "http://github.com/simonepri/pidtree#readme"
+  },
+  "note": "network"
+}

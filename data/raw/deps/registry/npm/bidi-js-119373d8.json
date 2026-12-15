@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:24+00:00",
+  "url": "https://registry.npmjs.org/bidi-js/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "bidi-js",
+    "repository": {
+      "url": "git+https://github.com/lojjic/bidi-js.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/lojjic/bidi-js#readme"
+  },
+  "note": "network"
+}

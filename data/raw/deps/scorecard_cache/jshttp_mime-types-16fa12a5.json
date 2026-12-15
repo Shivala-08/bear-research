@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:08:31+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/jshttp/mime-types",
+  "http_status": 200,
+  "score": 6.9,
+  "status": "found",
+  "date": "2026-12-08T07:05:33Z",
+  "scorecard_version": "v5.3.0",
+  "error": ""
+}

@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:27:25+00:00",
+  "url": "https://pypi.org/pypi/jeepney/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "jeepney",
+      "project_urls": {
+        "Documentation": "https://jeepney.readthedocs.io/en/latest/",
+        "Source": "https://gitlab.com/takluyver/jeepney"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

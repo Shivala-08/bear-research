@@ -1,0 +1,23 @@
+{
+  "fetched_at": "2026-12-15T10:27:19+00:00",
+  "url": "https://pypi.org/pypi/aiohttp/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "aiohttp",
+      "project_urls": {
+        "CI: GitHub Actions": "https://github.com/aio-libs/aiohttp/actions?query=workflow%3ACI",
+        "Chat: Matrix": "https://matrix.to/#/#aio-libs:matrix.org",
+        "Chat: Matrix Space": "https://matrix.to/#/#aio-libs-space:matrix.org",
+        "Coverage: codecov": "https://codecov.io/github/aio-libs/aiohttp",
+        "Docs: Changelog": "https://docs.aiohttp.org/en/stable/changes.html",
+        "Docs: RTD": "https://docs.aiohttp.org",
+        "GitHub: issues": "https://github.com/aio-libs/aiohttp/issues",
+        "GitHub: repo": "https://github.com/aio-libs/aiohttp",
+        "Homepage": "https://github.com/aio-libs/aiohttp"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

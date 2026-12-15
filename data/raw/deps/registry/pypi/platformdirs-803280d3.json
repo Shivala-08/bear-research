@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:07:37+00:00",
+  "url": "https://pypi.org/pypi/platformdirs/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "platformdirs",
+      "project_urls": {
+        "Changelog": "https://platformdirs.readthedocs.io/en/latest/changelog.html",
+        "Documentation": "https://platformdirs.readthedocs.io",
+        "Homepage": "https://github.com/tox-dev/platformdirs",
+        "Source": "https://github.com/tox-dev/platformdirs",
+        "Tracker": "https://github.com/tox-dev/platformdirs/issues"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

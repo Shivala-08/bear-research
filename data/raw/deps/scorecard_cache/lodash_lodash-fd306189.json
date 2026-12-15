@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:08:35+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/lodash/lodash",
+  "http_status": 200,
+  "score": 6.4,
+  "status": "found",
+  "date": "2026-12-08T07:23:17Z",
+  "scorecard_version": "v5.5.0",
+  "error": ""
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:56+00:00",
+  "url": "https://pypi.org/pypi/zipp/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "zipp",
+      "project_urls": {
+        "Source": "https://github.com/jaraco/zipp"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

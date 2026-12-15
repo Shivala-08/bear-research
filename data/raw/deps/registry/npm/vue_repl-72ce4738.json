@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:29+00:00",
+  "url": "https://registry.npmjs.org/%40vue%2Frepl/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@vue/repl",
+    "repository": {
+      "url": "git+https://github.com/vuejs/repl.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/vuejs/repl#readme"
+  },
+  "note": "network"
+}

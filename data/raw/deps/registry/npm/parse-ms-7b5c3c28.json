@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:01+00:00",
+  "url": "https://registry.npmjs.org/parse-ms/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "parse-ms",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/parse-ms.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/parse-ms#readme"
+  },
+  "note": "network"
+}

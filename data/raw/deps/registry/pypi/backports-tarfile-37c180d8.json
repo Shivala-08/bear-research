@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:10+00:00",
+  "url": "https://pypi.org/pypi/backports-tarfile/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "backports.tarfile",
+      "project_urls": {
+        "Homepage": "https://github.com/jaraco/backports.tarfile"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

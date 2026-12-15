@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:46+00:00",
+  "url": "https://registry.npmjs.org/levn/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "levn",
+    "repository": {
+      "url": "git://github.com/gkz/levn.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/gkz/levn"
+  },
+  "note": "network"
+}

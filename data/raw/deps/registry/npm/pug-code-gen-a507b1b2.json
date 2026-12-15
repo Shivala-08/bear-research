@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:56+00:00",
+  "url": "https://registry.npmjs.org/pug-code-gen/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "pug-code-gen",
+    "repository": {
+      "url": "git+https://github.com/pugjs/pug.git#master",
+      "type": "git"
+    },
+    "homepage": "https://github.com/pugjs/pug/tree/master#readme"
+  },
+  "note": "network"
+}

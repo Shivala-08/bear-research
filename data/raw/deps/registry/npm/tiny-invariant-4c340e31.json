@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:15+00:00",
+  "url": "https://registry.npmjs.org/tiny-invariant/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "tiny-invariant",
+    "repository": {
+      "url": "git+https://github.com/alexreardon/tiny-invariant.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/alexreardon/tiny-invariant#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:07:57+00:00",
+  "url": "https://pypi.org/pypi/sphinxcontrib-jsmath/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "sphinxcontrib-jsmath",
+      "project_urls": {
+        "Changelog": "https://github.com/sphinx-doc/sphinxcontrib-jsmath/blob/master/CHANGES.rst",
+        "Code": "https://github.com/sphinx-doc/sphinxcontrib-jsmath/",
+        "Download": "https://pypi.org/project/sphinxcontrib-jsmath/",
+        "Homepage": "https://www.sphinx-doc.org/",
+        "Issue tracker": "https://github.com/sphinx-doc/sphinx/issues/"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

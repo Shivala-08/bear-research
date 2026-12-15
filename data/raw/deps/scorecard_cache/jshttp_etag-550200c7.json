@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:08:30+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/jshttp/etag",
+  "http_status": 200,
+  "score": 6,
+  "status": "found",
+  "date": "2026-06-22T22:54:45Z",
+  "scorecard_version": "v5.0.0",
+  "error": ""
+}

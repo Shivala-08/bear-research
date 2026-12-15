@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:53+00:00",
+  "url": "https://registry.npmjs.org/kleur/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "kleur",
+    "repository": {
+      "url": "git+https://github.com/lukeed/kleur.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/lukeed/kleur#readme"
+  },
+  "note": "network"
+}

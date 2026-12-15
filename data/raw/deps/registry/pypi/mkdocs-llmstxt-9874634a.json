@@ -1,0 +1,22 @@
+{
+  "fetched_at": "2026-12-15T10:27:29+00:00",
+  "url": "https://pypi.org/pypi/mkdocs-llmstxt/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "mkdocs-llmstxt",
+      "project_urls": {
+        "Changelog": "https://pawamoy.github.io/mkdocs-llmstxt/changelog",
+        "Discussions": "https://github.com/pawamoy/mkdocs-llmstxt/discussions",
+        "Documentation": "https://pawamoy.github.io/mkdocs-llmstxt",
+        "Funding": "https://github.com/sponsors/pawamoy",
+        "Gitter": "https://gitter.im/mkdocs-llmstxt/community",
+        "Homepage": "https://pawamoy.github.io/mkdocs-llmstxt",
+        "Issues": "https://github.com/pawamoy/mkdocs-llmstxt/issues",
+        "Repository": "https://github.com/pawamoy/mkdocs-llmstxt"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

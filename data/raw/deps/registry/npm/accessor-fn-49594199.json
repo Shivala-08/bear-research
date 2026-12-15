@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:22+00:00",
+  "url": "https://registry.npmjs.org/accessor-fn/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "accessor-fn",
+    "repository": {
+      "url": "git+https://github.com/vasturiano/accessor-fn.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/vasturiano/accessor-fn"
+  },
+  "note": "network"
+}

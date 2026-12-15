@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:02+00:00",
+  "url": "https://registry.npmjs.org/parse5-parser-stream/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "parse5-parser-stream",
+    "repository": {
+      "url": "git://github.com/inikulin/parse5.git",
+      "type": "git"
+    },
+    "homepage": "https://parse5.js.org"
+  },
+  "note": "network"
+}

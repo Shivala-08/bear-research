@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:06+00:00",
+  "url": "https://registry.npmjs.org/react-is/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "react-is",
+    "repository": {
+      "url": "git+https://github.com/react/react.git",
+      "type": "git",
+      "directory": "packages/react-is"
+    },
+    "homepage": "https://react.dev/"
+  },
+  "note": "network"
+}

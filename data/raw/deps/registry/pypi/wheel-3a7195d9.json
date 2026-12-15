@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:54+00:00",
+  "url": "https://pypi.org/pypi/wheel/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "wheel",
+      "project_urls": {
+        "Changelog": "https://wheel.readthedocs.io/en/stable/news.html",
+        "Documentation": "https://wheel.readthedocs.io/",
+        "Issue Tracker": "https://github.com/pypa/wheel/issues",
+        "Source": "https://github.com/pypa/wheel"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

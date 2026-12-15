@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:56+00:00",
+  "url": "https://registry.npmjs.org/meshoptimizer/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "meshoptimizer",
+    "repository": {
+      "url": "git+https://github.com/zeux/meshoptimizer.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/zeux/meshoptimizer"
+  },
+  "note": "network"
+}

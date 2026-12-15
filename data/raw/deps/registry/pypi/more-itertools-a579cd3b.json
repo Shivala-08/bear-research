@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:27:30+00:00",
+  "url": "https://pypi.org/pypi/more-itertools/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "more-itertools",
+      "project_urls": {
+        "Documentation": "https://more-itertools.readthedocs.io/en/stable/",
+        "Homepage": "https://github.com/more-itertools/more-itertools"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

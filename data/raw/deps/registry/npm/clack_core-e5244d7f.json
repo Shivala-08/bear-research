@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:07+00:00",
+  "url": "https://registry.npmjs.org/%40clack%2Fcore/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@clack/core",
+    "repository": {
+      "url": "git+https://github.com/bombshell-dev/clack.git",
+      "type": "git",
+      "directory": "packages/core"
+    },
+    "homepage": "https://github.com/bombshell-dev/clack/tree/main/packages/core#readme"
+  },
+  "note": "network"
+}

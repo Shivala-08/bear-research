@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:24+00:00",
+  "url": "https://registry.npmjs.org/zod-to-json-schema/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "zod-to-json-schema",
+    "repository": {
+      "url": "git+https://github.com/StefanTerdell/zod-to-json-schema.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/StefanTerdell/zod-to-json-schema#readme"
+  },
+  "note": "network"
+}

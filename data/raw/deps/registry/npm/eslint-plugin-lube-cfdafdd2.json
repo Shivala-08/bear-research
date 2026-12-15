@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:39+00:00",
+  "url": "https://registry.npmjs.org/eslint-plugin-lube/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "eslint-plugin-lube",
+    "repository": {
+      "url": "https://github.com/artxe/lube-series",
+      "type": "git",
+      "directory": "packages/eslint-plugin-lube"
+    },
+    "homepage": "https://github.com/artxe/lube-series/tree/master/packages/eslint-plugin-lube#readme"
+  },
+  "note": "network"
+}

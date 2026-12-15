@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:46+00:00",
+  "url": "https://registry.npmjs.org/jsonc-parser/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "jsonc-parser",
+    "repository": {
+      "url": "git+https://github.com/microsoft/node-jsonc-parser.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/microsoft/node-jsonc-parser#readme"
+  },
+  "note": "network"
+}

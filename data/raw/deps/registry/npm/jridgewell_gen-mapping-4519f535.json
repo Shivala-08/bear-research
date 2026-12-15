@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:01+00:00",
+  "url": "https://registry.npmjs.org/%40jridgewell%2Fgen-mapping/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@jridgewell/gen-mapping",
+    "repository": {
+      "url": "git+https://github.com/jridgewell/sourcemaps.git",
+      "type": "git",
+      "directory": "packages/gen-mapping"
+    },
+    "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/gen-mapping"
+  },
+  "note": "network"
+}

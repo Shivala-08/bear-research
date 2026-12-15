@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:02+00:00",
+  "url": "https://registry.npmjs.org/std-env/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "std-env",
+    "repository": {
+      "url": "unjs/std-env",
+      "type": "git"
+    },
+    "homepage": null
+  },
+  "note": "network"
+}

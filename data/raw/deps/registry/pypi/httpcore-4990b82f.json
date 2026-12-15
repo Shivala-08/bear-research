@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:07:29+00:00",
+  "url": "https://pypi.org/pypi/httpcore/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "httpcore",
+      "project_urls": {
+        "Documentation": "https://www.encode.io/httpcore",
+        "Homepage": "https://www.encode.io/httpcore/",
+        "Source": "https://github.com/encode/httpcore"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

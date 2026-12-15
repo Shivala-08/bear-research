@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:22+00:00",
+  "url": "https://registry.npmjs.org/which/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "which",
+    "repository": {
+      "url": "git+https://github.com/npm/node-which.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/npm/node-which#readme"
+  },
+  "note": "network"
+}

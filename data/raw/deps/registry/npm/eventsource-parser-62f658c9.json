@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:40+00:00",
+  "url": "https://registry.npmjs.org/eventsource-parser/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "eventsource-parser",
+    "repository": {
+      "url": "git+ssh://git@github.com/rexxars/eventsource-parser.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/rexxars/eventsource-parser#readme"
+  },
+  "note": "network"
+}

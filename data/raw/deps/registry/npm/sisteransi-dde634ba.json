@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:11+00:00",
+  "url": "https://registry.npmjs.org/sisteransi/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "sisteransi",
+    "repository": {
+      "url": "git+https://github.com/terkelg/sisteransi.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/terkelg/sisteransi#readme"
+  },
+  "note": "network"
+}

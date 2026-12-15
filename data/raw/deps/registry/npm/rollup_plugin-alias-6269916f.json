@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:17+00:00",
+  "url": "https://registry.npmjs.org/%40rollup%2Fplugin-alias/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@rollup/plugin-alias",
+    "repository": {
+      "url": "git+https://github.com/rollup/plugins.git",
+      "directory": "packages/alias"
+    },
+    "homepage": "https://github.com/rollup/plugins/tree/master/packages/alias#readme"
+  },
+  "note": "network"
+}

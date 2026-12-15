@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:22+00:00",
+  "url": "https://registry.npmjs.org/ajv/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "ajv",
+    "repository": {
+      "url": "git+https://github.com/ajv-validator/ajv.git",
+      "type": "git"
+    },
+    "homepage": "https://ajv.js.org"
+  },
+  "note": "network"
+}

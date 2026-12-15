@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:26+00:00",
+  "url": "https://pypi.org/pypi/logfire/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "logfire",
+      "project_urls": {
+        "Changelog": "https://github.com/pydantic/logfire/blob/main/CHANGELOG.md",
+        "Documentation": "https://pydantic.dev/docs/logfire/",
+        "Homepage": "https://pydantic.dev/logfire",
+        "Source": "https://github.com/pydantic/logfire"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

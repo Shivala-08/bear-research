@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:07:24+00:00",
+  "url": "https://pypi.org/pypi/annotated-doc/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "annotated-doc",
+      "project_urls": {
+        "Changelog": "https://github.com/fastapi/annotated-doc/release-notes.md",
+        "Documentation": "https://github.com/fastapi/annotated-doc",
+        "Homepage": "https://github.com/fastapi/annotated-doc",
+        "Issues": "https://github.com/fastapi/annotated-doc/issues",
+        "Repository": "https://github.com/fastapi/annotated-doc"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

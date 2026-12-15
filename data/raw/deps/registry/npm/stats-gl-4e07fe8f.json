@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:12+00:00",
+  "url": "https://registry.npmjs.org/stats-gl/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "stats-gl",
+    "repository": {
+      "url": "git+https://github.com/RenaudRohlinger/stats-gl.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/RenaudRohlinger/stats-gl"
+  },
+  "note": "network"
+}

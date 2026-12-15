@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:03+00:00",
+  "url": "https://registry.npmjs.org/pkce-challenge/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "pkce-challenge",
+    "repository": {
+      "url": "git+https://github.com/crouchcd/pkce-challenge.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/crouchcd/pkce-challenge#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:11+00:00",
+  "url": "https://registry.npmjs.org/%40manypkg%2Ftools/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@manypkg/tools",
+    "repository": {
+      "url": "git+https://github.com/Thinkmill/manypkg.git",
+      "type": "git",
+      "directory": "packages/tools"
+    },
+    "homepage": "https://github.com/Thinkmill/manypkg#readme"
+  },
+  "note": "network"
+}

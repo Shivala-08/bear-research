@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:50+00:00",
+  "url": "https://registry.npmjs.org/is-extglob/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "is-extglob",
+    "repository": {
+      "url": "git+https://github.com/jonschlinkert/is-extglob.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jonschlinkert/is-extglob"
+  },
+  "note": "network"
+}

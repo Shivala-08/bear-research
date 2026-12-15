@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:46+00:00",
+  "url": "https://registry.npmjs.org/jstransformer/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "jstransformer",
+    "repository": {
+      "url": "git+https://github.com/jstransformers/jstransformer.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jstransformers/jstransformer#readme"
+  },
+  "note": "network"
+}

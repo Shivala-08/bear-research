@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:46+00:00",
+  "url": "https://pypi.org/pypi/ruamel-yaml-clib/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "ruamel.yaml.clib",
+      "project_urls": {
+        "Documentation": "https://yaml.dev/doc/ruamel.yaml.clib/",
+        "Home": "https://sourceforge.net/p/ruamel-yaml-clib/",
+        "Source": "https://sourceforge.net/p/ruamel-yaml-clib/code/ci/default/tree/",
+        "Tracker": "https://sourceforge.net/p/ruamel-yaml-clib/tickets/"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

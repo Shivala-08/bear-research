@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:07:26+00:00",
+  "url": "https://pypi.org/pypi/click/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "click",
+      "project_urls": {
+        "Changes": "https://click.palletsprojects.com/page/changes/",
+        "Chat": "https://discord.gg/pallets",
+        "Documentation": "https://click.palletsprojects.com/",
+        "Donate": "https://palletsprojects.com/donate",
+        "Source": "https://github.com/pallets/click/"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

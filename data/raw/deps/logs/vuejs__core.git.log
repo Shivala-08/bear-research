@@ -1,0 +1,8 @@
+$ git init -q -> 0
+
+$ git remote add origin https://github.com/vuejs/core.git -> 0
+
+$ git fetch --depth 1 -q origin c38f697f17840716c2ce6cdaba26ed7853b1c1e3 -> 0
+
+$ git checkout -q --detach FETCH_HEAD -> 0
+

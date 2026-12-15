@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:40+00:00",
+  "url": "https://registry.npmjs.org/esutils/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "esutils",
+    "repository": {
+      "url": "git+ssh://git@github.com/estools/esutils.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/estools/esutils"
+  },
+  "note": "network"
+}

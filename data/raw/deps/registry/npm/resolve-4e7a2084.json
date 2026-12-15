@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:59+00:00",
+  "url": "https://registry.npmjs.org/resolve/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "resolve",
+    "repository": {
+      "url": "git+ssh://git@github.com/browserify/resolve.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/browserify/resolve#readme"
+  },
+  "note": "network"
+}

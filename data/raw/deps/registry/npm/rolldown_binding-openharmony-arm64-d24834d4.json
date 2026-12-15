@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:17+00:00",
+  "url": "https://registry.npmjs.org/%40rolldown%2Fbinding-openharmony-arm64/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@rolldown/binding-openharmony-arm64",
+    "repository": {
+      "url": "git+https://github.com/rolldown/rolldown.git",
+      "type": "git",
+      "directory": "packages/rolldown"
+    },
+    "homepage": "https://rolldown.rs/"
+  },
+  "note": "network"
+}

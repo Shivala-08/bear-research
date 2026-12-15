@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:04+00:00",
+  "url": "https://registry.npmjs.org/%40blazediff%2Fcore/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@blazediff/core",
+    "repository": {
+      "url": "git+https://github.com/teimurjan/blazediff.git",
+      "type": "git"
+    },
+    "homepage": "https://blazediff.dev"
+  },
+  "note": "network"
+}

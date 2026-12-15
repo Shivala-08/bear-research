@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:18+00:00",
+  "url": "https://registry.npmjs.org/ua-parser-js/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "ua-parser-js",
+    "repository": {
+      "url": "git+https://github.com/faisalman/ua-parser-js.git",
+      "type": "git"
+    },
+    "homepage": "https://uaparser.dev"
+  },
+  "note": "network"
+}

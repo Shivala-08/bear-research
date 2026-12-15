@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:42+00:00",
+  "url": "https://registry.npmjs.org/follow-redirects/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "follow-redirects",
+    "repository": {
+      "url": "git+ssh://git@github.com/follow-redirects/follow-redirects.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/follow-redirects/follow-redirects"
+  },
+  "note": "network"
+}

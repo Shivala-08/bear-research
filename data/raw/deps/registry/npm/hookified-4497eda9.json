@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:42+00:00",
+  "url": "https://registry.npmjs.org/hookified/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "hookified",
+    "repository": {
+      "url": "git+https://github.com/jaredwray/hookified.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/jaredwray/hookified#readme"
+  },
+  "note": "network"
+}

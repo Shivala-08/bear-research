@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:56+00:00",
+  "url": "https://registry.npmjs.org/micromark-util-sanitize-uri/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "micromark-util-sanitize-uri",
+    "repository": {
+      "url": "git+https://github.com/micromark/micromark.git#main",
+      "type": "git"
+    },
+    "homepage": "https://github.com/micromark/micromark/tree/main#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:22+00:00",
+  "url": "https://registry.npmjs.org/wrap-ansi/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "wrap-ansi",
+    "repository": {
+      "url": "git+https://github.com/chalk/wrap-ansi.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/chalk/wrap-ansi#readme"
+  },
+  "note": "network"
+}

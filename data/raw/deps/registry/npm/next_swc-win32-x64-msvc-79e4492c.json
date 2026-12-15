@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:04+00:00",
+  "url": "https://registry.npmjs.org/%40next%2Fswc-win32-x64-msvc/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@next/swc-win32-x64-msvc",
+    "repository": {
+      "url": "https://github.com/vercel/next.js",
+      "type": "git",
+      "directory": "crates/next-napi-bindings/npm/win32-x64-msvc"
+    },
+    "homepage": null
+  },
+  "note": "network"
+}

@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:06:29+00:00",
+  "url": "https://registry.npmjs.org/context-shifter/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "context-shifter",
+    "repository": {
+      "url": "git+https://github.com/Shivala-08/context-shifter.git",
+      "type": "git",
+      "directory": "cli"
+    },
+    "homepage": "https://github.com/Shivala-08/context-shifter#readme"
+  },
+  "note": "network"
+}

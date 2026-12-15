@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:05:47+00:00",
+  "url": "https://registry.npmjs.org/%40auth%2Fprisma-adapter/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@auth/prisma-adapter",
+    "repository": {
+      "url": "git+https://github.com/nextauthjs/next-auth.git",
+      "type": "git"
+    },
+    "homepage": "https://authjs.dev/reference/adapter/prisma"
+  },
+  "note": "network"
+}

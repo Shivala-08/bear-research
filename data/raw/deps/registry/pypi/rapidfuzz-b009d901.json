@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:07:55+00:00",
+  "url": "https://pypi.org/pypi/rapidfuzz/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "RapidFuzz",
+      "project_urls": {
+        "Changelog": "https://github.com/rapidfuzz/RapidFuzz/blob/main/CHANGELOG.rst",
+        "Documentation": "https://rapidfuzz.github.io/RapidFuzz/",
+        "Homepage": "https://github.com/rapidfuzz/RapidFuzz",
+        "Issues": "https://github.com/rapidfuzz/RapidFuzz/issues",
+        "Repository": "https://github.com/rapidfuzz/RapidFuzz.git"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

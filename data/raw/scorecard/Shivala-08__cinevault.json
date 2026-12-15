@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-15T15:48:40+05:30",
+  "repo": {
+    "name": "github.com/Shivala-08/cinevault",
+    "commit": "276364f85cab63df35bc4a4f9efdd3629f8dafa0"
+  },
+  "scorecard": {
+    "version": "v5.7.0",
+    "commit": "d7552fb3cdc05e9f6426177d3328887304fce554"
+  },
+  "score": 2.2,
+  "checks": [
+    {
+      "details": null,
+      "score": 10,
+      "reason": "no binaries found in the repo",
+      "name": "Binary-Artifacts",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#binary-artifacts",
+        "short": "Determines if the project has generated executable (binary) artifacts in the source repository."
+      }
+    },
+    {
+      "details": [
+        "Warn: branch protection not enabled for branch 'main'"
+      ],
+      "score": 0,
+      "reason": "branch protection not enabled on development/release branches",
+      "name": "Branch-Protection",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#branch-protection",
+        "short": "Determines if the default and release branches are protected with GitHub's branch protection settings."
+      }
+    },
+    {
+      "details": null,
+      "score": -1,
+      "reason": "no pull request found",
+      "name": "CI-Tests",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#ci-tests",
+        "short": "Determines if the project runs tests before pull requests are merged."
+      }
+    },
+    {
+      "details": null,
+      "score": 0,
+      "reason": "no effort to earn an OpenSSF best practices badge detected",
+      "name": "CII-Best-Practices",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#cii-best-practices",
+        "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge."
+      }
+    },
+    {
+      "details": null,
+      "score": 0,
+      "reason": "Found 0/16 approved changesets -- score normalized to 0",
+      "name": "Code-Review",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#code-review",
+        "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged."
+      }
+    },
+    {
+      "details": null,
+      "score": 0,
+      "reason": "project has 0 contributing companies or organizations -- score normalized to 0",
+      "name": "Contributors",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#contributors",
+        "short": "Determines if the project has a set of contributors from multiple organizations (e.g., companies)."
+      }
+    },
+    {
+      "details": null,
+      "score": 10,
+      "reason": "no dangerous workflow patterns detected",
+      "name": "Dangerous-Workflow",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dangerous-workflow",
+        "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns."
+      }
+    },
+    {
+      "details": [
+        "Warn: no dependency update tool configurations found"
+      ],
+      "score": 0,
+      "reason": "no update tool detected",
+      "name": "Dependency-Update-Tool",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#dependency-update-tool",
+        "short": "Determines if the project uses a dependency update tool."
+      }
+    },
+    {
+      "details": [
+        "Warn: no fuzzer integrations found"
+      ],
+      "score": 0,
+      "reason": "project is not fuzzed",
+      "name": "Fuzzing",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#fuzzing",
+        "short": "Determines if the project uses fuzzing."
+      }
+    },
+    {
+      "details": [
+        "Info: project has a license file: LICENSE:0",
+        "Info: FSF or OSI recognized license: MIT License: LICENSE:0"
+      ],
+      "score": 10,
+      "reason": "license file detected",
+      "name": "License",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#license",
+        "short": "Determines if the project has defined a license."
+      }
+    },
+    {
+      "details": null,
+      "score": 0,
+      "reason": "0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0",
+      "name": "Maintained",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#maintained",
+        "short": "Determines if the project is \"actively maintained\"."
+      }
+    },
+    {
+      "details": [
+        "Warn: no GitHub/GitLab publishing workflow detected."
+      ],
+      "score": -1,
+      "reason": "packaging workflow not detected",
+      "name": "Packaging",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#packaging",
+        "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall."
+      }
+    },
+    {
+      "details": [
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:7: update your workflow using https://app.stepsecurity.io/secureworkflow/Shivala-08/cinevault/ci.yml/main?enable=pin",
+        "Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:8: update your workflow using https://app.stepsecurity.io/secureworkflow/Shivala-08/cinevault/ci.yml/main?enable=pin",
+        "Warn: npmCommand not pinned by hash: .github/workflows/ci.yml:12",
+        "Info:   0 out of   2 GitHub-owned GitHubAction dependencies pinned",
+        "Info:   0 out of   1 npmCommand dependencies pinned"
+      ],
+      "score": 0,
+      "reason": "dependency not pinned by hash detected -- score normalized to 0",
+      "name": "Pinned-Dependencies",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#pinned-dependencies",
+        "short": "Determines if the project has declared and pinned the dependencies of its build process."
+      }
+    },
+    {
+      "details": [
+        "Warn: no pull requests merged into dev branch"
+      ],
+      "score": 0,
+      "reason": "no SAST tool detected",
+      "name": "SAST",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#sast",
+        "short": "Determines if the project uses static code analysis."
+      }
+    },
+    {
+      "details": [
+        "Warn: no security policy file detected",
+        "Warn: no security file to analyze",
+        "Warn: no security file to analyze",
+        "Warn: no security file to analyze"
+      ],
+      "score": 0,
+      "reason": "security policy file not detected",
+      "name": "Security-Policy",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#security-policy",
+        "short": "Determines if the project has published a security policy."
+      }
+    },
+    {
+      "details": null,
+      "score": -1,
+      "reason": "no releases found",
+      "name": "Signed-Releases",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#signed-releases",
+        "short": "Determines if the project cryptographically signs release artifacts."
+      }
+    },
+    {
+      "details": [
+        "Warn: no topLevel permission defined: .github/workflows/ci.yml:1",
+        "Info: no jobLevel write permissions found"
+      ],
+      "score": 0,
+      "reason": "detected GitHub workflow tokens with excessive permissions",
+      "name": "Token-Permissions",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#token-permissions",
+        "short": "Determines if the project's workflows follow the principle of least privilege."
+      }
+    },
+    {
+      "details": [
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-4x5r-pxfx-6jf8",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-frvp-7c67-39w9",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-jpvv-r467-5p4w",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-rmxm-3fg6-px4f",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-22jm-h49p-29qw",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-46jr-4wx8-v453",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-6prh-2h8m-c8cw",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-6qxp-vccf-f47h",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-f897-62hf-6gxq",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-rvq5-wwqv-78pq",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-w5vr-8v7q-w6rv",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-27r3-jxmh-p828",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-v422-hmwv-36x6",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-3jxr-9vmj-r5cp",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-6j4f-fj2g-mc7p",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-mh99-v99m-4gvg",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-q2hr-2g5m-vwhr",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-qhr7-859c-m2p7",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-rgw5-rvv9-x895",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-73wf-gq98-2v4g",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-c83g-rgw3-j3cx",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-ghv9-86vm-4v8m",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-m6qr-m48x-3xhh",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-w3gc-668g-rf8f",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-333x-w4r6-6crp",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-4c8g-83qw-93j6",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-7p8r-x3mc-p8w7",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-f65p-4m7j-42xc",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-fph4-wmhf-6fwf",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-hrr3-gc8f-f4qj",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-jqff-g426-hqxp",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-qw65-cvwx-89v3",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-v2hh-gcrm-f6hx",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-w74x-v6f9-j3xg",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-xhq7-xmqj-769h",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-2gcr-mfcq-wcc3",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-3gg2-335m-rxc6",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-3hrh-pfw6-9m5x",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-46wx-v44x-9hh2",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-4h7h-rv7c-7m2v",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-4m76-xfj5-7975",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-54fx-42gc-7vw4",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-5r4p-p66f-jhc7",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-79qm-7rj5-m7r9",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-88fw-hqm2-52qc",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-8j4g-w8fx-2239",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-crvj-82cr-hjcx",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-f23p-vx2j-j53r",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-f577-qrjj-4474",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-g6gw-c38x-mqfc",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-gqvv-2mrq-wpjv",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-h7mg-cq63-vhpq",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-hvrm-45r6-mjfj",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-hxh3-vqpv-xpqv",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-j6c9-x7qj-28xf",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-rv63-4mwf-qqc2",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-w62v-xxxg-mg59",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-wgpf-jwqj-8h8p",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-wwfh-h76j-fc44",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-xgm2-5f3f-mvvc",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-xrhx-7g5j-rcj5",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-22jq-vg5j-6vgg",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-2vr4-cq9g-pvrc",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-4xrf-jv44-h6hh",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-h3mg-xc3c-68pw",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-j6r3-76f7-8jcv",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-mwp4-54f8-5fhr",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-rpw4-54j3-4h4q",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-rxp7-6hxx-x8q5",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-2883-xcg3-v3hh",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-52cp-r559-cp3m",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-5p4m-2wfm-xmqj",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-h67p-54hq-rp68",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-c859-jr93-m5j4",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-g3hv-75wg-m249",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-28wg-ghj8-5hjv",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-2v37-7h3g-55p8",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-2464-fhr4-w9xw",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-2xp9-vwfh-vxw4",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-39w2-rjm5-chcv",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-4633-3j49-mh5q",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-4c39-4ccg-62r3",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-4jqv-mc3x-m676",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-673q-mjm6-r5xr",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-68g3-v927-f742",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-6gpp-xcg3-4w24",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-7qx7-33qx-rqx2",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-89xv-2m56-2m9x",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-955p-x3mx-jcvp",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-cjq9-62q9-8jv4",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-f3mh-rxg3-f5g2",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-f87g-xv8r-7p7x",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-m99w-x7hq-7vfj",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-mcj8-r9mp-w47p",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-p293-qw3h-jr36",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-p3m5-59mp-jv5r",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-p9j2-gv94-2wf4",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-pc58-hwjq-p385",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-q8wf-6r8g-63ch",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-rhh4-g77r-r9qj",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-vc7v-qv4w-wrv8",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-vcvr-r3jv-pc5j",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-6g55-p6wh-862q",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-fxqj-rqcc-2cmp",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-qx2v-qp2m-jg93",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-r28c-9q8g-f849",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-rj75-hqrm-r3gf",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-w9m9-85wc-3x92",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-jqcg-44mw-7w3h",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-4mjr-xmp4-gh2g",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-6pq8-jhm2-2vcw",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-x5fp-wj9c-mxmx",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-f88m-g3jw-g9cj",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-rgj7-g3m4-5g8c",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-wq5f-xc86-pv6w",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-68fv-2mgg-jv7q",
+        "Warn: Project is vulnerable to: https://osv.dev/GHSA-mrhx-c7xc-m3w5"
+      ],
+      "score": 0,
+      "reason": "117 existing vulnerabilities detected",
+      "name": "Vulnerabilities",
+      "documentation": {
+        "url": "https://github.com/ossf/scorecard/blob/d7552fb3cdc05e9f6426177d3328887304fce554/docs/checks.md#vulnerabilities",
+        "short": "Determines if the project has open, known unfixed vulnerabilities."
+      }
+    }
+  ],
+  "metadata": null
+}

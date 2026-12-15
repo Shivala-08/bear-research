@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:27:17+00:00",
+  "url": "https://pypi.org/pypi/faker/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "Faker",
+      "project_urls": {
+        "Bug Tracker": "https://github.com/joke2k/faker/issues",
+        "Changes": "https://github.com/joke2k/faker/blob/master/CHANGELOG.md",
+        "Documentation": "http://faker.rtfd.org/",
+        "Homepage": "https://github.com/joke2k/faker",
+        "Source Code": "https://github.com/joke2k/faker"
+      },
+      "home_page": "https://github.com/joke2k/faker"
+    }
+  },
+  "note": "network"
+}

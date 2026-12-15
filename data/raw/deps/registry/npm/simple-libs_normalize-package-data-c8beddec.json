@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:20+00:00",
+  "url": "https://registry.npmjs.org/%40simple-libs%2Fnormalize-package-data/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@simple-libs/normalize-package-data",
+    "repository": {
+      "url": "https://github.com/TrigenSoftware/simple-libs.git",
+      "type": "git",
+      "directory": "packages/normalize-package-data"
+    },
+    "homepage": "https://github.com/TrigenSoftware/simple-libs/tree/main/packages/normalize-package-data#readme"
+  },
+  "note": "network"
+}

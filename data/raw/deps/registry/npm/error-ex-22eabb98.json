@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:38+00:00",
+  "url": "https://registry.npmjs.org/error-ex/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "error-ex",
+    "repository": {
+      "url": "git+https://github.com/qix-/node-error-ex.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/qix-/node-error-ex#readme"
+  },
+  "note": "network"
+}

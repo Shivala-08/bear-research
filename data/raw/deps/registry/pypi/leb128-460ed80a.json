@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:26+00:00",
+  "url": "https://pypi.org/pypi/leb128/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "leb128",
+      "project_urls": {
+        "homepage": "https://github.com/mohanson/leb128"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

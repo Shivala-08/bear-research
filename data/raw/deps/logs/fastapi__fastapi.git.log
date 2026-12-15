@@ -1,0 +1,8 @@
+$ git init -q -> 0
+
+$ git remote add origin https://github.com/fastapi/fastapi.git -> 0
+
+$ git fetch --depth 1 -q origin 96e1f9f35bb940b5ad94d107c924403e29ff1553 -> 0
+
+$ git checkout -q --detach FETCH_HEAD -> 0
+

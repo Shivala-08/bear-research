@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:07+00:00",
+  "url": "https://registry.npmjs.org/recast/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "recast",
+    "repository": {
+      "url": "git://github.com/benjamn/recast.git",
+      "type": "git"
+    },
+    "homepage": "http://github.com/benjamn/recast"
+  },
+  "note": "network"
+}

@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:12+00:00",
+  "url": "https://pypi.org/pypi/cross-web/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "cross-web",
+      "project_urls": {
+        "Changelog": "https://github.com/usecross/cross-web/releases",
+        "Homepage": "https://github.com/usecross/cross-web",
+        "Issues": "https://github.com/usecross/cross-web/issues",
+        "Repository": "https://github.com/usecross/cross-web"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

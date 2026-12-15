@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:05:52+00:00",
+  "url": "https://registry.npmjs.org/%40babel%2Ftraverse/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@babel/traverse",
+    "repository": {
+      "url": "git+https://github.com/babel/babel.git",
+      "type": "git",
+      "directory": "packages/babel-traverse"
+    },
+    "homepage": "https://babel.dev/docs/en/next/babel-traverse"
+  },
+  "note": "network"
+}

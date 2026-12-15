@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:23+00:00",
+  "url": "https://registry.npmjs.org/argparse/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "argparse",
+    "repository": {
+      "url": "git+https://github.com/nodeca/argparse.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/nodeca/argparse#readme"
+  },
+  "note": "network"
+}

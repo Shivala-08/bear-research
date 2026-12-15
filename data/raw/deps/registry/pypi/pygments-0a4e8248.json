@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:07:40+00:00",
+  "url": "https://pypi.org/pypi/pygments/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "Pygments",
+      "project_urls": {
+        "Bug Tracker": "https://github.com/pygments/pygments/issues",
+        "Changelog": "https://github.com/pygments/pygments/blob/master/CHANGES",
+        "Documentation": "https://pygments.org/docs",
+        "Homepage": "https://pygments.org",
+        "Source": "https://github.com/pygments/pygments"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

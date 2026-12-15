@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:28+00:00",
+  "url": "https://registry.npmjs.org/%40vitest%2Fcoverage-v8/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@vitest/coverage-v8",
+    "repository": {
+      "url": "git+https://github.com/vitest-dev/vitest.git",
+      "type": "git",
+      "directory": "packages/coverage-v8"
+    },
+    "homepage": "https://vitest.dev/guide/coverage"
+  },
+  "note": "network"
+}

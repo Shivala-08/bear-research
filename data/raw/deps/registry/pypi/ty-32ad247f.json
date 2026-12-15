@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:27:56+00:00",
+  "url": "https://pypi.org/pypi/ty/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "ty",
+      "project_urls": {
+        "Changelog": "https://github.com/astral-sh/ty/blob/main/CHANGELOG.md",
+        "Discord": "https://discord.gg/astral-sh",
+        "Homepage": "https://github.com/astral-sh/ty/",
+        "Releases": "https://github.com/astral-sh/ty/releases",
+        "Repository": "https://github.com/astral-sh/ty"
+      },
+      "home_page": "https://github.com/astral-sh/ty/"
+    }
+  },
+  "note": "network"
+}

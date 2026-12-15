@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-15T10:07:39+00:00",
+  "url": "https://pypi.org/pypi/prompt-toolkit/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "prompt_toolkit",
+      "project_urls": {
+        "Documentation": "https://python-prompt-toolkit.readthedocs.io/en/stable/",
+        "Homepage": "https://github.com/prompt-toolkit/python-prompt-toolkit"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

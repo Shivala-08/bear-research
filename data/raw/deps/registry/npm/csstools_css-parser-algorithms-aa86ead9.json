@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:08+00:00",
+  "url": "https://registry.npmjs.org/%40csstools%2Fcss-parser-algorithms/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@csstools/css-parser-algorithms",
+    "repository": {
+      "url": "git+https://github.com/csstools/postcss-plugins.git",
+      "type": "git",
+      "directory": "packages/css-parser-algorithms"
+    },
+    "homepage": "https://github.com/csstools/postcss-plugins/tree/main/packages/css-parser-algorithms#readme"
+  },
+  "note": "network"
+}

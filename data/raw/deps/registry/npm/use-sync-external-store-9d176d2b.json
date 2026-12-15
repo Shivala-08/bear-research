@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:20+00:00",
+  "url": "https://registry.npmjs.org/use-sync-external-store/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "use-sync-external-store",
+    "repository": {
+      "url": "git+https://github.com/react/react.git",
+      "type": "git",
+      "directory": "packages/use-sync-external-store"
+    },
+    "homepage": "https://github.com/react/react#readme"
+  },
+  "note": "network"
+}

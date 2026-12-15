@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:07:22+00:00",
+  "url": "https://registry.npmjs.org/wistia-video-element/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "wistia-video-element",
+    "repository": {
+      "url": "git+https://github.com/muxinc/media-elements.git",
+      "type": "git",
+      "directory": "packages/wistia-video-element"
+    },
+    "homepage": "https://github.com/muxinc/media-elements#readme"
+  },
+  "note": "network"
+}

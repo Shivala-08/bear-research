@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:04+00:00",
+  "url": "https://registry.npmjs.org/prop-types/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "prop-types",
+    "repository": {
+      "url": "git+https://github.com/facebook/prop-types.git",
+      "type": "git"
+    },
+    "homepage": "https://facebook.github.io/react/"
+  },
+  "note": "network"
+}

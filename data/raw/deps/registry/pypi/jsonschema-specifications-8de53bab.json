@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:27:25+00:00",
+  "url": "https://pypi.org/pypi/jsonschema-specifications/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "jsonschema-specifications",
+      "project_urls": {
+        "Documentation": "https://jsonschema-specifications.readthedocs.io/",
+        "Funding": "https://github.com/sponsors/Julian",
+        "Homepage": "https://github.com/python-jsonschema/jsonschema-specifications",
+        "Issues": "https://github.com/python-jsonschema/jsonschema-specifications/issues/",
+        "Source": "https://github.com/python-jsonschema/jsonschema-specifications",
+        "Tidelift": "https://tidelift.com/subscription/pkg/pypi-jsonschema-specifications?utm_source=pypi-jsonschema-specifications&utm_medium=referral&utm_campaign=pypi-link"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

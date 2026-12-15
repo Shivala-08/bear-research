@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-15T10:08:09+00:00",
+  "url": "https://pypi.org/pypi/uv/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "uv",
+      "project_urls": {
+        "Changelog": "https://github.com/astral-sh/uv/blob/main/CHANGELOG.md",
+        "Discord": "https://discord.gg/astral-sh",
+        "Documentation": "https://docs.astral.sh/uv",
+        "Homepage": "https://pypi.org/project/uv/",
+        "Releases": "https://github.com/astral-sh/uv/releases",
+        "Repository": "https://github.com/astral-sh/uv"
+      },
+      "home_page": "https://pypi.org/project/uv/"
+    }
+  },
+  "note": "network"
+}

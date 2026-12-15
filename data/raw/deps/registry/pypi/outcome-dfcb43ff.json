@@ -1,0 +1,18 @@
+{
+  "fetched_at": "2026-12-15T10:27:34+00:00",
+  "url": "https://pypi.org/pypi/outcome/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "outcome",
+      "project_urls": {
+        "Changelog": "https://outcome.readthedocs.io/en/latest/history.html",
+        "Chat": "https://gitter.im/python-trio/general",
+        "Documentation": "https://outcome.readthedocs.io/en/latest/",
+        "Homepage": "https://github.com/python-trio/outcome"
+      },
+      "home_page": "https://github.com/python-trio/outcome"
+    }
+  },
+  "note": "network"
+}

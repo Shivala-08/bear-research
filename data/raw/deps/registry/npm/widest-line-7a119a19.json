@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:27:07+00:00",
+  "url": "https://registry.npmjs.org/widest-line/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "widest-line",
+    "repository": {
+      "url": "git+https://github.com/sindresorhus/widest-line.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/sindresorhus/widest-line#readme"
+  },
+  "note": "network"
+}

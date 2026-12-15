@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:28+00:00",
+  "url": "https://registry.npmjs.org/code-block-writer/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "code-block-writer",
+    "repository": {
+      "url": "git+https://github.com/dsherret/code-block-writer.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/dsherret/code-block-writer#readme"
+  },
+  "note": "network"
+}

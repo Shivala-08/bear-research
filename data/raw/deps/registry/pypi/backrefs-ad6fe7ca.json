@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:27:11+00:00",
+  "url": "https://pypi.org/pypi/backrefs/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "backrefs",
+      "project_urls": {
+        "Homepage": "https://github.com/facelessuser/backrefs"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

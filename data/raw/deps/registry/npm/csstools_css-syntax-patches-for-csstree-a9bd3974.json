@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:08+00:00",
+  "url": "https://registry.npmjs.org/%40csstools%2Fcss-syntax-patches-for-csstree/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@csstools/css-syntax-patches-for-csstree",
+    "repository": {
+      "url": "git+https://github.com/csstools/postcss-plugins.git",
+      "type": "git",
+      "directory": "packages/css-syntax-patches-for-csstree"
+    },
+    "homepage": "https://github.com/csstools/postcss-plugins/tree/main/packages/css-syntax-patches-for-csstree#readme"
+  },
+  "note": "network"
+}

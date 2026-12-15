@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:15+00:00",
+  "url": "https://registry.npmjs.org/%40svta%2Fcml-utils/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@svta/cml-utils",
+    "repository": {
+      "url": "git+https://github.com/streaming-video-technology-alliance/common-media-library.git",
+      "type": "git"
+    },
+    "homepage": "https://cml.svta.org/packages/utils/"
+  },
+  "note": "network"
+}

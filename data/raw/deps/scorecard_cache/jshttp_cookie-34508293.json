@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:08:30+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/jshttp/cookie",
+  "http_status": 200,
+  "score": 7.9,
+  "status": "found",
+  "date": "2026-08-25T08:01:38Z",
+  "scorecard_version": "v5.0.0",
+  "error": ""
+}

@@ -1,0 +1,199 @@
+repo,check_name,score,status,reason
+Shivala-08/cinevault,Binary-Artifacts,10,pass,no binaries found in the repo
+Shivala-08/cinevault,Branch-Protection,0,fail,branch protection not enabled on development/release branches
+Shivala-08/cinevault,CI-Tests,-1,not_evaluated,no pull request found
+Shivala-08/cinevault,CII-Best-Practices,0,fail,no effort to earn an OpenSSF best practices badge detected
+Shivala-08/cinevault,Code-Review,0,fail,Found 0/16 approved changesets -- score normalized to 0
+Shivala-08/cinevault,Contributors,0,fail,project has 0 contributing companies or organizations -- score normalized to 0
+Shivala-08/cinevault,Dangerous-Workflow,10,pass,no dangerous workflow patterns detected
+Shivala-08/cinevault,Dependency-Update-Tool,0,fail,no update tool detected
+Shivala-08/cinevault,Fuzzing,0,fail,project is not fuzzed
+Shivala-08/cinevault,License,10,pass,license file detected
+Shivala-08/cinevault,Maintained,0,fail,0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+Shivala-08/cinevault,Packaging,-1,not_evaluated,packaging workflow not detected
+Shivala-08/cinevault,Pinned-Dependencies,0,fail,dependency not pinned by hash detected -- score normalized to 0
+Shivala-08/cinevault,SAST,0,fail,no SAST tool detected
+Shivala-08/cinevault,Security-Policy,0,fail,security policy file not detected
+Shivala-08/cinevault,Signed-Releases,-1,not_evaluated,no releases found
+Shivala-08/cinevault,Token-Permissions,0,fail,detected GitHub workflow tokens with excessive permissions
+Shivala-08/cinevault,Vulnerabilities,0,fail,117 existing vulnerabilities detected
+Shivala-08/codebase-chunker,Binary-Artifacts,10,pass,no binaries found in the repo
+Shivala-08/codebase-chunker,Branch-Protection,0,fail,branch protection not enabled on development/release branches
+Shivala-08/codebase-chunker,CI-Tests,-1,not_evaluated,no pull request found
+Shivala-08/codebase-chunker,CII-Best-Practices,0,fail,no effort to earn an OpenSSF best practices badge detected
+Shivala-08/codebase-chunker,Code-Review,0,fail,Found 0/5 approved changesets -- score normalized to 0
+Shivala-08/codebase-chunker,Contributors,0,fail,project has 0 contributing companies or organizations -- score normalized to 0
+Shivala-08/codebase-chunker,Dangerous-Workflow,-1,not_evaluated,no workflows found
+Shivala-08/codebase-chunker,Dependency-Update-Tool,0,fail,no update tool detected
+Shivala-08/codebase-chunker,Fuzzing,0,fail,project is not fuzzed
+Shivala-08/codebase-chunker,License,0,fail,license file not detected
+Shivala-08/codebase-chunker,Maintained,0,fail,project was created within the last 90 days. Please review its contents carefully
+Shivala-08/codebase-chunker,Packaging,-1,not_evaluated,packaging workflow not detected
+Shivala-08/codebase-chunker,Pinned-Dependencies,0,fail,dependency not pinned by hash detected -- score normalized to 0
+Shivala-08/codebase-chunker,SAST,0,fail,no SAST tool detected
+Shivala-08/codebase-chunker,Security-Policy,0,fail,security policy file not detected
+Shivala-08/codebase-chunker,Signed-Releases,-1,not_evaluated,no releases found
+Shivala-08/codebase-chunker,Token-Permissions,-1,not_evaluated,No tokens found
+Shivala-08/codebase-chunker,Vulnerabilities,0,fail,13 existing vulnerabilities detected
+Shivala-08/context-shifter,Binary-Artifacts,10,pass,no binaries found in the repo
+Shivala-08/context-shifter,Branch-Protection,0,fail,branch protection not enabled on development/release branches
+Shivala-08/context-shifter,CI-Tests,-1,not_evaluated,no pull request found
+Shivala-08/context-shifter,CII-Best-Practices,0,fail,no effort to earn an OpenSSF best practices badge detected
+Shivala-08/context-shifter,Code-Review,0,fail,Found 0/27 approved changesets -- score normalized to 0
+Shivala-08/context-shifter,Contributors,0,fail,project has 0 contributing companies or organizations -- score normalized to 0
+Shivala-08/context-shifter,Dangerous-Workflow,10,pass,no dangerous workflow patterns detected
+Shivala-08/context-shifter,Dependency-Update-Tool,0,fail,no update tool detected
+Shivala-08/context-shifter,Fuzzing,0,fail,project is not fuzzed
+Shivala-08/context-shifter,License,10,pass,license file detected
+Shivala-08/context-shifter,Maintained,10,pass,14 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10
+Shivala-08/context-shifter,Packaging,-1,not_evaluated,packaging workflow not detected
+Shivala-08/context-shifter,Pinned-Dependencies,2,fail,dependency not pinned by hash detected -- score normalized to 2
+Shivala-08/context-shifter,SAST,0,fail,no SAST tool detected
+Shivala-08/context-shifter,Security-Policy,4,fail,security policy file detected
+Shivala-08/context-shifter,Signed-Releases,0,fail,Project has not signed or included provenance with any releases.
+Shivala-08/context-shifter,Token-Permissions,0,fail,detected GitHub workflow tokens with excessive permissions
+Shivala-08/context-shifter,Vulnerabilities,10,pass,0 existing vulnerabilities detected
+Shivala-08/deploy-forge,Binary-Artifacts,10,pass,no binaries found in the repo
+Shivala-08/deploy-forge,Branch-Protection,0,fail,branch protection not enabled on development/release branches
+Shivala-08/deploy-forge,CI-Tests,-1,not_evaluated,no pull request found
+Shivala-08/deploy-forge,CII-Best-Practices,0,fail,no effort to earn an OpenSSF best practices badge detected
+Shivala-08/deploy-forge,Code-Review,0,fail,Found 0/30 approved changesets -- score normalized to 0
+Shivala-08/deploy-forge,Contributors,0,fail,project has 0 contributing companies or organizations -- score normalized to 0
+Shivala-08/deploy-forge,Dangerous-Workflow,10,pass,no dangerous workflow patterns detected
+Shivala-08/deploy-forge,Dependency-Update-Tool,0,fail,no update tool detected
+Shivala-08/deploy-forge,Fuzzing,0,fail,project is not fuzzed
+Shivala-08/deploy-forge,License,10,pass,license file detected
+Shivala-08/deploy-forge,Maintained,1,fail,2 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 1
+Shivala-08/deploy-forge,Packaging,-1,not_evaluated,packaging workflow not detected
+Shivala-08/deploy-forge,Pinned-Dependencies,1,fail,dependency not pinned by hash detected -- score normalized to 1
+Shivala-08/deploy-forge,SAST,0,fail,no SAST tool detected
+Shivala-08/deploy-forge,Security-Policy,4,fail,security policy file detected
+Shivala-08/deploy-forge,Signed-Releases,-1,not_evaluated,no releases found
+Shivala-08/deploy-forge,Token-Permissions,0,fail,detected GitHub workflow tokens with excessive permissions
+Shivala-08/deploy-forge,Vulnerabilities,0,fail,65 existing vulnerabilities detected
+Shivala-08/viswarupam-slm,Binary-Artifacts,10,pass,no binaries found in the repo
+Shivala-08/viswarupam-slm,Branch-Protection,0,fail,branch protection not enabled on development/release branches
+Shivala-08/viswarupam-slm,CI-Tests,-1,not_evaluated,no pull request found
+Shivala-08/viswarupam-slm,CII-Best-Practices,0,fail,no effort to earn an OpenSSF best practices badge detected
+Shivala-08/viswarupam-slm,Code-Review,0,fail,Found 0/24 approved changesets -- score normalized to 0
+Shivala-08/viswarupam-slm,Contributors,0,fail,project has 0 contributing companies or organizations -- score normalized to 0
+Shivala-08/viswarupam-slm,Dangerous-Workflow,-1,not_evaluated,no workflows found
+Shivala-08/viswarupam-slm,Dependency-Update-Tool,0,fail,no update tool detected
+Shivala-08/viswarupam-slm,Fuzzing,0,fail,project is not fuzzed
+Shivala-08/viswarupam-slm,License,10,pass,license file detected
+Shivala-08/viswarupam-slm,Maintained,0,fail,project was created within the last 90 days. Please review its contents carefully
+Shivala-08/viswarupam-slm,Packaging,-1,not_evaluated,packaging workflow not detected
+Shivala-08/viswarupam-slm,Pinned-Dependencies,0,fail,dependency not pinned by hash detected -- score normalized to 0
+Shivala-08/viswarupam-slm,SAST,0,fail,no SAST tool detected
+Shivala-08/viswarupam-slm,Security-Policy,0,fail,security policy file not detected
+Shivala-08/viswarupam-slm,Signed-Releases,-1,not_evaluated,no releases found
+Shivala-08/viswarupam-slm,Token-Permissions,-1,not_evaluated,No tokens found
+Shivala-08/viswarupam-slm,Vulnerabilities,6,fail,4 existing vulnerabilities detected
+axios/axios,Binary-Artifacts,10,pass,no binaries found in the repo
+axios/axios,Branch-Protection,5,fail,branch protection is not maximal on development and all release branches
+axios/axios,CI-Tests,0,fail,0 out of 30 merged PRs checked by a CI test -- score normalized to 0
+axios/axios,CII-Best-Practices,0,fail,no effort to earn an OpenSSF best practices badge detected
+axios/axios,Code-Review,7,pass,Found 12/16 approved changesets -- score normalized to 7
+axios/axios,Contributors,10,pass,project has 47 contributing companies or organizations
+axios/axios,Dangerous-Workflow,10,pass,no dangerous workflow patterns detected
+axios/axios,Dependency-Update-Tool,10,pass,update tool detected
+axios/axios,Fuzzing,0,fail,project is not fuzzed
+axios/axios,License,10,pass,license file detected
+axios/axios,Maintained,10,pass,30 commit(s) and 3 issue activity found in the last 90 days -- score normalized to 10
+axios/axios,Packaging,10,pass,packaging workflow detected
+axios/axios,Pinned-Dependencies,6,fail,dependency not pinned by hash detected -- score normalized to 6
+axios/axios,SAST,0,fail,SAST tool is not run on all commits -- score normalized to 0
+axios/axios,Security-Policy,10,pass,security policy file detected
+axios/axios,Signed-Releases,-1,not_evaluated,no releases found
+axios/axios,Token-Permissions,9,pass,detected GitHub workflow tokens with excessive permissions
+axios/axios,Vulnerabilities,0,fail,29 existing vulnerabilities detected
+fastapi/fastapi,Binary-Artifacts,10,pass,no binaries found in the repo
+fastapi/fastapi,Branch-Protection,3,fail,branch protection is not maximal on development and all release branches
+fastapi/fastapi,CI-Tests,10,pass,18 out of 18 merged PRs checked by a CI test -- score normalized to 10
+fastapi/fastapi,CII-Best-Practices,0,fail,no effort to earn an OpenSSF best practices badge detected
+fastapi/fastapi,Code-Review,0,fail,Found 1/22 approved changesets -- score normalized to 0
+fastapi/fastapi,Contributors,10,pass,project has 35 contributing companies or organizations
+fastapi/fastapi,Dangerous-Workflow,10,pass,no dangerous workflow patterns detected
+fastapi/fastapi,Dependency-Update-Tool,10,pass,update tool detected
+fastapi/fastapi,Fuzzing,0,fail,project is not fuzzed
+fastapi/fastapi,License,10,pass,license file detected
+fastapi/fastapi,Maintained,10,pass,30 commit(s) and 8 issue activity found in the last 90 days -- score normalized to 10
+fastapi/fastapi,Packaging,-1,not_evaluated,packaging workflow not detected
+fastapi/fastapi,Pinned-Dependencies,4,fail,dependency not pinned by hash detected -- score normalized to 4
+fastapi/fastapi,SAST,10,pass,SAST tool is run on all commits
+fastapi/fastapi,Security-Policy,10,pass,security policy file detected
+fastapi/fastapi,Signed-Releases,-1,not_evaluated,no releases found
+fastapi/fastapi,Token-Permissions,10,pass,GitHub workflow tokens follow principle of least privilege
+fastapi/fastapi,Vulnerabilities,10,pass,0 existing vulnerabilities detected
+pallets/flask,Binary-Artifacts,10,pass,no binaries found in the repo
+pallets/flask,Branch-Protection,3,fail,branch protection is not maximal on development and all release branches
+pallets/flask,CI-Tests,10,pass,5 out of 5 merged PRs checked by a CI test -- score normalized to 10
+pallets/flask,CII-Best-Practices,0,fail,no effort to earn an OpenSSF best practices badge detected
+pallets/flask,Code-Review,0,fail,Found 2/24 approved changesets -- score normalized to 0
+pallets/flask,Contributors,10,pass,project has 81 contributing companies or organizations
+pallets/flask,Dangerous-Workflow,10,pass,no dangerous workflow patterns detected
+pallets/flask,Dependency-Update-Tool,10,pass,update tool detected
+pallets/flask,Fuzzing,10,pass,project is fuzzed
+pallets/flask,License,10,pass,license file detected
+pallets/flask,Maintained,10,pass,9 commit(s) and 17 issue activity found in the last 90 days -- score normalized to 10
+pallets/flask,Packaging,-1,not_evaluated,packaging workflow not detected
+pallets/flask,Pinned-Dependencies,8,pass,dependency not pinned by hash detected -- score normalized to 8
+pallets/flask,SAST,0,fail,SAST tool is not run on all commits -- score normalized to 0
+pallets/flask,Security-Policy,9,pass,security policy file detected
+pallets/flask,Signed-Releases,6,fail,3 out of the last 5 releases have a total of 3 signed artifacts.
+pallets/flask,Token-Permissions,10,pass,GitHub workflow tokens follow principle of least privilege
+pallets/flask,Vulnerabilities,0,fail,79 existing vulnerabilities detected
+pydantic/pydantic,Binary-Artifacts,10,pass,no binaries found in the repo
+pydantic/pydantic,Branch-Protection,3,fail,branch protection is not maximal on development and all release branches
+pydantic/pydantic,CI-Tests,10,pass,30 out of 30 merged PRs checked by a CI test -- score normalized to 10
+pydantic/pydantic,CII-Best-Practices,0,fail,no effort to earn an OpenSSF best practices badge detected
+pydantic/pydantic,Code-Review,6,fail,Found 12/19 approved changesets -- score normalized to 6
+pydantic/pydantic,Contributors,10,pass,project has 53 contributing companies or organizations
+pydantic/pydantic,Dangerous-Workflow,10,pass,no dangerous workflow patterns detected
+pydantic/pydantic,Dependency-Update-Tool,10,pass,update tool detected
+pydantic/pydantic,Fuzzing,10,pass,project is fuzzed
+pydantic/pydantic,License,10,pass,license file detected
+pydantic/pydantic,Maintained,10,pass,30 commit(s) and 9 issue activity found in the last 90 days -- score normalized to 10
+pydantic/pydantic,Packaging,-1,not_evaluated,packaging workflow not detected
+pydantic/pydantic,Pinned-Dependencies,4,fail,dependency not pinned by hash detected -- score normalized to 4
+pydantic/pydantic,SAST,0,fail,SAST tool is not run on all commits -- score normalized to 0
+pydantic/pydantic,Security-Policy,10,pass,security policy file detected
+pydantic/pydantic,Signed-Releases,-1,not_evaluated,no releases found
+pydantic/pydantic,Token-Permissions,0,fail,detected GitHub workflow tokens with excessive permissions
+pydantic/pydantic,Vulnerabilities,0,fail,96 existing vulnerabilities detected
+sveltejs/svelte,Binary-Artifacts,10,pass,no binaries found in the repo
+sveltejs/svelte,Branch-Protection,4,fail,branch protection is not maximal on development and all release branches
+sveltejs/svelte,CI-Tests,9,pass,29 out of 30 merged PRs checked by a CI test -- score normalized to 9
+sveltejs/svelte,CII-Best-Practices,0,fail,no effort to earn an OpenSSF best practices badge detected
+sveltejs/svelte,Code-Review,8,pass,Found 17/20 approved changesets -- score normalized to 8
+sveltejs/svelte,Contributors,10,pass,project has 27 contributing companies or organizations
+sveltejs/svelte,Dangerous-Workflow,10,pass,no dangerous workflow patterns detected
+sveltejs/svelte,Dependency-Update-Tool,10,pass,update tool detected
+sveltejs/svelte,Fuzzing,0,fail,project is not fuzzed
+sveltejs/svelte,License,10,pass,license file detected
+sveltejs/svelte,Maintained,10,pass,30 commit(s) and 13 issue activity found in the last 90 days -- score normalized to 10
+sveltejs/svelte,Packaging,-1,not_evaluated,packaging workflow not detected
+sveltejs/svelte,Pinned-Dependencies,7,pass,dependency not pinned by hash detected -- score normalized to 7
+sveltejs/svelte,SAST,4,fail,SAST tool is not run on all commits -- score normalized to 4
+sveltejs/svelte,Security-Policy,10,pass,security policy file detected
+sveltejs/svelte,Signed-Releases,-1,not_evaluated,no releases found
+sveltejs/svelte,Token-Permissions,10,pass,GitHub workflow tokens follow principle of least privilege
+sveltejs/svelte,Vulnerabilities,0,fail,37 existing vulnerabilities detected
+vuejs/core,Binary-Artifacts,10,pass,no binaries found in the repo
+vuejs/core,Branch-Protection,3,fail,branch protection is not maximal on development and all release branches
+vuejs/core,CI-Tests,10,pass,29 out of 29 merged PRs checked by a CI test -- score normalized to 10
+vuejs/core,CII-Best-Practices,0,fail,no effort to earn an OpenSSF best practices badge detected
+vuejs/core,Code-Review,5,fail,Found 12/22 approved changesets -- score normalized to 5
+vuejs/core,Contributors,10,pass,project has 76 contributing companies or organizations
+vuejs/core,Dangerous-Workflow,10,pass,no dangerous workflow patterns detected
+vuejs/core,Dependency-Update-Tool,10,pass,update tool detected
+vuejs/core,Fuzzing,0,fail,project is not fuzzed
+vuejs/core,License,10,pass,license file detected
+vuejs/core,Maintained,10,pass,30 commit(s) and 18 issue activity found in the last 90 days -- score normalized to 10
+vuejs/core,Packaging,10,pass,packaging workflow detected
+vuejs/core,Pinned-Dependencies,9,pass,dependency not pinned by hash detected -- score normalized to 9
+vuejs/core,SAST,0,fail,SAST tool is not run on all commits -- score normalized to 0
+vuejs/core,Security-Policy,10,pass,security policy file detected
+vuejs/core,Signed-Releases,-1,not_evaluated,no releases found
+vuejs/core,Token-Permissions,0,fail,detected GitHub workflow tokens with excessive permissions
+vuejs/core,Vulnerabilities,0,fail,15 existing vulnerabilities detected

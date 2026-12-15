@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:02+00:00",
+  "url": "https://registry.npmjs.org/path-browserify/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "path-browserify",
+    "repository": {
+      "url": "git://github.com/browserify/path-browserify.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/browserify/path-browserify"
+  },
+  "note": "network"
+}

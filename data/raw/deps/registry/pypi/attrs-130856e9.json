@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:27:10+00:00",
+  "url": "https://pypi.org/pypi/attrs/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "attrs",
+      "project_urls": {
+        "Changelog": "https://www.attrs.org/en/stable/changelog.html",
+        "Documentation": "https://www.attrs.org/",
+        "Funding": "https://github.com/sponsors/hynek",
+        "GitHub": "https://github.com/python-attrs/attrs",
+        "Tidelift": "https://tidelift.com/subscription/pkg/pypi-attrs?utm_source=pypi-attrs&utm_medium=pypi"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:53+00:00",
+  "url": "https://registry.npmjs.org/kapsule/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "kapsule",
+    "repository": {
+      "url": "git+https://github.com/vasturiano/kapsule.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/vasturiano/kapsule"
+  },
+  "note": "network"
+}

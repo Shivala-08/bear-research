@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:07:09+00:00",
+  "url": "https://registry.npmjs.org/safer-buffer/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "safer-buffer",
+    "repository": {
+      "url": "git+https://github.com/ChALkeR/safer-buffer.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/ChALkeR/safer-buffer#readme"
+  },
+  "note": "network"
+}

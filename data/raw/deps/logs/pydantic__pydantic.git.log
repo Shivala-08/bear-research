@@ -1,0 +1,8 @@
+$ git init -q -> 0
+
+$ git remote add origin https://github.com/pydantic/pydantic.git -> 0
+
+$ git fetch --depth 1 -q origin 42b926def1c5980216035d0144c5f365fbd8791b -> 0
+
+$ git checkout -q --detach FETCH_HEAD -> 0
+

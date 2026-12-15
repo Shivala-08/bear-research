@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:06:40+00:00",
+  "url": "https://registry.npmjs.org/express-rate-limit/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "express-rate-limit",
+    "repository": {
+      "url": "git+https://github.com/express-rate-limit/express-rate-limit.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/express-rate-limit/express-rate-limit"
+  },
+  "note": "network"
+}

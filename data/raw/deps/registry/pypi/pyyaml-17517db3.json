@@ -1,0 +1,21 @@
+{
+  "fetched_at": "2026-12-15T10:07:42+00:00",
+  "url": "https://pypi.org/pypi/pyyaml/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "PyYAML",
+      "project_urls": {
+        "Bug Tracker": "https://github.com/yaml/pyyaml/issues",
+        "CI": "https://github.com/yaml/pyyaml/actions",
+        "Documentation": "https://pyyaml.org/wiki/PyYAMLDocumentation",
+        "Download": "https://pypi.org/project/PyYAML/",
+        "Homepage": "https://pyyaml.org/",
+        "Mailing lists": "http://lists.sourceforge.net/lists/listinfo/yaml-core",
+        "Source Code": "https://github.com/yaml/pyyaml"
+      },
+      "home_page": "https://pyyaml.org/"
+    }
+  },
+  "note": "network"
+}

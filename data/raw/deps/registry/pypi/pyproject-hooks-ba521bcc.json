@@ -1,0 +1,17 @@
+{
+  "fetched_at": "2026-12-15T10:27:40+00:00",
+  "url": "https://pypi.org/pypi/pyproject-hooks/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "pyproject-hooks",
+      "project_urls": {
+        "Changelog": "https://pyproject-hooks.readthedocs.io/en/latest/changelog.html",
+        "Documentation": "https://pyproject-hooks.readthedocs.io/",
+        "Source": "https://github.com/pypa/pyproject-hooks"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

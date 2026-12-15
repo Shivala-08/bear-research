@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:48+00:00",
+  "url": "https://registry.npmjs.org/lint-staged/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "lint-staged",
+    "repository": {
+      "url": "git+https://github.com/lint-staged/lint-staged.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/lint-staged/lint-staged#readme"
+  },
+  "note": "network"
+}

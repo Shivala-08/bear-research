@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-15T10:08:32+00:00",
+  "url": "https://api.securityscorecards.dev/projects/github.com/jshttp/vary",
+  "http_status": 200,
+  "score": 6,
+  "status": "found",
+  "date": "2026-12-08T07:06:29Z",
+  "scorecard_version": "v5.7.0",
+  "error": ""
+}

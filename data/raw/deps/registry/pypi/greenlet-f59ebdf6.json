@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:27:23+00:00",
+  "url": "https://pypi.org/pypi/greenlet/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "greenlet",
+      "project_urls": {
+        "Changelog": "https://greenlet.readthedocs.io/en/latest/changes.html",
+        "Documentation": "https://greenlet.readthedocs.io",
+        "Homepage": "https://greenlet.readthedocs.io",
+        "Issues": "https://github.com/python-greenlet/greenlet/issues",
+        "Repository": "https://github.com/python-greenlet/greenlet"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

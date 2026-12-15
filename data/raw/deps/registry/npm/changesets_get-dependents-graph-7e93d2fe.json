@@ -1,0 +1,15 @@
+{
+  "fetched_at": "2026-12-15T10:26:06+00:00",
+  "url": "https://registry.npmjs.org/%40changesets%2Fget-dependents-graph/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "@changesets/get-dependents-graph",
+    "repository": {
+      "url": "git+https://github.com/changesets/changesets.git",
+      "type": "git",
+      "directory": "packages/get-dependents-graph"
+    },
+    "homepage": null
+  },
+  "note": "network"
+}

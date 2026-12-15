@@ -1,0 +1,19 @@
+{
+  "fetched_at": "2026-12-15T10:27:26+00:00",
+  "url": "https://pypi.org/pypi/markdown/json",
+  "http_status": 200,
+  "metadata": {
+    "info": {
+      "name": "Markdown",
+      "project_urls": {
+        "Changelog": "https://python-markdown.github.io/changelog/",
+        "Documentation": "https://Python-Markdown.github.io/",
+        "Homepage": "https://Python-Markdown.github.io/",
+        "Issue Tracker": "https://github.com/Python-Markdown/markdown/issues",
+        "Repository": "https://github.com/Python-Markdown/markdown"
+      },
+      "home_page": null
+    }
+  },
+  "note": "network"
+}

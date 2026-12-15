@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:51+00:00",
+  "url": "https://registry.npmjs.org/mrmime/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "mrmime",
+    "repository": {
+      "url": "git+https://github.com/lukeed/mrmime.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/lukeed/mrmime#readme"
+  },
+  "note": "network"
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:05:42+00:00",
+  "url": "https://registry.npmjs.org/axios/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "axios",
+    "repository": {
+      "url": "git+https://github.com/axios/axios.git",
+      "type": "git"
+    },
+    "homepage": "https://axios-http.com"
+  },
+  "note": "network"
+}

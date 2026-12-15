@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-15T10:26:32+00:00",
+  "url": "https://registry.npmjs.org/chalk-template/latest",
+  "http_status": 200,
+  "metadata": {
+    "name": "chalk-template",
+    "repository": {
+      "url": "git+https://github.com/chalk/chalk-template.git",
+      "type": "git"
+    },
+    "homepage": "https://github.com/chalk/chalk-template#readme"
+  },
+  "note": "network"
+}
